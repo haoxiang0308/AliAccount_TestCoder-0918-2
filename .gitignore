@@ -1,46 +1,25 @@
-# Compiled and build artifacts
-*.class
-*.jar
-*.war
-*.ear
-*.so
-*.dll
-*.exe
-*.out
+#Compiled and build artifacts
 *.pyc
 __pycache__/
 dist/
 build/
-target/
-.scala_dependencies
 
-# Dependencies
-.scala/
-.ensime_cache/
+#Dependencies
 node_modules/
-venv/
-.venv/
-.gradle/
-.m2/
 
-# Logs and temp files
+#Environment
+.env
+.env.local
+
+#Editors
+.vscode/
+.idea/
+
+#Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
 
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-*.iml
-*.iws
-*.ipr
-
-# System
+#System files
 .DS_Store
 Thumbs.db
