@@ -1,7 +1,6 @@
 # Compiled and build artifacts
 *.pyc
-*.o
-*.obj
+__pycache__/
 dist/
 build/
 
@@ -18,15 +17,8 @@ node_modules/
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
 .idea/
-
-# System/Environment files
-.DS_Store
-Thumbs.db
-
-# Original rules preserved
-*.log
