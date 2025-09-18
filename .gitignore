@@ -1,0 +1,41 @@
+# Compiled and build artifacts
+*.dart.js
+*.dart.js.map
+*.dart.deps
+*.dart.digests
+*.dart.manifest
+*.pyc
+__pycache__/
+*.o
+*.obj
+dist/
+build/
+
+# Dependencies
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+node_modules/
+.venv/
+venv/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.vscode
+*.idea
+
+# System
+.DS_Store
+Thumbs.db
