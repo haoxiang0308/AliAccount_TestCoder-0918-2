@@ -1,23 +1,21 @@
-#Compiled and build artifacts
-*.pyc
-__pycache__/
+# Node.js project ignores
+node_modules/
+
+# Build artifacts
 dist/
 build/
 
-#Dependencies
-.venv/
-venv/
-node_modules/
-
-#Environment
+# Environment files
 .env
 .env.local
+.env.*
 
-#Editors
+# IDE and editor files
 .vscode/
 .idea/
+*.swp
+*.swo
 
-#Logs and temp files
+# Logs and temp files
 *.log
 *.tmp
-*.swp
