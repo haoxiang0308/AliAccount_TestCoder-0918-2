@@ -1,40 +1,44 @@
 # Compiled and build artifacts
-*.proto
-*.pb
-*.pb.go
-*.pb.h
-*.pb.cc
-*.pb.c
-*.pb.swift
-*.pb.java
-*.pb.js
-*.pb.ts
-*.pb.dart
-*.pb.rb
-*.pb.php
-*.pb.py
-*.pb.cs
-*.pb.rs
-*.pb.kt
-*.pb.scala
-*.pb.sh
-*.pb.bzl
-*.pb.bzl.go
-*.pb.bzl.py
-*.pb.bzl.java
-*.pb.bzl.js
-*.pb.bzl.ts
-*.pb.bzl.dart
-*.pb.bzl.rb
-*.pb.bzl.php
-*.pb.bzl.cs
-*.pb.bzl.rs
-*.pb.bzl.kt
-*.pb.bzl.scala
-*.pb.bzl.sh
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+*.class
+*.pyc
+__pycache__/
+dist/
+build/
+target/
+.gradle/
 
 # Dependencies
-protobuf/
+node_modules/
+venv/
+.venv/
+julia-*/
+zig-cache/
+zig-out/
 
-# Editors
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors and IDEs
 .vscode/
+.idea/
+*.code-workspace
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
