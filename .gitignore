@@ -1,16 +1,15 @@
 # Compiled and build artifacts
-*.dart.js
-*.dart.js.map
-*.dart.tools
-.dart_tool/
+*.pyc
+__pycache__/
+*.o
+*.obj
+dist/
+build/
 
 # Dependencies
-.dart_tool/
-.packages
-.pub-cache/
-.pub/
-build/
-dist/
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
@@ -25,4 +24,3 @@ dist/
 # Editors
 .vscode/
 .idea/
-*.code-workspace
