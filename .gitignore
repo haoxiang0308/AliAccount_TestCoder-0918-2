@@ -1,13 +1,31 @@
-#Compiled and build artifacts
+# R project artifacts
+*.RData
+*.Rhistory
+*.Rproj.user/
+
+# Compiled and build artifacts
 *.pyc
 pycache/
+*.o
+*.obj
 dist/
+build/
 
-#Dependencies
+# Dependencies
+.venv/
+venv/
 node_modules/
 
-#Environment
-.env.local
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
-#Editors
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
 .vscode/
+.idea/
