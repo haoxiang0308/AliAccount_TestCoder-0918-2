@@ -1,0 +1,9 @@
+---
+- name: Copy file with random name
+  hosts: localhost
+  tasks:
+    - name: Copy file to destination with random name
+      copy:
+        src: /path/to/source/file.txt
+        dest: "/tmp/{{ ansible_date_time.iso8601_micro | to_uuid }}_random_copy.txt"
+        mode: '0644'
