@@ -1,12 +1,12 @@
 # Compiled and build artifacts
 *.pyc
-*.cr
+__pycache__/
+*.o
+*.obj
 dist/
 build/
 
 # Dependencies
-.venv/
-venv/
 node_modules/
 
 # Logs and temp files
