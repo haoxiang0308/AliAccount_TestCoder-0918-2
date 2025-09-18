@@ -1,13 +1,45 @@
-#Compiled and build artifacts
-*.pyc
-pycache/
+# Compiled and build artifacts
+*.class
+*.jar
+*.war
+*.ear
+*.o
+*.obj
+*.so
+*.dll
+*.exe
+*.out
 dist/
+build/
+target/
 
-#Dependencies
-node_modules/
+# Dependencies
+.scala_dependencies/
+.scala_build/
+.coursier-cache/
+.metals/
+.bloop/
+.scalafmt.conf
 
-#Environment
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
 .env.local
+.env.*
 
-#Editors
+# Editors
 .vscode/
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# OS and system files
+.DS_Store
+Thumbs.db
+desktop.ini
