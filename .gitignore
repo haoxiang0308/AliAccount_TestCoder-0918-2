@@ -1,15 +1,12 @@
 # Compiled and build artifacts
-*.pyc
-pycache/
-*.o
-*.obj
-dist/
-build/
+*.dart.js
+*.dart.js.map
+*.dart.tools
 
 # Dependencies
-.venv/
-venv/
-node_modules/
+.dart_tool/
+build/
+pubspec.lock
 
 # Logs and temp files
 *.log
@@ -24,6 +21,8 @@ node_modules/
 # Editors
 .vscode/
 .idea/
+*.code-workspace
 
-# Original rules preserved
-*.log
+# OS generated files
+.DS_Store
+Thumbs.db
