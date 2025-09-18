@@ -1,17 +1,38 @@
-#Compiled and build artifacts
-*.pyc
-__pycache__/
-dist/
-build/
+# Compiled and build artifacts
+*.asm
 
-#Dependencies
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Dependencies
 .venv/
 venv/
 node_modules/
+julia-*/
+zig-*/
+target/
+.gradle/
 
-#Environment
-.env
-.env.local
+# Python-specific ignores
+__pycache__/
+*.pyc
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
 
-#Editors
-.vscode/
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
