@@ -1,21 +1,5 @@
 # Compiled and build artifacts
-*.dart.js
-*.dart.js.map
-*.dart.deps
-*.dart.digests
-*.dart.info
-*.dart.manifest
-*.dart.metadata
-*.dart.sizes
-*.dart.stack_trace
-
-# Dependencies
-.dart_tool/
-.packages
-.pub-cache/
-.pub/
-build/
-dist/
+*.sh-e
 
 # Logs and temp files
 *.log
@@ -30,4 +14,7 @@ dist/
 # Editors
 .vscode/
 .idea/
-*.code-workspace
+
+# System/Environment files
+.DS_Store
+Thumbs.db
