@@ -1,26 +1,17 @@
 # Compiled and build artifacts
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-dist/
-build/
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-target/
-.gradle/
+*.mex
+*.mexw64
+*.mexw32
+*.mexglx
+*.mexa64
+*.mexmaci64
+*.mexmaci
+*.mexh
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
 
 # Environment
 .env
@@ -29,16 +20,3 @@ target/
 
 # Editors
 .vscode/
-.idea/
-*.code-workspace
-
-# System
-.DS_Store
-Thumbs.db
-__pycache__/
-*.pyc
-.mypy_cache/
-.pytest_cache/
-coverage/
-htmlcov/
-.coverage
