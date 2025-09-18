@@ -1,40 +1,15 @@
 # Compiled and build artifacts
-*.proto
-*.pb
-*.pb.go
-*.pb.h
-*.pb.cc
-*.pb.c
-*.pb.swift
-*.pb.java
-*.pb.js
-*.pb.ts
-*.pb.dart
-*.pb.rb
-*.pb.php
-*.pb.py
-*.pb.cs
-*.pb.rs
-*.pb.kt
-*.pb.scala
-*.pb.sh
-*.pb.bzl
-*.pb.bzl.go
-*.pb.bzl.py
-*.pb.bzl.java
-*.pb.bzl.js
-*.pb.bzl.ts
-*.pb.bzl.dart
-*.pb.bzl.rb
-*.pb.bzl.php
-*.pb.bzl.cs
-*.pb.bzl.rs
-*.pb.bzl.kt
-*.pb.bzl.scala
-*.pb.bzl.sh
+*.pyc
+__pycache__/
+dist/
+build/
 
 # Dependencies
-protobuf/
+node_modules/
+
+# Environment
+.env
+.env.local
 
 # Editors
 .vscode/
