@@ -1,22 +1,8 @@
 # Compiled and build artifacts
-*.aux
-*.log
-*.out
-*.toc
-*.fls
-*.fdb_latexmk
-*.synctex.gz
-*.run.xml
-*.bbl
-*.blg
-*.lof
-*.lot
-*.nav
-*.snm
-*.vrb
-*.pyg
 *.pyc
-pycache/
+__pycache__/
+dist/
+build/
 
 # Dependencies
 .venv/
@@ -31,11 +17,8 @@ node_modules/
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
 .idea/
-
-# Original rules preserved
-*.log
