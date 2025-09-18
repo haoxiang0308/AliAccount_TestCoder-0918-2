@@ -1,10 +1,23 @@
-# Prolog-specific ignores
-*.pl~
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+dist/
+build/
 
-# Environment and logs
+# Dependencies
+.venv/
+venv/
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
 .env
 .env.local
-*.log
 
-# Editor files
+# Editors
 .vscode/
+.idea/
