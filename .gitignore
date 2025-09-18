@@ -1,15 +1,31 @@
 # Compiled and build artifacts
-*.jsx
+*.class
+*.jar
+*.war
+*.ear
+*.so
+*.dll
+*.exe
+*.out
+*.pyc
+__pycache__/
 dist/
 build/
+target/
+.gradle/
 
 # Dependencies
 node_modules/
+venv/
+.venv/
+julia-*/
+zig-*/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
 # Environment
 .env
@@ -19,3 +35,15 @@ node_modules/
 # Editors
 .vscode/
 .idea/
+*.iml
+
+# System
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+.mypy_cache/
+.pytest_cache/
