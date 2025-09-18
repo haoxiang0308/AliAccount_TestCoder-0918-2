@@ -1,5 +1,10 @@
 # Compiled and build artifacts
-*.sh-e
+*.jsx
+dist/
+build/
+
+# Dependencies
+node_modules/
 
 # Logs and temp files
 *.log
@@ -14,7 +19,3 @@
 # Editors
 .vscode/
 .idea/
-
-# System/Environment files
-.DS_Store
-Thumbs.db
