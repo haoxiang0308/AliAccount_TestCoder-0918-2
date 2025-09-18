@@ -1,40 +1,20 @@
 # Compiled and build artifacts
-*.aux
-*.log
-*.out
-*.toc
-*.fls
-*.fdb_latexmk
-*.synctex.gz
-*.run.xml
-*.bbl
-*.blg
-*.lof
-*.lot
-*.nav
-*.snm
-*.vrb
-*.thm
-*.toc
+*.pyc
+__pycache__/
+*.o
+*.obj
+dist/
+build/
 
-# LaTeX build directories
-latex_docs/*.aux
-latex_docs/*.log
-latex_docs/*.out
-latex_docs/*.toc
-latex_docs/*.fls
-latex_docs/*.fdb_latexmk
-latex_docs/*.synctex.gz
-latex_docs/*.run.xml
-latex_docs/*.bbl
-latex_docs/*.blg
-latex_docs/*.lof
-latex_docs/*.lot
-latex_docs/*.nav
-latex_docs/*.snm
-latex_docs/*.vrb
-latex_docs/*.thm
-latex_docs/*.toc
+# Dependencies
+.venv/
+venv/
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
 # Environment
 .env
@@ -44,9 +24,3 @@ latex_docs/*.toc
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# Logs and temp files
-*.log
-*.tmp
