@@ -1,44 +1,29 @@
-# Compiled and build artifacts
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-dist/
-build/
+# R build artifacts and temporary files
+*.RData
+*.Rhistory
+*.Rproj.user/
+.RData
+.Rhistory
+.Rproj.user/
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-target/
-.gradle/
+# Generated plot files
+Rplots.pdf
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
+# Dependency directories
+r_packages/
+renv/library/
+packrat/lib/
 
-# Environment
-.env
-.env.local
-.env.*
+# System files
+.DS_Store
+Thumbs.db
 
 # Editors
 .vscode/
 .idea/
-*.code-workspace
+*.swp
+*.swo
 
-# System
-.DS_Store
-Thumbs.db
-__pycache__/
-*.pyc
-.mypy_cache/
-.pytest_cache/
-coverage/
-htmlcov/
-.coverage
+# Logs and temp files
+*.log
+*.tmp
