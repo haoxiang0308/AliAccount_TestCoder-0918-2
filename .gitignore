@@ -1,12 +1,15 @@
 # Compiled and build artifacts
-*.mex
-*.mexw64
-*.mexw32
-*.mexglx
-*.mexa64
-*.mexmaci64
-*.mexmaci
-*.mexh
+*.pyc
+pycache/
+*.o
+*.obj
+dist/
+build/
+
+# Dependencies
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
@@ -20,3 +23,7 @@
 
 # Editors
 .vscode/
+.idea/
+
+# Original rules preserved
+*.log
