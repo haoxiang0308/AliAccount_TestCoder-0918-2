@@ -1,0 +1,45 @@
+# Build artifacts and compiled files
+dist/
+*.o
+*.obj
+
+# Dependency directories
+node_modules/
+.venv/
+venv/
+julia-*/
+zig-*/
+target/
+.gradle/
+
+# Environment files
+.env
+.env.local
+.env.*
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Python-specific ignores
+__pycache__/
+*.pyc
+.mypy_cache/
+.pytest_cache/
+.pyc
+.pyc
+
+# Other common ignores
+coverage/
+htmlcov/
+.coverage
