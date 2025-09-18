@@ -1,8 +1,9 @@
+# Database files
+*.db
+
 # Compiled and build artifacts
-*.o
-*.obj
-dist/
-build/
+*.pyc
+__pycache__/
 
 # Dependencies
 .venv/
@@ -22,6 +23,3 @@ node_modules/
 # Editors
 .vscode/
 .idea/
-
-# Original rules preserved
-*.log
