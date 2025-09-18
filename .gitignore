@@ -1,26 +1,28 @@
-#Compiled and build artifacts
-*.pyc
-pycache/
-dist/
-build/
+# Compiled and build artifacts
+*.o
+*.obj
+*.mod
+*.so
+*.dll
+*.exe
+*.out
 
-#Dependencies
-node_modules/
+# Fortran-specific
+*.smod
+*.f90~
 
-#Environment
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
 .env
 .env.local
 .env.*
 
-#Editors
+# Editors
 .vscode/
 .idea/
-
-#Logs and temp files
-*.log
-*.tmp
-*.swp
-
-#System files
-.DS_Store
-Thumbs.db
+*.code-workspace
