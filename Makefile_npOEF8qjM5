@@ -1,0 +1,52 @@
+# Simple Makefile for C++ project
+# Generated with build, test, and clean targets
+
+# Compiler settings
+CXX = g++
+CXXFLAGS = -std=c++17 -Wall -Wextra -g
+
+# Directories
+SRC_DIR = src
+TEST_DIR = test
+BUILD_DIR = build
+BIN_DIR = bin
+
+# Default target
+all: build
+
+# Build target - compiles the main executable
+build: $(BIN_DIR)/main
+
+$(BIN_DIR)/main: $(BUILD_DIR)/main.o $(BUILD_DIR)/app_main.o
+	@mkdir -p $(BIN_DIR)
+	$(CXX) $(CXXFLAGS) -o $@ $^
+
+# Compile source files
+$(BUILD_DIR)/%.o: $(SRC_DIR)/%.cpp
+	@mkdir -p $(BUILD_DIR)
+	$(CXX) $(CXXFLAGS) -c $< -o $@
+
+# Test target - compiles and runs tests
+test: $(BIN_DIR)/test_main
+	./$(BIN_DIR)/test_main
+
+$(BIN_DIR)/test_main: $(BUILD_DIR)/test_main.o $(BUILD_DIR)/main.o
+	@mkdir -p $(BIN_DIR)
+	$(CXX) $(CXXFLAGS) -o $@ $^
+
+$(BUILD_DIR)/test_main.o: $(TEST_DIR)/test_main.cpp
+	@mkdir -p $(BUILD_DIR)
+	$(CXX) $(CXXFLAGS) -c $< -o $@
+
+# Clean target - removes build artifacts
+clean:
+	rm -rf $(BUILD_DIR) $(BIN_DIR)
+
+# Help target
+help:
+	@echo "Available targets:"
+	@echo "  all   - Build the main executable (default)"
+	@echo "  build - Build the main executable"
+	@echo "  test  - Build and run tests"
+	@echo "  clean - Remove build artifacts"
+	@echo "  help  - Show this help message"
