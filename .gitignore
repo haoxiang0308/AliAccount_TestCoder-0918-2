@@ -1,17 +1,13 @@
 # Compiled and build artifacts
-*.mex
-*.mexw64
-*.mexw32
-*.mexglx
-*.mexa64
-*.mexmaci64
-*.mexmaci
-*.mexh
+*.pyc
+pycache/
+dist/
+build/
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# Dependencies
+.venv/
+venv/
+node_modules/
 
 # Environment
 .env
@@ -20,3 +16,9 @@
 
 # Editors
 .vscode/
+.idea/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
