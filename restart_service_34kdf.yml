@@ -1,0 +1,14 @@
+---
+- name: Restart a service
+  hosts: localhost
+  become: yes
+  tasks:
+    - name: Restart the specified service
+      ansible.builtin.service:
+        name: "{{ service_name | default('nginx') }}"
+        state: restarted
+      register: service_result
+
+    - name: Display service restart result
+      ansible.builtin.debug:
+        var: service_result
