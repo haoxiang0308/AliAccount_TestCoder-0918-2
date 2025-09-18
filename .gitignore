@@ -1,21 +1,26 @@
-# System/Environment files
-.DS_Store
-Thumbs.db
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+dist/
+build/
+
+# Dependencies
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
 
-# Environment variables
+# Environment
 .env
 .env.local
 .env.*
 
-# IDE/Editor files
+# Editors
 .vscode/
 .idea/
-
-# PowerShell script (if generated or temporary)
-script_*.ps1
