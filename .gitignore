@@ -1,11 +1,6 @@
-# R project artifacts
-*.RData
-*.Rhistory
-*.Rproj.user/
-
 # Compiled and build artifacts
 *.pyc
-pycache/
+__pycache__/
 *.o
 *.obj
 dist/
