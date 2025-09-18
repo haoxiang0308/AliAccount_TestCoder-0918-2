@@ -1,0 +1,24 @@
+# This is a basic GitLab CI configuration file
+# It defines a pipeline with one job that runs tests
+
+stages:
+  - test
+
+variables:
+  # Define any variables needed for the test environment
+  NODE_VERSION: "16"
+
+# Job to run tests
+test_job:
+  stage: test
+  image: node:$NODE_VERSION
+  script:
+    - echo "Starting test execution"
+    - npm install
+    - npm test
+  artifacts:
+    reports:
+      junit: test-results.xml
+  only:
+    - merge_requests
+    - main

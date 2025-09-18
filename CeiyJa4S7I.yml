@@ -1,0 +1,18 @@
+# Randomly named CI configuration file
+# This file contains a test job similar to the .gitlab-ci.yml
+
+stages:
+  - test
+
+# Test job configuration
+run_tests:
+  stage: test
+  image: python:3.9
+  before_script:
+    - pip install -r requirements.txt
+  script:
+    - python -m pytest tests/
+  artifacts:
+    when: always
+    reports:
+      junit: test-results.xml
