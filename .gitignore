@@ -1,34 +1,15 @@
-# Go project
-*.exe
-*.dll
-*.so
-*.a
-*.o
-*.obj
-*.out
-
-# Dependencies
-go.mod
-go.sum
-
-# Build artifacts
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 dist/
 build/
+
+# Dependencies
+node_modules/
 
 # Environment
 .env
 .env.local
-.env.*
 
 # Editors
 .vscode/
-.idea/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# System files
-.DS_Store
-Thumbs.db
