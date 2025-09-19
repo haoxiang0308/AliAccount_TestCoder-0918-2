@@ -1,24 +1,59 @@
-#Compiled and build artifacts
-*.pyc
-__pycache__/
-dist/
+# Julia-specific compiled files and caches
+*.ji
+*.so
+*.dll
+*.dylib
+*.a
+*.lib
+*.o
+*.obj
+*.exe
+*.out
+*.cache
+
+# Julia dependency and build directories
+julia-*/
 build/
+dist/
 
-#Dependencies
-.venv/
-venv/
-node_modules/
+# Compressed files
+*.tar
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+*.zip
+*.gz
+*.bz2
+*.xz
+*.zst
+*.7z
+*.rar
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
 
-#Logs and temp files
+# Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
-#Environment
+# Environment files
 .env
 .env.local
-*.env.*
+.env.*
 
-#Editors
+# System files
+.DS_Store
+Thumbs.db
+
+# Editors and IDEs
 .vscode/
 .idea/
