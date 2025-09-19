@@ -1,29 +1,73 @@
-# Compiled and build artifacts
-*.pyc
-pycache/
-*.o
-*.obj
+#Temporary and build files
+Makefile_1N8DWJwLB3
+
+#Compiled and build artifacts
 dist/
 build/
 
-# Dependencies
+#Dependencies
+node_modules/
 .venv/
 venv/
-node_modules/
+julia-*/
+zig-*/
+target/
+.gradle/
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+#Compiled/Binary files
+*.pyc
+*.class
+*.o
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+*.out
 
-# Environment
-.env
-.env.local
-.env.*
+#Cache files
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+coverage/
+htmlcov/
+.coverage
 
-# Editors
+#Editor/IDE files
 .vscode/
 .idea/
-
-# Original rules preserved
+*.swp
+*.swo
 *.log
+*.tmp
+
+#System/Environment files
+.DS_Store
+Thumbs.db
+.env
+.env.local
+*.env.*
+
+#Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
