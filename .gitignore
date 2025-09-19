@@ -1,26 +1,18 @@
-# Compiled and build artifacts
-*.pyc
-pycache/
-*.o
-*.obj
-dist/
-build/
+# Xcode
+*.xcworkspace
+*.xcodeproj
+*.xcuserstate
+*.xcsettings
+*.xcuserdatad
 
-# Dependencies
-.venv/
-venv/
-node_modules/
+# Swift Package Manager
+/.build/
+/Packages/
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# Build artifacts
+*.swiftmodule
+*.swiftdoc
+*.swiftsourceinfo
 
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
+# RandomViewController (likely temporary or generated file)
+RandomViewController_*.swift
