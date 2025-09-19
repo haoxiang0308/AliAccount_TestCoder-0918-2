@@ -1,5 +1,8 @@
 # Compiled and build artifacts
-*.pdf
+*.pyc
+pycache/
+*.o
+*.obj
 dist/
 build/
 
@@ -21,8 +24,3 @@ node_modules/
 # Editors
 .vscode/
 .idea/
-
-# R-specific ignores
-*.RData
-*.Rhistory
-*.Rproj.user/
