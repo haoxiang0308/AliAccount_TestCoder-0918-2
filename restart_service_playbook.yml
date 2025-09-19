@@ -1,0 +1,21 @@
+---
+# Ansible Playbook to restart a service
+# Usage: ansible-playbook restart_service_playbook.yml
+# To restart a different service, modify the service_name variable below
+
+- name: Restart a service
+  hosts: localhost
+  become: yes
+  vars:
+    # Change this variable to restart a different service
+    service_name: apache2
+  tasks:
+    - name: Restart the specified service
+      ansible.builtin.service:
+        name: "{{ service_name }}"
+        state: restarted
+      register: service_result
+
+    - name: Display service restart result
+      ansible.builtin.debug:
+        msg: "Service {{ service_name }} restart status: {{ service_result.changed | ternary('SUCCESS', 'NO CHANGE') }}"
