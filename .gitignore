@@ -1,13 +1,24 @@
 # Compiled and build artifacts
-*.pyc
-pycache/
-dist/
-
-# Dependencies
-node_modules/
+*.mex*
+*.asv
 
 # Environment
+.env
 .env.local
+.env.*
 
 # Editors
 .vscode/
+.idea/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Original rules preserved
+*.log
