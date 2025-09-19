@@ -1,0 +1,12 @@
+URL: https://httpbin.org/html
+Title: No title found
+
+URL: https://example.com
+Title: Example Domain
+
+URL: https://httpbin.org/json
+Title: Error scraping https://httpbin.org/json: HTTPSConnectionPool(host='httpbin.org', port=443): Read timed out. (read timeout=10)
+
+URL: https://www.python.org
+Title: Welcome to Python.org
+
