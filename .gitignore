@@ -1,1 +1,9 @@
-*.tex
+# OCaml compiled files
+*.cmi
+*.cmo
+
+# Environment
+.env
+
+# Editors
+.vscode/
