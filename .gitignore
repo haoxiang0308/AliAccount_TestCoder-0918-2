@@ -1,10 +1,46 @@
 # Compiled and build artifacts
-*.pyc
-pycache/
-dist/
+*.csproj.user
+*.csproj.nuget.*
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Dependencies
+packages/
+*.nuget.props
+*.nuget.targets
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
 # Environment
+.env
 .env.local
+.env.*
 
 # Editors
 .vscode/
+.idea/
+
+# Build outputs
+bin/
+obj/
+Debug/
+Release/
+
+# Visual Studio
+*.vs
+**/*.user
+**/*.suo
+**/*.userosscache
+**/*.sln.docstates
+**/*.csproj.user
+**/*.csproj.nuget.*
+**/packages/
+**/bin/
+**/obj/
+**/Debug/
+**/Release/
