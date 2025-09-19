@@ -1,0 +1,66 @@
+# Randomly named Makefile for C++ project
+
+# Compiler and flags
+CXX = g++
+CXXFLAGS = -std=c++11 -Wall -Wextra -g
+
+# Directories
+SRCDIR = src
+TESTDIR = test
+BUILDDIR = build
+
+# Source files
+SOURCES = $(SRCDIR)/main.cpp $(SRCDIR)/utils.cpp
+TEST_SOURCES = $(TESTDIR)/test_utils.cpp $(SRCDIR)/utils.cpp
+
+# Object files
+OBJECTS = $(SOURCES:$(SRCDIR)/%.cpp=$(BUILDDIR)/%.o)
+TEST_OBJECTS = $(TEST_SOURCES:$(SRCDIR)/%.cpp=$(BUILDDIR)/%.o)
+TEST_OBJECTS := $(TEST_OBJECTS:$(TESTDIR)/%.cpp=$(BUILDDIR)/%.o)
+
+# Executables
+TARGET = $(BUILDDIR)/main
+TEST_TARGET = $(BUILDDIR)/test_utils
+
+# Default target
+.PHONY: all
+all: build
+
+# Build target
+.PHONY: build
+build: $(TARGET)
+
+$(TARGET): $(OBJECTS) | $(BUILDDIR)
+	$(CXX) $(CXXFLAGS) -o $@ $^
+
+# Test target
+.PHONY: test
+test: $(TEST_TARGET)
+	./$(TEST_TARGET)
+
+$(TEST_TARGET): $(TEST_OBJECTS) | $(BUILDDIR)
+	$(CXX) $(CXXFLAGS) -o $@ $^
+
+# Compile source files to object files
+$(BUILDDIR)/%.o: $(SRCDIR)/%.cpp
+	@mkdir -p $(@D)
+	$(CXX) $(CXXFLAGS) -c -o $@ $<
+
+$(BUILDDIR)/%.o: $(TESTDIR)/%.cpp
+	@mkdir -p $(@D)
+	$(CXX) $(CXXFLAGS) -c -o $@ $<
+
+# Clean target
+.PHONY: clean
+clean:
+	rm -rf $(BUILDDIR)
+
+# Help target
+.PHONY: help
+help:
+	@echo "Available targets:"
+	@echo "  all     - Build the main executable (default)"
+	@echo "  build   - Build the main executable"
+	@echo "  test    - Build and run tests"
+	@echo "  clean   - Remove build artifacts"
+	@echo "  help    - Show this help message"
