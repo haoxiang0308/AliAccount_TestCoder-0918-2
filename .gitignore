@@ -1,18 +1,29 @@
 # Compiled and build artifacts
-*.pyc
-__pycache__/
-dist/
-build/
+*.o
+*.obj
+*.mod
+*.smod
+*.dll
+*.so
+*.a
+*.exe
+*.out
+
+# Fortran specific
+*.f90~
+*.f95~
+*.F90~
+*.F95~
 
 # Dependencies
-.venv/
 venv/
-node_modules/
+.venv/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
 # Environment
 .env
@@ -22,15 +33,11 @@ node_modules/
 # Editors
 .vscode/
 .idea/
+*.code-workspace
 
-# Images and media
-*.jpg
-*.jpeg
-*.png
-*.gif
-*.bmp
-*.tiff
-*.webp
+# System files
+.DS_Store
+Thumbs.db
 
 # Compressed files
 *.zip
