@@ -1,12 +1,26 @@
-# Temp files and artifacts
-*.html
-*.tmp
+#Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+dist/
+build/
 
-# Environment files
-.env.local
+#Dependencies
+.venv/
+venv/
+node_modules/
 
-# IDE files
-.vscode/
-
-# Original rules preserved
+#Logs and temp files
 *.log
+*.tmp
+*.swp
+
+#Environment
+.env
+.env.local
+.env.*
+
+#Editors
+.vscode/
+.idea/
