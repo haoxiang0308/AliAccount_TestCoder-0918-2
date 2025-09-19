@@ -1,18 +1,16 @@
 # Compiled and build artifacts
 *.class
-*.o
-*.obj
-*.exe
-*.dll
+*.jar
+*.war
+*.ear
 *.so
-*.a
+*.dll
+*.exe
 *.out
 *.pyc
 __pycache__/
 dist/
 build/
-.mypy_cache/
-.pytest_cache/
 target/
 .gradle/
 
@@ -34,9 +32,12 @@ zig-*/
 .env.local
 *.env.*
 
-# Editors
+# Editors and IDEs
 .vscode/
 .idea/
+*.iml
+*.iws
+*.ipr
 
 # System files
 .DS_Store
