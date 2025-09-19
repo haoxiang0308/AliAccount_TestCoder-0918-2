@@ -1,21 +1,17 @@
-# Compiled and build artifacts
-*.scala
-
-# Dependencies
-.scala_dependencies/
-.scala_history/
-.scalafmt.conf
-
-# Logs and temp files
-*.log
+# Temporary and system files
+*.m
 *.tmp
+*.log
 *.swp
+*.swo
 
-# Environment
+# Environment files
 .env
 .env.local
-.env.*
+*.env.*
 
-# Editors
+# IDE and editor files
 .vscode/
 .idea/
+.DS_Store
+Thumbs.db
