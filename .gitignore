@@ -1,18 +1,21 @@
-# Xcode
-*.xcworkspace
-*.xcodeproj
-*.xcuserstate
-*.xcsettings
-*.xcuserdatad
+#Temporary and build artifacts
+*.ts
+user-profile-*.*
 
-# Swift Package Manager
-/.build/
-/Packages/
+#Logs and temp files
+*.log
+*.tmp
+*.swp
 
-# Build artifacts
-*.swiftmodule
-*.swiftdoc
-*.swiftsourceinfo
+#Environment
+.env
+.env.local
+.env.*
 
-# RandomViewController (likely temporary or generated file)
-RandomViewController_*.swift
+#Editors
+.vscode/
+.idea/
+
+#System files
+.DS_Store
+Thumbs.db
