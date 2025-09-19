@@ -1,25 +1,19 @@
-#Dependencies
-node_modules/
+# Compiled and build artifacts
+*.html
 
-#Environment
-.env
-.env.local
-.env.*
-
-#IDE/Editor
-.vscode/
-
-#Logs and temp files
+# Logs and temp files
 *.log
 *.tmp
 *.swp
 
-#Compiled and build artifacts
-dist/
-build/
-*.pyc
-__pycache__/
+# Environment
+.env
+.env.local
+.env.*
 
-#System
-.DS_Store
-Thumbs.db
+# Editors
+.vscode/
+.idea/
+
+# Original rules preserved
+*.log
