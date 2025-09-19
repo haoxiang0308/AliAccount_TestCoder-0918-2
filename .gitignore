@@ -1,27 +1,33 @@
-#Compiled and build artifacts
-*.pyc
-__pycache__/
-dist/
-build/
-
 #Dependencies
-.venv/
-venv/
 node_modules/
 
 #Environment
 .env
 .env.local
+.env.*
 
-#Editors
+#IDE and editor files
 .vscode/
-.idea/
 
 #Logs and temp files
 *.log
 *.tmp
 *.swp
 
-#System/Environment files
-.DS_Store
-Thumbs.db
+#Compiled and build artifacts
+dist/
+build/
+*.pyc
+__pycache__/
+*.class
+*.o
+*.obj
+*.dll
+*.exe
+*.so
+*.a
+*.out
+
+#Package files
+package-lock.json
+yarn.lock
