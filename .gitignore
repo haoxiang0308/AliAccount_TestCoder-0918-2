@@ -1,31 +1,34 @@
-# Compiled and build artifacts
-*.php
-*.pyc
-__pycache__/
-dist/
-build/
+# Xcode
+*.xcworkspace
+*.xcodeproj/xcuserdata
+*.xcodeproj/project.xcworkspace
+*.swiftmodule
+*.swiftdoc
+*.swiftsourceinfo
+*.dSYM
+*.dSYM.zip
 
-# Dependencies
-vendor/
-node_modules/
-.venv/
-venv/
+# Swift Package Manager
+/.build/
+/Packages/
+*.xctest
+*.xctest/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System
+.DS_Store
+Thumbs.db
 
 # Logs and temp files
 *.log
 *.tmp
-*.swp
-*.swo
 
 # Environment
 .env
 .env.local
 .env.*
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
