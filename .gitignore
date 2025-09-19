@@ -1,7 +1,13 @@
-# R project artifacts
-*.RData
-*.Rhistory
-*.Rproj.user/
+# Compiled and build artifacts
+*.o
+*.obj
+dist/
+build/
+
+# Dependencies
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
@@ -16,3 +22,10 @@
 # Editors
 .vscode/
 .idea/
+
+# Crystal language specific
+*.crystal
+.crystal/
+
+# Original rules preserved
+*.log
