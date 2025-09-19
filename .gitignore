@@ -1,31 +1,8 @@
-# Compiled and build artifacts
-*.o
-*.obj
-dist/
-build/
+#Puppet and system files
+*.pp
 
-# Dependencies
-.venv/
-venv/
-node_modules/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
+#Environment
 .env
-.env.local
-.env.*
 
-# Editors
+#Editors
 .vscode/
-.idea/
-
-# Crystal language specific
-*.crystal
-.crystal/
-
-# Original rules preserved
-*.log
