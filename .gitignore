@@ -17,11 +17,11 @@ node_modules/
 .vscode/
 .idea/
 
-#System/Environment files
-.DS_Store
-Thumbs.db
-
 #Logs and temp files
 *.log
 *.tmp
 *.swp
+
+#System files
+.DS_Store
+Thumbs.db
