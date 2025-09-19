@@ -1,5 +1,6 @@
 # Compiled and build artifacts
-*.pdf
+*.pyc
+__pycache__/
 dist/
 build/
 
@@ -16,13 +17,12 @@ node_modules/
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
 .idea/
 
-# R-specific ignores
-*.RData
-*.Rhistory
-*.Rproj.user/
+# System/Environment files
+.DS_Store
+Thumbs.db

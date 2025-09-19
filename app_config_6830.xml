@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<applicationConfiguration>
+    <!-- 应用基本信息 -->
+    <application>
+        <name>MyWebApp</name>
+        <version>1.0.0</version>
+        <description>示例Web应用程序</description>
+        <author>Developer Team</author>
+    </application>
+    
+    <!-- 服务器配置 -->
+    <server>
+        <host>localhost</host>
+        <port>8080</port>
+        <sslEnabled>false</sslEnabled>
+        <maxThreads>200</maxThreads>
+    </server>
+    
+    <!-- 数据库配置 -->
+    <database>
+        <driver>com.mysql.cj.jdbc.Driver</driver>
+        <url>jdbc:mysql://localhost:3306/myapp</url>
+        <username>dbuser</username>
+        <password>dbpassword</password>
+        <poolSize>10</poolSize>
+    </database>
+    
+    <!-- 日志配置 -->
+    <logging>
+        <level>INFO</level>
+        <file>/var/log/myapp/application.log</file>
+        <maxFileSize>10MB</maxFileSize>
+        <maxBackupIndex>5</maxBackupIndex>
+    </logging>
+    
+    <!-- 缓存配置 -->
+    <cache>
+        <provider>Redis</provider>
+        <host>localhost</host>
+        <port>6379</port>
+        <ttl>3600</ttl>
+    </cache>
+    
+    <!-- 安全配置 -->
+    <security>
+        <jwtSecret>mySecretKey</jwtSecret>
+        <tokenExpiration>86400</tokenExpiration>
+        <bcryptRounds>12</bcryptRounds>
+    </security>
+</applicationConfiguration>
