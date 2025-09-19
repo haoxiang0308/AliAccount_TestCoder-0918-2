@@ -1,21 +1,18 @@
 # Compiled and build artifacts
-*.php
 *.pyc
 __pycache__/
 dist/
 build/
 
 # Dependencies
-vendor/
-node_modules/
 .venv/
 venv/
+node_modules/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
 
 # Environment
 .env
