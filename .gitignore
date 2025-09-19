@@ -1,54 +1,43 @@
-#Temporary and build files
-Makefile_1N8DWJwLB3
+# Compiled and build artifacts
+*.o
+*.obj
+*.mod
+*.so
+*.dll
+*.exe
+*.out
+*.a
 
-#Compiled and build artifacts
-dist/
-build/
+# Fortran specific
+*.smod
+*.f90~
 
-#Dependencies
-node_modules/
+# Dependencies
 .venv/
 venv/
-julia-*/
-zig-*/
-target/
-.gradle/
+node_modules/
 
-#Compiled/Binary files
-*.pyc
-*.class
-*.o
-*.exe
-*.dll
-*.so
-*.a
-*.obj
-*.out
-
-#Cache files
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-coverage/
-htmlcov/
-.coverage
-
-#Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
+# Logs and temp files
 *.log
 *.tmp
+*.swp
+*.swo
 
-#System/Environment files
-.DS_Store
-Thumbs.db
+# Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-#Compressed files
+# Editors
+.vscode/
+.idea/
+*.code-workspace
+
+# System
+.DS_Store
+Thumbs.db
+
+# Compressed files
 *.zip
 *.gz
 *.tar
