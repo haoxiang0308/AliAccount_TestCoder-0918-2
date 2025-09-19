@@ -1,0 +1,8 @@
+
+        Sequential Model:
+        1. Dense layer: 10 units, ReLU activation, input shape (8,)
+        2. Dense layer: 1 unit, Sigmoid activation (for binary classification)
+        Optimizer: Adam
+        Loss: Binary Crossentropy
+        Metrics: Accuracy
+        

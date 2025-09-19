@@ -1,18 +1,1 @@
-# Xcode
-*.xcworkspace
-*.xcodeproj
-*.xcuserstate
-*.xcsettings
-*.xcuserdatad
-
-# Swift Package Manager
-/.build/
-/Packages/
-
-# Build artifacts
-*.swiftmodule
-*.swiftdoc
-*.swiftsourceinfo
-
-# RandomViewController (likely temporary or generated file)
-RandomViewController_*.swift
+(empty — output nothing)
