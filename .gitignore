@@ -1,10 +1,12 @@
 # Compiled and build artifacts
-*.nimble
-*.nimble-lock.json
+*.pl
+dist/
+build/
 
 # Dependencies
-.nimble/
-nimcache/
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
