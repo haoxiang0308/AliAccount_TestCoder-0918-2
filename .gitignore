@@ -5,6 +5,8 @@ dist/
 build/
 
 #Dependencies
+.venv/
+venv/
 node_modules/
 
 #Environment
@@ -19,7 +21,3 @@ node_modules/
 *.log
 *.tmp
 *.swp
-
-#System files
-.DS_Store
-Thumbs.db
