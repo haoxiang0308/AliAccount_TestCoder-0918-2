@@ -1,8 +1,10 @@
-#Temp files
-tmp.*
+# Compiled and build artifacts
+*.pyc
+pycache/
+dist/
 
-#Environment
+# Environment
 .env.local
 
-#Editor files
+# Editors
 .vscode/
