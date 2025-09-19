@@ -1,10 +1,8 @@
-# Compiled and build artifacts
-*.pyc
-pycache/
-dist/
+#Temporary files
+*.php~*
 
-# Environment
-.env.local
+#Environment
+.env
 
-# Editors
+#IDE
 .vscode/
