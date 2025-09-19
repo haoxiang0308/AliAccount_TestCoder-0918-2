@@ -1,1 +1,11 @@
-(empty — output nothing)
+# Compiled and build artifacts
+dist/
+
+# Environment
+.env.local
+
+# Editors
+.vscode/
+
+# Temporary files
+dockerfile_XE9mwQMFhx
