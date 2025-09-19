@@ -1,0 +1,5 @@
+This is a sample text file.
+It contains several words, and some are repeated.
+This file is for testing the word frequency counter.
+Words like sample, file, and text appear multiple times.
+This is the end of the sample file.
