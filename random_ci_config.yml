@@ -1,0 +1,17 @@
+# This is a basic GitLab CI configuration file
+# It defines a pipeline with one job that runs tests
+
+stages:
+  - test
+
+# Job to run tests
+test_job:
+  stage: test
+  image: python:3.9
+  before_script:
+    - pip install -r requirements.txt
+  script:
+    - python -m pytest tests/ -v
+  only:
+    - merge_requests
+    - main
