@@ -1,31 +1,25 @@
 # Compiled and build artifacts
-*.o
-*.obj
+*.php
+*.pyc
+__pycache__/
 dist/
 build/
 
 # Dependencies
-.venv/
-venv/
-node_modules/
+vendor/
+.env
+.env.local
+.env.*
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment
-.env
-.env.local
-.env.*
-
 # Editors
 .vscode/
 .idea/
 
-# Crystal language specific
-*.crystal
-.crystal/
-
-# Original rules preserved
-*.log
+# System/Environment files
+.DS_Store
+Thumbs.db
