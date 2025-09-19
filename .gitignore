@@ -1,5 +1,20 @@
-#Config files
-server_config_*.json
+#Compiled and build artifacts
+*.pyc
+pycache/
+*.o
+*.obj
+dist/
+build/
+
+#Dependencies
+.venv/
+venv/
+node_modules/
+
+#Logs and temp files
+*.log
+*.tmp
+*.swp
 
 #Environment
 .env
@@ -8,3 +23,4 @@ server_config_*.json
 
 #Editors
 .vscode/
+.idea/
