@@ -1,8 +1,7 @@
 # Compiled and build artifacts
+*.rb
 *.pyc
 __pycache__/
-*.o
-*.obj
 dist/
 build/
 
