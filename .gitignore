@@ -1,8 +1,13 @@
-# Compiled and build artifacts
-*.yml
+#Compiled and build artifacts
+*.pyc
+pycache/
+dist/
 
-# Environment
-.env
+#Environment
+.env.local
 
-# Editors
+#Editors
 .vscode/
+
+#Original rules preserved
+*.log
