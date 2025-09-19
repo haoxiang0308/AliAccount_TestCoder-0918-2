@@ -1,5 +1,13 @@
 # Compiled and build artifacts
-*.asm
+*.class
+*.o
+*.obj
+dist/
+build/
+
+# Dependencies
+target/
+.gradle/
 
 # Logs and temp files
 *.log
@@ -15,7 +23,6 @@
 .vscode/
 .idea/
 
-# Dependencies
-.venv/
-venv/
-node_modules/
+# System/Environment files
+.DS_Store
+Thumbs.db
