@@ -1,1 +1,15 @@
-(empty — output nothing)
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Terraform files
+*.tf
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
