@@ -1,0 +1,19 @@
+---
+- name: Restart a service
+  hosts: all
+  become: yes
+  tasks:
+    - name: Restart the specified service
+      ansible.builtin.service:
+        name: apache2
+        state: restarted
+      notify: Verify service status
+
+  handlers:
+    - name: Verify service status
+      ansible.builtin.command: systemctl status apache2
+      register: service_status
+
+    - name: Show service status
+      ansible.builtin.debug:
+        var: service_status.stdout_lines
