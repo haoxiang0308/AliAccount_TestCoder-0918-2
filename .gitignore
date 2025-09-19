@@ -1,6 +1,6 @@
 # Compiled and build artifacts
 *.pyc
-pycache/
+__pycache__/
 *.o
 *.obj
 dist/
@@ -25,5 +25,7 @@ node_modules/
 .vscode/
 .idea/
 
-# Original rules preserved
-*.log
+# Other
+.DS_Store
+Thumbs.db
+*.cr
