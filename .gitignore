@@ -1,1 +1,8 @@
-(empty — output nothing)
+# Compressed files
+*.tar.gz
+
+# Environment
+.env.local
+
+# Editors
+.vscode/
