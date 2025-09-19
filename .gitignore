@@ -1,8 +1,1 @@
-# Compiled and build artifacts
-*.yml
-
-# Environment
-.env
-
-# Editors
-.vscode/
+(empty — output nothing)
