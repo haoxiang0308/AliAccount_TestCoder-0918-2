@@ -1,0 +1,1 @@
+日志文件 'application.log' 中发现的错误总数: 2
