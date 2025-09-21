@@ -1,12 +1,1 @@
-# GitHub Actions
-.github/workflows/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-.env.*
+(empty — output nothing)
