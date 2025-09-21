@@ -1,2 +1,10 @@
-.factorial_1758302533811848718.hs.swp
-.factorial_1758302533811848718.hs~
+# Compiled and build artifacts
+*.pyc
+pycache/
+dist/
+
+# Environment
+.env.local
+
+# Editors
+.vscode/
