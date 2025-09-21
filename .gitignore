@@ -1,27 +1,24 @@
-#Compiled and build artifacts
-*.pyc
-__pycache__/
-dist/
-build/
+# Compiled and build artifacts
+*.rdb
+*.rdx
 
-#Dependencies
-node_modules/
-.venv/
-venv/
+# Dependencies
+renv/
 
-#Environment
+# Environment
 .env
 .env.local
+.env.*
 
-#Editors
+# Editors
 .vscode/
 .idea/
 
-#Logs and temp files
+# Logs and temp files
 *.log
 *.tmp
 *.swp
 
-#System files
+# System files
 .DS_Store
 Thumbs.db
