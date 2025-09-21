@@ -1,4 +1,6 @@
 # Compiled and build artifacts
+*.pyc
+pycache/
 *.o
 *.obj
 dist/
@@ -22,10 +24,3 @@ node_modules/
 # Editors
 .vscode/
 .idea/
-
-# Backup and test directories
-backups/
-test_directory/
-
-# Shell scripts (if not part of source)
-*.sh
