@@ -1,2 +1,11 @@
-#Temp files and build artifacts
-Dockerfile_*
+#Temporary and system files
+*.sh
+*.tmp
+
+#Environment
+.env
+.env.local
+.env.*
+
+#Editors
+.vscode/
