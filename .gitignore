@@ -1,4 +1,16 @@
-# Compiled and build artifacts
+# Temporary files
+*.tmp
+
+# Environment files
+.env
+.env.local
+.env.*
+
+# IDE/Editor files
+.vscode/
+
+# Compiled/Binary files
+*.pyc
 *.o
 *.obj
 *.exe
@@ -6,8 +18,11 @@
 *.so
 *.a
 *.out
-*.class
-*.pyc
+
+# Dependency directories
+node_modules/
+venv/
+.venv/
 __pycache__/
 dist/
 build/
@@ -16,28 +31,10 @@ build/
 target/
 .gradle/
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-julia-*/
-zig*/
-
 # Logs and temp files
 *.log
-*.tmp
 *.swp
 *.swo
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors and IDEs
-.vscode/
-.idea/
-*.code-workspace
 
 # System files
 .DS_Store
