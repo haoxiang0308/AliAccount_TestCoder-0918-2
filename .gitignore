@@ -1,2 +1,3 @@
-#Temp files and build artifacts
-Dockerfile_*
+#Compiled and build artifacts
+*.ts
+angular-service/
