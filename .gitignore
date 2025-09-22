@@ -1,27 +1,13 @@
 #Compiled and build artifacts
-*.class
-*.jar
-*.war
-*.ear
-target/
+*.pyc
+pycache/
+dist/
 
 #Dependencies
-.gradle/
-build/
-
-#Logs and temp files
-*.log
-*.tmp
-*.swp
+node_modules/
 
 #Environment
-.env
 .env.local
-.env.*
 
 #Editors
-.idea/
-*.iml
-*.iws
-out/
-.DS_Store
+.vscode/
