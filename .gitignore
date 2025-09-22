@@ -1,1 +1,8 @@
-(empty — output nothing)
+# Backup files
+*backup*
+
+# Environment
+.env.local
+
+# Editors
+.vscode/
