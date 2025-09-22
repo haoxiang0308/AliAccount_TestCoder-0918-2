@@ -1,13 +1,23 @@
-#Compiled and build artifacts
-*.pyc
-pycache/
-dist/
+# Terraform
+.terraform/
+.terraform.lock.hcl
 
-#Dependencies
-node_modules/
+# Compiled and build artifacts
+*.x5
 
-#Environment
+# Environment
+.env
 .env.local
+.env.*
 
-#Editors
+# Editors
 .vscode/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# System/Environment files
+.DS_Store
+Thumbs.db
