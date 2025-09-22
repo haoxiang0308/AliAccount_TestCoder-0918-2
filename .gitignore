@@ -1,5 +1,8 @@
 # Compiled and build artifacts
-*.html
+*.pl
+
+# Dependencies
+5kxsN8cHq8.pl
 
 # Logs and temp files
 *.log
