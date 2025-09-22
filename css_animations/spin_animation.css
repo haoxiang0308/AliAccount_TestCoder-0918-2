@@ -1,0 +1,20 @@
+/* 定义一个名为 'spin' 的关键帧动画 */
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* 定义一个使用该动画的类 */
+.spinner {
+  /* 动画名称为 'spin'，持续时间为 2 秒，无限循环，使用线性时间函数 */
+  animation: spin 2s linear infinite;
+  /* 一些基础样式，使效果更明显 */
+  width: 50px;
+  height: 50px;
+  background-color: #3498db;
+  margin: 20px auto;
+}
