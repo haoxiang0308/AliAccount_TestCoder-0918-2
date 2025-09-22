@@ -1,25 +1,24 @@
-#Dependencies
-node_modules/
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+dist/
+build/
 
-#Environment
+# Dependencies
+vendor/  # PHP dependencies (composer)
+
+# Environment
 .env
 .env.local
-.env.*
 
-#IDE/Editor
+# Editors
 .vscode/
 
-#Logs and temp files
+# Logs and temp files
 *.log
 *.tmp
 *.swp
 
-#Compiled and build artifacts
-dist/
-build/
-*.pyc
-__pycache__/
-
-#OS generated
+# System/Environment files
 .DS_Store
 Thumbs.db
