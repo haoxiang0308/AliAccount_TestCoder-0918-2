@@ -1,21 +1,24 @@
-# Compiled and build artifacts
-*.o
-*.obj
-dist/
-build/
-
-# Dependencies
+#Dependencies
 node_modules/
 
-# Logs and temp files
+#Environment
+.env
+.env.local
+.env.*
+
+#IDE/Editor
+.vscode/
+
+#Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment
-.env
-.env.local
+#Compiled and build artifacts
+*.pyc
+__pycache__/
+dist/
+build/
 
-# Editors
-.vscode/
-.idea/
+#Original rules preserved
+*.log
