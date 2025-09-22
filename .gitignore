@@ -1,13 +1,15 @@
 # Compiled and build artifacts
-*.crystal
+*.pyc
+pycache/
 *.o
 *.obj
 dist/
 build/
 
 # Dependencies
-libs/
-shard.lock
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
