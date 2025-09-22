@@ -1,15 +1,5 @@
-# Compiled and build artifacts
-*.pyc
-pycache/
-*.o
-*.obj
-dist/
-build/
-
-# Dependencies
-.venv/
-venv/
-node_modules/
+# Docker
+docker-compose-random-*.yml
 
 # Logs and temp files
 *.log
@@ -24,3 +14,16 @@ node_modules/
 # Editors
 .vscode/
 .idea/
+
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+dist/
+build/
+
+# Dependencies
+.venv/
+venv/
+node_modules/
