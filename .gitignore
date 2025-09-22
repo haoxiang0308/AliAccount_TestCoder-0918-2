@@ -1,5 +1,18 @@
 # Compiled and build artifacts
-*.php~
+*.crystal
+*.o
+*.obj
+build/
+dist/
+
+# Dependencies
+lib/
+shard.lock
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
 # Environment
 .env
@@ -8,3 +21,5 @@
 
 # Editors
 .vscode/
+.idea/
+*.cr.swap
