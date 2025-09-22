@@ -1,13 +1,13 @@
 # Compiled and build artifacts
-*.crystal
 *.o
-*.obj
-build/
-dist/
+max_finder
 
 # Dependencies
-lib/
-shard.lock
+venv/
+node_modules/
+__pycache__/
+dist/
+build/
 
 # Logs and temp files
 *.log
@@ -22,4 +22,3 @@ shard.lock
 # Editors
 .vscode/
 .idea/
-*.cr.swap
