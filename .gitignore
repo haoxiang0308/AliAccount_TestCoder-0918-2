@@ -1,8 +1,11 @@
 # Compiled and build artifacts
-*.pl
+__pycache__/
+*.pyc
 
 # Dependencies
-5kxsN8cHq8.pl
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
@@ -17,7 +20,3 @@
 # Editors
 .vscode/
 .idea/
-
-# System/Environment files
-.DS_Store
-Thumbs.db
