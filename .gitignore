@@ -1,1 +1,29 @@
-(empty — output nothing)
+# Docker
+docker-compose-*.yml
+
+# Environment
+.env
+.env.local
+.env.*
+
+# IDEs
+.vscode/
+.idea/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+dist/
+build/
+
+# Dependencies
+.venv/
+venv/
+node_modules/
