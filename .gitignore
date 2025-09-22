@@ -1,20 +1,31 @@
-#Temporary and binary files
-*.pp
+# Compiled and build artifacts
+*.pdf
+Rplots.pdf
 
-#Logs and temp files
+# Dependencies
+renv/
+
+# Logs and temp files
 *.log
 *.tmp
 *.swp
 
-#Environment
+# Environment
 .env
 .env.local
 .env.*
 
-#Editors
+# Editors
 .vscode/
 .idea/
 
-#System files
-.DS_Store
-Thumbs.db
+# R-specific ignores
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.RData
+*.rds
+
+# Original rules preserved
+*.log
