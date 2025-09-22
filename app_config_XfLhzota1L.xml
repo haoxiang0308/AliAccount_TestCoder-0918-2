@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<applicationConfiguration>
+    <!-- Database Configuration -->
+    <database>
+        <host>localhost</host>
+        <port>3306</port>
+        <name>myapp_db</name>
+        <username>db_user</username>
+        <password>secure_password</password>
+        <connectionTimeout>30</connectionTimeout>
+    </database>
+
+    <!-- Server Configuration -->
+    <server>
+        <port>8080</port>
+        <host>0.0.0.0</host>
+        <maxThreads>100</maxThreads>
+        <requestTimeout>60</requestTimeout>
+    </server>
+
+    <!-- Logging Configuration -->
+    <logging>
+        <level>INFO</level>
+        <file>/var/log/myapp/application.log</file>
+        <maxFileSize>10MB</maxFileSize>
+        <maxBackupIndex>5</maxBackupIndex>
+    </logging>
+
+    <!-- Cache Configuration -->
+    <cache>
+        <provider>redis</provider>
+        <host>localhost</host>
+        <port>6379</port>
+        <defaultExpiration>3600</defaultExpiration>
+    </cache>
+
+    <!-- Feature Toggles -->
+    <features>
+        <enableNewUI>true</enableNewUI>
+        <enableBetaFeatures>false</enableBetaFeatures>
+    </features>
+
+    <!-- Application Settings -->
+    <settings>
+        <appName>MyApplication</appName>
+        <version>1.0.0</version>
+        <environment>production</environment>
+        <debug>false</debug>
+    </settings>
+</applicationConfiguration>
