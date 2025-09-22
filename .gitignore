@@ -1,45 +1,41 @@
-# Julia-specific compiled files and cache
-*.ji
-*.so
-*.dll
-*.dylib
-*.a
-*.lib
-*.o
-*.obj
+(unreal_project/Intermediate/)
+(unreal_project/Saved/)
+(unreal_project/Content/ContentVariants/)
+(unreal_project/DerivedDataCache/)
 *.exe
-
-# Julia environment and build artifacts
-julia-*/
-build/
-dist/
-
-# Dependency directories
-.venv/
-venv/
-node_modules/
-
-# Logs and temp files
+*.dll
+*.so
+*.a
+*.obj
+*.out
+*.pyc
+__pycache__/
 *.log
 *.tmp
 *.swp
-
-# Environment files
-.env
-.env.local
-.env.*
-
-# System files
+*.swo
 .DS_Store
 Thumbs.db
-
-# Compressed files
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+.env
+.env.local
+*.env.*
+.vscode/
+.idea/
+dist/
+build/
+target/
+.gradle/
+node_modules/
+venv/
+.venv/
+.mypy_cache/
+.pytest_cache/
+coverage/
+htmlcov/
+.coverage
 *.zip
 *.gz
+*.tar
 *.tgz
 *.bz2
 *.xz
@@ -55,7 +51,7 @@ Thumbs.db
 *.Z
 *.lz
 *.lzo
-
-# Editors and IDEs
-.vscode/
-.idea/
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
