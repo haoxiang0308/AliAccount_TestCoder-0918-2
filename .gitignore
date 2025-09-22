@@ -1,12 +1,10 @@
-# Compiled and build artifacts
-*.zig-cache/
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+#Compiled and build artifacts
+*.pyc
+pycache/
+dist/
 
-# Dependencies
-zig*/
+#Environment
+.env.local
+
+#Editors
+.vscode/
