@@ -1,7 +1,10 @@
-#Temporary and system files
-*.pl
-*.tmp
-*.swp
+#Compiled and build artifacts
+*.js
+dist/
+build/
+
+#Dependencies
+node_modules/
 
 #Environment
 .env
@@ -10,3 +13,13 @@
 
 #Editors
 .vscode/
+.idea/
+
+#Logs and temp files
+*.log
+*.tmp
+*.swp
+
+#System files
+.DS_Store
+Thumbs.db
