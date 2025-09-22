@@ -1,30 +1,26 @@
-#CI/CD and configuration
-*.yml
+# Solidity and build artifacts
+*.solc
+*.abi
+*.bin
+*.metadata.json
 
-#Environment
+# Dependencies
+node_modules/
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment files
 .env
 .env.local
 .env.*
-
-#Editor/IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-
-#Logs and temp files
-*.log
-*.tmp
-
-#Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-dist/
-build/
-
-#Dependencies
-.venv/
-venv/
-node_modules/
