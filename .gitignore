@@ -1,13 +1,19 @@
-#Compiled and build artifacts
-*.pyc
-pycache/
-dist/
+# Compiled and build artifacts
+*.php
+*.html
 
-#Dependencies
-node_modules/
-
-#Environment
+# Environment
+.env
 .env.local
+.env.*
 
-#Editors
+# Editors
 .vscode/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Original rules preserved
+*.log
