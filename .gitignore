@@ -1,22 +1,15 @@
 # Compiled and build artifacts
-*.ml.exe
-*.ml.o
-*.ml.obj
-*.ml.cmi
-*.ml.cmo
-*.ml.cmx
-*.ml.cma
-*.ml.cmxa
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+*.deps.json
+*.runtimeconfig.json
 
-# OCaml specific
-*.cmi
-*.cmo
-*.cmx
-*.cma
-*.cmxa
-*.annot
-_build/
-*.merlin
+# Dependencies
+packages/
+*.deb
 
 # Logs and temp files
 *.log
