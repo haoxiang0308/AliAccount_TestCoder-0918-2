@@ -1,0 +1,19 @@
+.button-with-shadow {
+  background-color: #4CAF50; /* Зеленый фон */
+  border: none; /* Убрать границу */
+  color: white; /* Белый цвет текста */
+  padding: 15px 32px; /* Внутренние отступы */
+  text-align: center; /* Выравнивание текста по центру */
+  text-decoration: none; /* Убрать подчеркивание */
+  display: inline-block; /* Отображение как строчный блок */
+  font-size: 16px; /* Размер шрифта */
+  margin: 4px 2px; /* Внешние отступы */
+  cursor: pointer; /* Курсор в виде руки */
+  border-radius: 8px; /* Скругленные углы */
+  box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2); /* Тень */
+  transition: 0.3s; /* Плавный переход */
+}
+
+.button-with-shadow:hover {
+  box-shadow: 0 8px 16px 0 rgba(0,0,0,0.2); /* Более выраженная тень при наведении */
+}

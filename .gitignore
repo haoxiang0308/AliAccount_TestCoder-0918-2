@@ -1,13 +1,21 @@
-#MATLAB compiled files
-*.m~
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+dist/
+build/
 
-#Environment
-.env
+# Dependencies
+node_modules/
 
-#Logs and temp files
+# Logs and temp files
 *.log
 *.tmp
 *.swp
 
-#Editors
+# Environment
+.env
+.env.local
+
+# Editors
 .vscode/
+.idea/
