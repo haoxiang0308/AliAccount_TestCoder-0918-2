@@ -1,27 +1,20 @@
 # Compiled and build artifacts
-*.class
 *.o
 *.obj
-*.exe
-*.dll
+*.mod
 *.so
-*.a
+*.dll
+*.exe
 *.out
-*.pyc
-__pycache__/
-dist/
-build/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
+
+# Fortran-specific
+*.smod
+*.f90~
 
 # Dependencies
-node_modules/
-venv/
 .venv/
-julia-*/
-zig*/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
@@ -32,7 +25,7 @@ zig*/
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
 # Editors
 .vscode/
