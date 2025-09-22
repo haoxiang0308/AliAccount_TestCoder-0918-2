@@ -1,6 +1,10 @@
 # Compiled and build artifacts
-__pycache__/
 *.pyc
+__pycache__/
+*.o
+*.obj
+dist/
+build/
 
 # Dependencies
 .venv/
