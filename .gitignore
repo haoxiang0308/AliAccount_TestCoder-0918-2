@@ -1,25 +1,13 @@
-# Byte-compiled / optimized / DLL files
-__pycache__/
+#Compiled and build artifacts
 *.pyc
-*.pyo
-*.pyd
-*.pyc
-
-# Distribution / packaging
+pycache/
 dist/
-build/
 
-# Environment
-.env
+#Dependencies
+node_modules/
+
+#Environment
 .env.local
-.env.*
 
-# IDEs and editors
+#Editors
 .vscode/
-.idea/
-*.swp
-*.swo
-
-# Logs and temp files
-*.log
-*.tmp
