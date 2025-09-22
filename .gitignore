@@ -1,1 +1,12 @@
-*.tex
+# Build artifacts and dependencies
+dist/
+build/
+*.rb
+
+# Environment and local config
+.env
+.env.local
+.env.*
+
+# Editors and IDEs
+.vscode/
