@@ -1,16 +1,7 @@
 # Compiled and build artifacts
-*.pyc
-pycache/
-dist/
-build/
-
-# Dependencies
-.venv/
-venv/
-node_modules/
+*.sql~*
 
 # Environment
-.env
 .env.local
 
 # Editors
