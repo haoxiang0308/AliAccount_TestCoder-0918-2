@@ -1,0 +1,8 @@
+# Compiled and build artifacts
+*.html
+
+# Environment
+.env.local
+
+# Editors
+.vscode/
