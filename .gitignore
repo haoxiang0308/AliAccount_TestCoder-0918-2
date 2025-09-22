@@ -1,15 +1,22 @@
 # Compiled and build artifacts
-*.pyc
-pycache/
-*.o
-*.obj
-dist/
-build/
+*.ml.exe
+*.ml.o
+*.ml.obj
+*.ml.cmi
+*.ml.cmo
+*.ml.cmx
+*.ml.cma
+*.ml.cmxa
 
-# Dependencies
-.venv/
-venv/
-node_modules/
+# OCaml specific
+*.cmi
+*.cmo
+*.cmx
+*.cma
+*.cmxa
+*.annot
+_build/
+*.merlin
 
 # Logs and temp files
 *.log
@@ -24,3 +31,7 @@ node_modules/
 # Editors
 .vscode/
 .idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
