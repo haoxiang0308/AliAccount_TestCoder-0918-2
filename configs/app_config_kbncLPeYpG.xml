@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<applicationConfiguration>
+    <!-- 应用基本信息 -->
+    <application>
+        <name>MyWebApplication</name>
+        <version>1.0.0</version>
+        <description>示例Web应用程序配置</description>
+    </application>
+    
+    <!-- 数据库配置 -->
+    <database>
+        <host>localhost</host>
+        <port>3306</port>
+        <username>dbuser</username>
+        <password>dbpassword</password>
+        <databaseName>myappdb</databaseName>
+        <connectionTimeout>30</connectionTimeout>
+    </database>
+    
+    <!-- 服务器配置 -->
+    <server>
+        <port>8080</port>
+        <host>0.0.0.0</host>
+        <maxThreads>200</maxThreads>
+        <sslEnabled>false</sslEnabled>
+    </server>
+    
+    <!-- 日志配置 -->
+    <logging>
+        <level>INFO</level>
+        <file>/var/log/myapp/application.log</file>
+        <maxFileSize>10MB</maxFileSize>
+        <maxBackupIndex>5</maxBackupIndex>
+    </logging>
+    
+    <!-- 缓存配置 -->
+    <cache>
+        <provider>Redis</provider>
+        <host>localhost</host>
+        <port>6379</port>
+        <defaultExpiration>3600</defaultExpiration>
+    </cache>
+    
+    <!-- 安全配置 -->
+    <security>
+        <jwtSecret>mySecretKey</jwtSecret>
+        <tokenExpiration>86400</tokenExpiration>
+        <bcryptRounds>12</bcryptRounds>
+    </security>
+    
+    <!-- 自定义业务参数 -->
+    <customParameters>
+        <maxUploadSize>50MB</maxUploadSize>
+        <allowedFileTypes>jpg,png,gif,pdf,doc,docx</allowedFileTypes>
+        <emailNotificationEnabled>true</emailNotificationEnabled>
+        <maintenanceMode>false</maintenanceMode>
+    </customParameters>
+</applicationConfiguration>
