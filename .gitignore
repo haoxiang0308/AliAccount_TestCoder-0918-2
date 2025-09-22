@@ -1,12 +1,31 @@
-# Build artifacts and dependencies
-dist/
-build/
-*.rb
+# Compiled and build artifacts
+*.ml.exe
+*.ml.o
+*.ml.cmx
+*.ml.cmi
+*.ml.cmo
+*.ml.cma
+*.ml.cmxa
+*.ml.cmxs
 
-# Environment and local config
+# Dependencies
+julia-*/
+zig-*/
+
+# Environment
 .env
 .env.local
 .env.*
 
-# Editors and IDEs
+# Editors
 .vscode/
+.idea/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# System files
+.DS_Store
+Thumbs.db
