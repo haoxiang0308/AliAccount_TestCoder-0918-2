@@ -1,26 +1,6 @@
-#Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-dist/
-build/
+# System files
+*.xml
 
-#Dependencies
-.venv/
-venv/
-node_modules/
-
-#Logs and temp files
-*.log
-*.tmp
-*.swp
-
-#Environment
-.env
-.env.local
-.env.*
-
-#Editors
-.vscode/
-.idea/
+# If KXShsxhu.xml is a one-off or generated file, you may keep the above rule.
+# However, if it's a legitimate config or data file needed in version control,
+# then this rule should be removed and the file should be tracked.
