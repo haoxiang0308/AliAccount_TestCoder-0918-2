@@ -1,1 +1,25 @@
-(EMPTY OUTPUT — No build artifacts, dependencies, or temporary files detected; only source files present.)
+#Compiled and build artifacts
+*.pyc
+__pycache__/
+dist/
+build/
+
+#Dependencies
+node_modules/
+
+#Environment
+.env
+.env.local
+
+#Editors
+.vscode/
+.idea/
+
+#Logs and temp files
+*.log
+*.tmp
+*.swp
+
+#System files
+.DS_Store
+Thumbs.db
