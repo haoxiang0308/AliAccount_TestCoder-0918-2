@@ -1,29 +1,25 @@
-#Temporary and build artifacts
-Makefile_d8cb0f38
+# Compiled and build artifacts
+*.ml.d
 
-#Compiled and build artifacts
-*.pyc
-pycache/
-*.o
-*.obj
-dist/
-build/
+# Dependencies
+julia-*/
+zig*/
 
-#Dependencies
-.venv/
-venv/
-node_modules/
-
-#Logs and temp files
+# Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
-#Environment
+# Environment
 .env
 .env.local
 .env.*
 
-#Editors
+# Editors
 .vscode/
 .idea/
+
+# System/Environment files
+.DS_Store
+Thumbs.db
