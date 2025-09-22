@@ -1,13 +1,13 @@
 # Compiled and build artifacts
-*.crystal
-*.o
-*.obj
+*.pyc
+__pycache__/
 dist/
 build/
 
 # Dependencies
-libs/
-shard.lock
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
@@ -17,7 +17,6 @@ shard.lock
 # Environment
 .env
 .env.local
-.env.*
 
 # Editors
 .vscode/
