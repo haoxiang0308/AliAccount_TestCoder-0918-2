@@ -1,10 +1,25 @@
-# Compiled and build artifacts
-*.php~
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pyc
+
+# Distribution / packaging
+dist/
+build/
 
 # Environment
 .env
 .env.local
 .env.*
 
-# Editors
+# IDEs and editors
 .vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
