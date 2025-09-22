@@ -1,26 +1,17 @@
 #Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-dist/
-build/
+*.bas
 
-#Dependencies
-.venv/
-venv/
-node_modules/
+#VBA source files are typically not ignored unless generated
+#But if this is a generated file, it should be ignored
+#However, by default we do not ignore source files like .bas
 
-#Logs and temp files
+#Preserve original rule
 *.log
-*.tmp
-*.swp
+
+#Editors
+.vscode/
 
 #Environment
 .env
 .env.local
-*.env.*
-
-#Editors
-.vscode/
-.idea/
+.env.*
