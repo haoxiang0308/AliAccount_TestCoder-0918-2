@@ -1,5 +1,5 @@
-#Temporary files and build artifacts
-dockerfile_*
+#Temp files
+*.pp
 
 #Logs and temp files
 *.log
@@ -14,3 +14,20 @@ dockerfile_*
 #Editors
 .vscode/
 .idea/
+
+#Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+dist/
+build/
+
+#Dependencies
+.venv/
+venv/
+node_modules/
+
+#System files
+.DS_Store
+Thumbs.db
