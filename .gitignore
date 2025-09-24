@@ -1,1 +1,1 @@
-Nothing needs to be ignored in this case. The added file `current_datetime.ps1` is a PowerShell script file, which is source code and should be tracked in version control. There are no build artifacts, dependencies, or temporary files in the changes that require ignoring.
+(empty)
