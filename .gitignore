@@ -1,1 +1,87 @@
-Nothing needs to be ignored in this case. The added file 'form.html' is a source code file that should be tracked in version control. There are no build artifacts, dependencies, or temporary files in the changes that require ignoring.
+```
+# Log files
+*.txt
+
+# Environment and config
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Temp files
+*.tmp
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage*
+.nosetests
+
+# Build results
+build/
+.svn/
+*.egg-info/
+.eggs/
+
+# Node
+node_modules/
+
+# Compiled
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
+*.out
+
+# Compressed
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+```
