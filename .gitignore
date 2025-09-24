@@ -1,5 +1,1 @@
-```
-# Thrift generated files
-*.thrift.gen-*/
-gen-*/
-```
+Nothing should be ignored based on the provided changes - only a Scala source file was added without any build artifacts, dependencies, or temporary files.
