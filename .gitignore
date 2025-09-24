@@ -1,1 +1,1 @@
-Nothing to ignore - the change list contains only a source file (.asm) which should not be ignored.
+(redis_set_key_12345.py is a source file, and there are no build artifacts, dependencies, or temp files in the changes, so output nothing)
