@@ -1,35 +1,42 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
+# Image files
+*.png
 
-# Dependencies
-.venv/
-venv/
-node_modules/
-
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
 *.swp
+*.swo
+
+# Logs
+*.log
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
 .idea/
 
-# Django specific
-*.pyc
+# Python
 __pycache__/
-*.log
-local_settings.py
-db.sqlite3
-media/
-staticfiles/
+*.pyc
+*.pyo
+*.pyd
+
+# Build directories
+dist/
+build/
+target/
+
+# Dependencies
+node_modules/
+.venv/
+venv/
+.env
+
+# System files
+.DS_Store
+Thumbs.db
 ```
