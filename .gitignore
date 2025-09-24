@@ -1,1 +1,1 @@
-Nothing to ignore - the added file 'backup_script.sh' is a source file that should be tracked in version control.
+Nothing to output - the change list contains only a source file (greeting_widget.dart) with no build artifacts, dependencies, or temp files that need to be ignored.
