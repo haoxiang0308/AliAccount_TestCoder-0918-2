@@ -1,25 +1,12 @@
 ```
-# Backup directories
-backups/
+# Compiled and build artifacts
+*.css
 
-# Temporary and generated files
+# Logs and temp files
 *.tmp
-*.swp
-*.swo
-
-# Logs
 *.log
 
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editor/IDE files
+# Editors
 .vscode/
 .idea/
-
-# OS generated files
-.DS_Store
-Thumbs.db
 ```
