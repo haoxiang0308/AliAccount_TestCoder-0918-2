@@ -1,18 +1,39 @@
-```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
+```fsharp
+# Bytecode and compiled files
+*.fsi
+*.dll
+*.exe
+*.pdb
+*.optdata
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
 
-# Logs and temp files
+# Build output
+bin/
+obj/
+out/
+
+# Dependencies
+packages/
+paket-files/
+
+# Logs
 *.log
-*.tmp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editor files
+.vs/
+.vim/
 *.swp
+*.swo
 
-# Editors
-.vscode/
-.idea/
-
-# System files
+# OS generated files
 .DS_Store
 Thumbs.db
 ```
