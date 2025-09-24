@@ -1,1 +1,30 @@
-Nothing to output - the change list contains only a source file (greeting_widget.dart) with no build artifacts, dependencies, or temp files that need to be ignored.
+```
+# API output files
+api_output_*.json
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Dependencies
+node_modules/
+.venv/
+venv/
+.env/
+```
