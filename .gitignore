@@ -1,1 +1,29 @@
-(binary_classifier_2f3b1a9e.py is a source file, not a build artifact or dependency)
+```
+# Temp files
+*.tmp
+temp_*
+
+# Python
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+.env.
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+```
