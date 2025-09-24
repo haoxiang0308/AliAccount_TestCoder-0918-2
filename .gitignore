@@ -1,1 +1,20 @@
-(numbers_54321.go is a source code file, so no .gitignore rules needed)
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
+```
