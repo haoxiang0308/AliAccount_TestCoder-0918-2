@@ -1,0 +1,26 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Alice",
+      "email": "alice@example.com"
+    },
+    {
+      "id": 2,
+      "name": "Bob",
+      "email": "bob@example.com"
+    }
+  ],
+  "posts": [
+    {
+      "id": 101,
+      "title": "Introduction to JSON",
+      "author_id": 1
+    },
+    {
+      "id": 102,
+      "title": "Working with APIs",
+      "author_id": 2
+    }
+  ]
+}
