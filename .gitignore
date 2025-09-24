@@ -1,8 +1,1 @@
-```
-# SQL query files (if they are temporary/generated)
-*.sql
-
-# If this is a database project, you might want to be more specific
-# For now, assuming query files might be temporary
-query_*.sql
-```
+Nothing to ignore - the added file is a source code file (.zig) which should be tracked in version control.
