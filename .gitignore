@@ -1,1 +1,24 @@
-Nothing to output - the changes only include a README markdown file which is a source/config file and should not be ignored.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.mod
+*.smod
+
+# Dependencies
+build/
+dist/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
