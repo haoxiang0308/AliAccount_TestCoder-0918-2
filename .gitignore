@@ -1,1 +1,30 @@
-Nothing should be ignored based on the provided changes - only a Scala source file was added without any build artifacts, dependencies, or temporary files.
+```
+# Compiled files
+*.cmi
+*.cmo
+*.cma
+*.cmx
+*.cmxa
+*.o
+*.obj
+
+# Build artifacts
+_dbuild/
+_build/
+*.native
+*.byte
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
+```
