@@ -1,4 +1,1 @@
-```
-# CI/CD
-.gitlab-ci.yml
-```
+Nothing should be ignored since the only added file is a SQL query file, which is a source code file and should be tracked in version control.
