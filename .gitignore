@@ -1,36 +1,6 @@
 ```
-# Compiled files
-*.class
-
-# Dependencies
-lib/
-libs/
-jars/
-target/
-build/
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Logs and temp files
-*.log
-*.tmp
-*.temp
-
-# Environment
+# Environment files
 .env
 .env.local
 *.env.*
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# System files
-.DS_Store
-Thumbs.db
 ```
