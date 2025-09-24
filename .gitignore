@@ -1,21 +1,25 @@
-```
-# Swap files and temporary files
+```fsharp
+# F# specific
+*.fsx
+*.fsi
+*.dll
+*.exe
+*.pdb
+*.cache
+*.log
+
+# Dependencies
+packages/
+bin/
+obj/
+
+# Editor/IDE
+.vs/
+.vim/
 *.swp
 *.swo
-*~
-swap_*.txt
 
-# Executables
-swap_program
-
-# Build artifacts
-*.o
-*.obj
-*.out
-build/
-dist/
-
-# Logs and temp files
-*.log
-*.tmp
+# System
+.DS_Store
+Thumbs.db
 ```
