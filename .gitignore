@@ -1,29 +1,8 @@
 ```
-# Terraform
-.terraform/
-*.tfstate
-*.tfstate.*
-*.tfvars
-*.tfplan
-.terraform.lock.hcl
-
-# Logs and temp files
-*.log
+# Temp files
 *.tmp
-*.swp
+random_output_*.txt
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# OS
-.DS_Store
-Thumbs.db
+# Logs
+*.log
 ```
