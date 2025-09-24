@@ -1,16 +1,39 @@
 ```
-# Database dump files
-*.sql
+# Compiled and build artifacts
+*.dll
+*.exe
+*.pdb
+*.unity3d
+*.asset
+*.prefab
+*.meta
 
-# Temporary files
-*.tmp
-*.temp
+# Dependencies
+Library/
+Temp/
+Obj/
+Build/
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
-# Environment files
+# Environment
 .env
 .env.local
-*.env.*
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Unity specific
+[OutputLog.txt](OutputLog.txt)
+crashlytics-build.properties
+unity_scripts/*.meta
 ```
