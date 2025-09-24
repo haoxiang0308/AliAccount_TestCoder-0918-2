@@ -1,1 +1,38 @@
-(empty)
+```
+# Ada build artifacts
+*.ali
+*.o
+*.obj
+*.so
+*.dll
+*.exe
+
+# Dependencies
+lib/
+**/build/
+**/dist/
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage and testing
+coverage/
+htmlcov/
+*.coverage
+
+# System files
+.DS_Store
+Thumbs.db
+```
