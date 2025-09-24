@@ -1,9 +1,16 @@
 ```
-# Terraform/Infrastructure as Code
-*.tfstate
-*.tfstate.*
-*.tfvars
-*.hcl
+# Compiled and build artifacts
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Dependencies
+target/
+Cargo.lock
 
 # Logs and temp files
 *.log
@@ -13,13 +20,40 @@
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
 .idea/
 
-# OS generated files
+# System files
 .DS_Store
 Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python specific
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+.Pytest_cache/
+
+# Node specific
+node_modules/
+
+# Virtual environments
+venv/
+.venv/
+env/
+.ENV/
+
+# Build directories
+build/
+dist/
 ```
