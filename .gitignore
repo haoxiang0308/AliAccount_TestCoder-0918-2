@@ -1,1 +1,5 @@
-Nothing to output - the change list contains only a source code file (.dart) and no build artifacts, dependencies, or temp files that need to be ignored.
+(book.xml is a source/config file, no build artifacts, dependencies, or temp files detected in changes - no ignores needed)
+
+```gitignore
+
+```
