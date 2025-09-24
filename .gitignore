@@ -1,42 +1,53 @@
 ```
-# Compiled and build artifacts
-*.vcd
-*.fst
-*.vvp
-*.bin
-*.out
-*.obj
-*.o
+# Docker
+docker-compose_*.yml
 
-# Dependencies
-*.lib
-*.a
-*.so
-*.dll
+# Environment
+.env
+.env.local
+.env.*
 
-# Logs and temp files
+# Logs
 *.log
+
+# Temporary files
 *.tmp
 *.swp
-*.bak
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+target/
+.gradle/
+
+# Compiled files
+*.pyc
+*.class
+*.o
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+*.out
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
 # Editors
-.vim/
 .vscode/
 .idea/
-
-# Simulation and synthesis outputs
-sim_*/
-synth_*/
-*.vcd
-*.fst
-*.ghw
-*.sdf
-*.spef
-*.sdc
-*.sdf
-*.vdb
-
-# Project specific
-adder_4bit.v
 ```
