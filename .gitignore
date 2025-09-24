@@ -1,11 +1,15 @@
-```bash
-# Shell script backup files
-*.sh~
-
-# Temporary files
-*.tmp
-*.swp
-
-# Logs
+```
+# LaTeX build artifacts
+*.aux
 *.log
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.pdf
 ```
