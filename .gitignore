@@ -1,11 +1,21 @@
-```bash
-# Shell script backup files
-*.sh~
+```
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfplan
+*.lock.hcl
 
-# Temporary files
-*.tmp
-*.swp
+# Dependencies
+.terraform.lock.hcl
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+
+# Environment
+.env
+.env.local
+.env.*
 ```
