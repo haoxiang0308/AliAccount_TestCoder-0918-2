@@ -1,1 +1,4 @@
-Nothing should be ignored based on the provided changes. The Jenkinsfile is a source/config file that should be tracked in version control.
+```
+# GraphQL schema files
+schema.graphql
+```
