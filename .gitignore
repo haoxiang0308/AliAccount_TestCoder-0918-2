@@ -1,1 +1,1 @@
-Nothing to output - the change list contains only a PowerShell script file (.ps1) which is a source code file, and there are no build artifacts, dependencies, or temporary files that need to be ignored.
+Nothing to ignore - the change list contains only a source file (.asm) which should not be ignored.
