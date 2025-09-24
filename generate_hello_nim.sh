@@ -1,0 +1,1 @@
+echo 'echo "Hello, Nim!"' > hello_$(openssl rand -hex 4).nim
