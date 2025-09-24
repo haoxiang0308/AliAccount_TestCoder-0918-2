@@ -1,4 +1,25 @@
 ```
-# Configuration files
-*.xml
+# Compiled and build artifacts
+*.fs
+*.fsx
+*.fsi
+
+# Dependencies
+.paket/
+packages/
+bin/
+obj/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
