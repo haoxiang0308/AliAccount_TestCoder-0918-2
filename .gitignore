@@ -1,1 +1,48 @@
-(empty)
+```
+# Compiled and build artifacts
+*.dll
+*.exe
+*.obj
+*.pdb
+*.sln
+*.user
+*.userosscache
+*.suo
+*.cache
+*.nupkg
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+[Tt]est[Rr]esults/
+[Bb]uild/
+[Dd]ist/
+
+# Dependencies
+packages/
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.egg-info/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
