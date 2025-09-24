@@ -1,1 +1,4 @@
-Nothing should be ignored in this case, as the added file `CalculatorTest_12345.java` is a source code file that should be tracked in version control. There are no build artifacts, dependencies, or temporary files in the changes that require ignoring.
+```
+# Configuration files
+*.hcl
+```
