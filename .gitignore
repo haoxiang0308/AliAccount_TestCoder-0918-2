@@ -1,22 +1,36 @@
 ```
-# Compiled and build artifacts
-*.beam
+# Assembly build artifacts
 *.o
 *.obj
+*.out
+*.exe
+*.dll
+*.so
+*.a
 
 # Dependencies
-ebin/
-deps/
-_build/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+target/
+.gradle/
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# System
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
 
 # Environment
 .env
