@@ -1,12 +1,21 @@
 ```
-# Compiled and build artifacts
-*.css
+# Swap files and temporary files
+*.swp
+*.swo
+*~
+swap_*.txt
+
+# Executables
+swap_program
+
+# Build artifacts
+*.o
+*.obj
+*.out
+build/
+dist/
 
 # Logs and temp files
-*.tmp
 *.log
-
-# Editors
-.vscode/
-.idea/
+*.tmp
 ```
