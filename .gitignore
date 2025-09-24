@@ -1,5 +1,4 @@
-(book.xml is a source/config file, no build artifacts, dependencies, or temp files detected in changes - no ignores needed)
-
-```gitignore
-
+```
+# Backup and temp files
+*.sh
 ```
