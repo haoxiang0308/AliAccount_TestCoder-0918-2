@@ -1,0 +1,11 @@
+{
+  "name": "http-data-service-app",
+  "version": "1.0.0",
+  "description": "Simple Angular service for HTTP requests",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["angular", "service", "http"],
+  "author": "",
+  "license": "ISC"
+}
