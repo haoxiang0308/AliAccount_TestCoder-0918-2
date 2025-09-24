@@ -1,3 +1,7 @@
-(restart_service_playbook_12345.yml is a source/config file, and there are no build artifacts, dependencies, or temp files in the changes)
+```
+# SQL query files (if they are generated/temporary)
+*.sql
 
-(empty — output nothing)
+# If query files are build artifacts or temporary outputs
+query_*.sql
+```
