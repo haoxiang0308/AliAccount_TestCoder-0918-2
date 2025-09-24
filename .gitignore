@@ -1,1 +1,8 @@
-(empty)
+```
+# Protobuf generated files
+*.pb.go
+*.pb.js
+*.pb.ts
+*.py
+gen/
+```
