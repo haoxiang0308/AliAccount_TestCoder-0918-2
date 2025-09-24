@@ -1,11 +1,48 @@
 ```
-# Swap files
+# Compiled and build artifacts
+*.fsx
+*.fsi
+*.dll
+*.exe
+*.so
+*.a
+*.o
+*.obj
+*.out
+
+# Dependencies
+.paket/
+packages/
+node_modules/
+venv/
+.venv/
+
+# Logs and temp files
+*.log
+*.tmp
 *.swp
 *.swo
 
-# Temporary files
-*.tmp
+# Editors
+.vscode/
+.idea/
+*.userprefs
+*.user
 
-# Logs
-*.log
+# Build directories
+bin/
+obj/
+out/
+target/
+build/
+dist/
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
