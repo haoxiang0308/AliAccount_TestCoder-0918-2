@@ -1,1 +1,1 @@
-Nothing to ignore - the change list contains only a source code file (.adb) which should not be ignored.
+Nothing needs to be ignored for this change list. The added file `adder_4bit.v` is a source code file (Verilog), and there are no build artifacts, dependencies, or temporary files in the changes.
