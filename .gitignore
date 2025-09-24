@@ -1,18 +1,39 @@
 ```
-# Compiled and build artifacts
-*.js
+# Configuration and deployment files
+*.yaml
+*.yml
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# Kubernetes/Deployment artifacts
+*.yaml
+*.yml
 
-# Environment
+# Environment and secrets
 .env
 .env.local
 .env.*
 
-# Editors
-.vscode/
-.idea/
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.egg-info/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
 ```
