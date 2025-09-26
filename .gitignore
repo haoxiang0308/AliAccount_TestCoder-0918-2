@@ -1,3 +1,30 @@
-(nodejs-app-deployment.yaml is a deployment configuration file, which appears to be a source/config file rather than a build artifact, dependency, or temp file)
+```
+# Zig build artifacts
+zig-cache/
+zig-out/
+*.zig-cache
 
-(empty — output nothing)
+# Dependencies
+.zigmod/
+deps/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+```
