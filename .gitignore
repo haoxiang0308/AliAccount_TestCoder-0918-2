@@ -1,1 +1,44 @@
-Nothing should be ignored since only a source file (WelcomeComponent.jsx) was added and no build artifacts, dependencies, or temporary files are present in the changes.
+```
+# R-specific files
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# Compiled and build artifacts
+*.o
+*.so
+*.dll
+*.dylib
+*.class
+
+# Dependencies
+.Rprofile
+renv/
+packrat/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage and testing
+coverage/
+htmlcov/
+.coverage
+
+# System files
+.DS_Store
+Thumbs.db
+```
