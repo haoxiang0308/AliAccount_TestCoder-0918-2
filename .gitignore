@@ -1,3 +1,35 @@
-Nothing should be ignored in this case, as only a single Java source file was added without any build artifacts, dependencies, or temporary files.
+```
+# Compiled and build artifacts
+*.class
+*.jar
+*.war
+*.ear
+*.apk
+*.aar
 
-(empty output)
+# Dependencies
+.gradle/
+build/
+target/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Environment
+.env
+.env.local
+.env.
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
