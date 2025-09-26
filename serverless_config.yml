@@ -1,0 +1,22 @@
+service: my-nodejs-service
+
+provider:
+  name: aws
+  runtime: nodejs18.x
+  region: us-east-1 # You can change this to your preferred region
+
+functions:
+  hello:
+    handler: index.handler # Assumes your handler function is named 'handler' in index.js
+    events:
+      - http:
+          path: hello
+          method: get
+
+# Optional: Define resources here if needed
+# resources:
+#   Resources:
+#     MyBucket:
+#       Type: AWS::S3::Bucket
+#       Properties:
+#         BucketName: my-bucket
