@@ -1,32 +1,30 @@
 ```
-# Compiled and build artifacts
-*.class
-*.jar
-*.war
-*.ear
-target/
-
-# Dependencies
-lib/
-project/target/
-*.iml
-*.ipr
-*.iws
-
-# Scala specific
-*.tasty
-*.scala_*.*
-
-# Editors
-.idea/
-*.swp
-*.swo
-
-# Logs and temp files
+# R-specific ignores
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+*.RData
+*.Rds
+*.rds
+*.Rapp.history
 *.log
-*.tmp
+*~
 
-# Environment
+# Dependencies and packages
+library/
+.packages/
+*.so
+*.dll
+*.dylib
+
+# Temporary files
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+
+# Environment files
 .env
 .env.local
 *.env.*
