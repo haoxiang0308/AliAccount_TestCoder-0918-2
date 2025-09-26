@@ -1,1 +1,4 @@
-Nothing to output - the added file 'user_interface_2357.ts' is a TypeScript source file and should not be ignored.
+```
+# Configuration files
+*.hcl
+```
