@@ -1,19 +1,106 @@
 ```
 # Compiled and build artifacts
-*.pl~
+*.exe
+*.dll
+*.so
+*.o
+*.obj
+*.out
+*.dll.config
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.dylib
+*.class
+*.jar
+*.war
+*.ear
+*.swf
+*.swc
+*.cache
+*.compiled
+*.nupkg
+packages/
+bin/
+obj/
+out/
+dist/
+build/
+
+# Dependencies
+node_modules/
+.nuget/
+packages/
+lib/
+vendor/
+target/
+.gradle/
+.cargo/
+Cargo.lock
+go.mod
+go.sum
+.pip/
+.pip-tools/
+requirements.txt
+*.whl
+*.egg
+*.egg-info/
+
+# F# specific
+*.fsproj.user
+*.fsi
+*.fsx
+*.fsscript
+*.userprefs
+*.useros
+*.user
+.vs/
+.vscode/
+*.suo
+*.useros
+*.userprefs
+*~
 
 # Logs and temp files
-*.tmp
 *.log
-
-# Editors
-.vscode/
-.idea/
+*.tmp
+*.temp
+*.bak
+*.backup
 *.swp
 *.swo
+*~
+.DS_Store
+Thumbs.db
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.
+.envrc
+.env.*
+
+# Coverage and testing
+coverage/
+htmlcov/
+.coverage
+*.coverage
+.nyc_output/
+istanbul/
+.jest/
+jest/
+mocha.opts
+.tap
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+Icon?
 ```
