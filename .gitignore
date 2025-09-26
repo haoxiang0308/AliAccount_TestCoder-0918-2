@@ -1,1 +1,10 @@
-Nothing should be ignored based on the provided changes, as only a source code file (HelloWorld.java) was added without any build artifacts, dependencies, or temporary files.
+```
+# R plots and generated images
+*.pdf
+*.png
+
+# R build artifacts
+.Rproj.user/
+.Rhistory
+.Rdata
+```
