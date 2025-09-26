@@ -1,26 +1,88 @@
 ```
-# Environment and config
+# Dependencies
+node_modules/
+
+# Logs
+*.log
+
+# Environment
 .env
 .env.local
-.env.*
+.env.
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
+# Editor
 .vscode/
 .idea/
 
-# System files
+# OS
 .DS_Store
 Thumbs.db
 
-# Compressed files
+# Build outputs
+dist/
+build/
+coverage/
+htmlcov/
+target/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.git/
+.mypy_cache/
+.pytest_cache/
+.hypothesis/
+
+# Node
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+node_modules/
+jspm_packages/
+typings/
+.nyc_output
+coverage/
+*.lcov
+
+# Angular specific
+.angular/
+dist/
+tmp/
+platforms/
+plugins/
+hooks/
+
+# TypeScript
+*.tsbuildinfo
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*~
+.swp
+.swo
+
+# Archives
 *.zip
-*.gz
 *.tar
+*.gz
 *.tgz
 *.bz2
 *.xz
