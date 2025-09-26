@@ -1,16 +1,5 @@
-```
-# Puppet related
-**/modules/
-**/pkg/
-**/var/
-**/.tmp/
-*.pp.bak
-*.rb.bak
+(button_styles.css is a source file, so no ignores needed)
 
-# Common system files
-.DS_Store
-Thumbs.db
+```css
 
-# Logs
-*.log
 ```
