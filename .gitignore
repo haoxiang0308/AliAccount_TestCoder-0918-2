@@ -1,26 +1,24 @@
 ```
-# R-specific ignores
-*.RData
-*.Rhistory
-*.Rproj.user/
-.Rproj.user/
-.Rapp.history
-.Rbuildignore
-*.so
-*.o
+# Compiled and build artifacts
+*.plc
+*.plx
+*.out
 
 # Dependencies
-library/
-lib/
-inst/lib/
+cpan/
+local/
 
-# Build artifacts
-src/*.so
-src/*.o
-src/*.dll
-src/*.dylib
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
 
 # Environment
-.Renviron
-.Rprofile
+.env
+.env.local
+*.env.*
 ```
