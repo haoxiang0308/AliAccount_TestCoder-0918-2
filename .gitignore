@@ -1,12 +1,22 @@
 ```
-# Dependencies
-node_modules/
+# Compiled and build artifacts
+*.m
 
-# Editors
-.vscode/
+# Dependencies
+julia-*/
+*.jl.c
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
 *.env.*
+
+# Editors
+.vscode/
+.idea/
 ```
