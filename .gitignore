@@ -1,4 +1,1 @@
-```
-# Query files
-query_*.sql
-```
+Nothing should be ignored based on the provided changes. The added file `print_list_9f3b1a.groovy` is a source code file that should be tracked in version control.
