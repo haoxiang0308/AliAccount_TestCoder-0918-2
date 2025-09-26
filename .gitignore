@@ -1,27 +1,26 @@
 ```
-# Compiled and build artifacts
-*.beam
-*.ez
-ebin/
-_build/
+# Jenkins artifacts
+*.xml
+*.log
+*.tmp
+*.backup
 
-# Dependencies
-deps/
-_hex/
-mix.lock
+# Environment files
+.env
+.env.local
+*.env.*
 
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
-
-# Logs and temp files
-*.log
 *.tmp
 
-# Environment
-.env
-.env.local
-*.env.*
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
 ```
