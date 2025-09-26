@@ -1,49 +1,28 @@
 ```
 # Compiled and build artifacts
-*.o
-*.obj
-*.a
-*.so
-*.dylib
-*.dll
-*.exe
-*.out
-
-# iOS/Mac specific
-*.ipa
-*.app/
-*.dSYM/
-*.xcarchive/
-build/
-DerivedData/
+*.pyc
+__pycache__/
 
 # Dependencies
-Pods/
-Carthage/
-vendor/
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Editors
-.xcodeproj/
-.xcworkspace/
-*.swp
-*.swo
-
 # Environment
 .env
 .env.local
-.env.
+.env.*
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
+# Editors
+.vscode/
+.idea/
 
-# System
+# System files
 .DS_Store
 Thumbs.db
 ```
