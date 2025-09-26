@@ -1,14 +1,13 @@
 ```
 # Compiled and build artifacts
+*.asm
 *.o
 *.obj
-*.mod
-*.smod
 *.out
-
-# Dependencies
-build/
-dist/
+*.exe
+*.dll
+*.so
+*.a
 
 # Logs and temp files
 *.log
