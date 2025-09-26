@@ -1,47 +1,55 @@
 ```
-# Compiled files
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 *.o
 *.obj
-*.hi
-*.chi
-*.chs
-
-# Build artifacts
-dist/
-build/
-*.so
-*.dylib
+*.exe
 *.dll
+*.so
+*.a
+*.out
 
 # Dependencies
-.stack-work/
-.cabal-sandbox/
-cabal-dev/
-*.cabal.project.local
-cabal.project.local~
-.cabal/
-cabal/
+node_modules/
+venv/
+.venv/
+.env
+.env.local
+.env.*
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Environment
-.env
-.env.local
-*.env.*
+# System files
+.DS_Store
+Thumbs.db
 
 # Coverage
 coverage/
 htmlcov/
 .coverage
+
+# Build directories
+dist/
+build/
+target/
+.gradle/
+
+# Python specific
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+*.so
 
 # Compressed files
 *.zip
