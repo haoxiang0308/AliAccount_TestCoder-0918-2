@@ -1,18 +1,1 @@
-```
-# Compiled and build artifacts
-*.css.map
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-.env.
-
-# Editors
-.vscode/
-.idea/
-```
+Nothing to ignore - the added file `filter_even.js` is a source code file that should be tracked in version control.
