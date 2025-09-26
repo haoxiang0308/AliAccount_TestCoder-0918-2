@@ -1,1 +1,27 @@
-(empty)
+```
+# Compiled and build artifacts
+*.beam
+*.ez
+ebin/
+_build/
+
+# Dependencies
+deps/
+_hex/
+mix.lock
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+```
