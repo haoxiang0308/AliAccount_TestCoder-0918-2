@@ -1,23 +1,23 @@
 ```
-# Compiled and build artifacts
-*.zig
-zig-cache/
-zig-out/
+# Compiled files
+*.hi
+*.o
 
 # Dependencies
-.zig-cache/
-zig-cache/
-zig-out/
+.stack-work/
+.cabal-sandbox/
+dist/
+dist-newstyle/
+
+# Logs and temp files
+*.log
+*.tmp
 
 # Editors
 .vscode/
 .idea/
 *.swp
 *.swo
-
-# Logs and temp files
-*.log
-*.tmp
 
 # Environment
 .env
