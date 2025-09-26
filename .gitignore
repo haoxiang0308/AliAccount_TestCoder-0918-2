@@ -4,6 +4,7 @@
 __pycache__/
 *.o
 *.obj
+*.class
 *.exe
 *.dll
 *.so
@@ -16,12 +17,13 @@ venv/
 .venv/
 .env
 .env.local
-.env.*
+*.env.*
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
 # Editors
 .vscode/
@@ -31,14 +33,20 @@ venv/
 .DS_Store
 Thumbs.db
 
+# Build directories
+dist/
+build/
+target/
+.gradle/
+
 # Coverage
 coverage/
 htmlcov/
 .coverage
 
-# Rust specific
-target/
-Cargo.lock
+# Python specific
+.mypy_cache/
+.pytest_cache/
 
 # Compressed files
 *.zip
