@@ -1,10 +1,35 @@
 ```
-# R plots and graphics
-Rplots.pdf
+# Compiled and build artifacts
+*.mex
+*.mexa64
+*.mexw64
+*.mexw32
+*.oct
+*.so
+*.dll
+*.exe
+*.o
+*.obj
+*.out
 
-# R build artifacts
-*.Rproj.user/
-.Rhistory
-.RData
-.Rproj
+# Dependencies
+octave-workspace
+*.mat
+*.fig
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
 ```
