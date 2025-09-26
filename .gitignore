@@ -1,12 +1,28 @@
 ```
-# Dependencies
-node_modules/
+# Data files
+*.csv
 
-# Editors
-.vscode/
+# Python
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.
+
+# Editors
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
 ```
