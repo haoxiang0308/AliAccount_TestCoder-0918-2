@@ -1,1 +1,10 @@
-Nothing should be ignored based on the provided changes. The added file 'analysis.R' is a source code file that should be tracked in version control.
+```
+# R plots and graphics
+Rplots.pdf
+
+# R build artifacts
+*.Rproj.user/
+.Rhistory
+.RData
+.Rproj
+```
