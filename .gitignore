@@ -1,45 +1,16 @@
 ```
-# Compiled files
-*.class
+# Compiled and build artifacts
+*.pl~
 
-# Dependencies
-lib/
-libs/
-jars/
-
-# Build artifacts
-build/
-target/
-dist/
-out/
-
-# IDE files
-.vscode/
-.idea/
-*.iml
-*.iws
-*.ipr
-
-# Logs
+# Logs and temp files
+*.tmp
 *.log
 
-# Environment
-.env
-.env.local
-*.env.*
+# Editors
+.vscode/
+.idea/
 
-# OS files
+# System files
 .DS_Store
 Thumbs.db
-
-# Temp files
-*.tmp
-*.temp
-*.swp
-*.swo
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
 ```
