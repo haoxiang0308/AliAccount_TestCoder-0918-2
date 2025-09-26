@@ -1,14 +1,5 @@
-```
-# Terraform files
-*.tfstate
-*.tfstate.*
-*.tfvars
-*.tfplan
-.terraform/
-.terraform.*
+(service-config-2847.yaml is a config file, so no ignores needed)
 
-# Environment files
-.env
-.env.local
-.env.*
+```yaml
+
 ```
