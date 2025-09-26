@@ -1,7 +1,1 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-sort_program
-```
+Nothing should be ignored based on the provided changes. The only added file is `RandomActivity.kt`, which appears to be a Kotlin source code file and should not be ignored.
