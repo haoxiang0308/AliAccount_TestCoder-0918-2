@@ -1,48 +1,65 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-*.class
-*.exe
-*.dll
-*.so
-*.a
-*.out
+# Jenkins artifacts
+*.jpi
+*.hpi
+*.war
+**/target/
+**/build/
 
-# Dependencies
+# Logs
+*.log
+**/logs/
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Dependencies (if any)
 node_modules/
 venv/
 .venv/
-.env
-.env.local
-.env.*
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Editors
-.vscode/
-.idea/
+__pycache__/
+*.egg-info/
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
 
 # System files
 .DS_Store
 Thumbs.db
+.directory
+*.swp
+*.swo
 
-# Coverage
+# Coverage reports
 coverage/
 htmlcov/
 .coverage
+*.coverage
 
-# Build directories
-dist/
-build/
-target/
-.gradle/
+# IDE files
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+.settings/
+nbproject/
+
+# Compiled files
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.dylib
+*.dll
+*.exe
+*.o
+*.obj
+*.a
+*.lib
+*.out
 
 # Compressed files
 *.zip
