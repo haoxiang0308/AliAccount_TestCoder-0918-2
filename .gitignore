@@ -2,19 +2,21 @@
 # Compiled and build artifacts
 *.pyc
 __pycache__/
-*.o
-*.obj
-*.class
+*.fsx~
+*.fsi~
 *.exe
 *.dll
 *.so
-*.a
+*.o
+*.obj
 *.out
 
 # Dependencies
 .venv/
 venv/
 node_modules/
+julia-*/
+zig*/
 target/
 .gradle/
 .mypy_cache/
