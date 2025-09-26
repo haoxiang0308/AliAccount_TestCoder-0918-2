@@ -1,0 +1,16 @@
+{
+  "status": "success",
+  "data": [
+    {
+      "id": 1,
+      "name": "Product A",
+      "price": 29.99
+    },
+    {
+      "id": 2,
+      "name": "Product B",
+      "price": 39.99
+    }
+  ],
+  "message": "Fetched product list"
+}
