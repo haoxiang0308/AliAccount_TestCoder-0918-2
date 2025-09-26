@@ -1,9 +1,50 @@
 ```
-# Temp files and scripts
-*.sh
+# Image files
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.tiff
+*.webp
+
+# Python
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.coverage.*
+.nosetests.xml
+coverage.xml
+*.cover
+*.log
 *.tmp
 *.swp
+*.swo
 
-# Logs
-*.log
+# Environment
+.env
+.env.local
+.env.
+*.env
+*.env.*
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
 ```
