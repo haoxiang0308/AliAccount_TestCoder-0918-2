@@ -1,24 +1,36 @@
 ```
-# Compiled and build artifacts
-*.class
-*.o
-*.obj
+# Kubernetes/Deployment files
+*.yaml
+*.yml
 
-# Dependencies
-target/
-build/
+# If this is a Node.js deployment, add common Node.js ignores
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
 
-# Logs and temp files
+# Environment and config
+.env
+.env.local
+.env.*
+
+# Logs
 *.log
+
+# Temporary files
 *.tmp
-*.swp
+*.temp
+.DS_Store
+Thumbs.db
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Environment
-.env
-.env.local
-*.env.*
+# Build artifacts (if any)
+dist/
+build/
+target/
 ```
