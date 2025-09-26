@@ -1,1 +1,5 @@
-Nothing to output - the change list contains only a PowerShell script file (.ps1) which is source code and should not be ignored.
+```
+# Configuration and deployment files only - no build artifacts or dependencies detected
+# Current changes: nginx-deployment.yaml (Kubernetes config file)
+# No ignores needed for this project state
+```
