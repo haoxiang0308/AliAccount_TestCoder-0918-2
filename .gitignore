@@ -1,1 +1,1 @@
-Nothing should be ignored since only a source code file (.go) was added without any build artifacts, dependencies, or temporary files.
+(database_config.ini is a config file, not a build artifact or temp file, so no ignores needed)
