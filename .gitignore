@@ -1,16 +1,36 @@
 ```
-# Puppet related
-**/modules/
-**/pkg/
-**/var/
-**/.tmp/
-*.pp.bak
-*.rb.bak
+# Compiled and build artifacts
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
-# Common system files
-.DS_Store
-Thumbs.db
+# Dependencies
+target/
+Cargo.lock
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Rust-specific
+**/*.rs.bk
 ```
