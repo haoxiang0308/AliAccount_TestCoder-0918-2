@@ -1,1 +1,18 @@
-Nothing to output - the change list contains only a PowerShell script file (.ps1) which is source code and should not be ignored.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Executables
+find_max
+
+# Temporary files
+*.tmp
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+```
