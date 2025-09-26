@@ -1,20 +1,3 @@
-```
-# Output files
-*.txt
+(config_3a8b2f.toml is a source/config file, not a build artifact or dependency, so no ignores needed)
 
-# Dependencies
-.paket/
-packages/
-
-# Logs and temp files
-*.log
-*.tmp
-
-# Editors
-.vscode/
-.idea/
-
-# F# specific
-*.fsproj.user
-*.userprefs
-```
+(empty output)
