@@ -1,1 +1,15 @@
-Nothing should be ignored since only a Python source file was added.
+```
+# Protobuf generated files
+*.pb.go
+*.pb.js
+*.pb.ts
+*_pb2.py
+*_pb2_grpc.py
+*.proto.go
+*.pb.cc
+*.pb.h
+*.pb.obj
+*.pb.dll
+*.pb.so
+*.pb.exe
+```
