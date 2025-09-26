@@ -1,145 +1,71 @@
 ```
-# Environment files
-.env
-.env.local
-.env.*
+# TypeScript/JavaScript
+*.tsbuildinfo
+*.js.map
+*.ts.map
+
+# Dependencies
+node_modules/
+
+# Compiled/Generated
+dist/
+build/
+coverage/
 
 # Logs
 *.log
 
-# Temporary files
-*.tmp
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
 *.swp
 *.swo
 
-# OS generated files
+# System
 .DS_Store
 Thumbs.db
 
-# Python
+# Python (if present)
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
 .Python
-env/
 venv/
 .venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage
-.coverage.*
-.cache
-nosetests.xml
-coverage.xml
-*.cover
-*.log
-.git/modules/
-.pytest_cache/
-.mypy_cache/
-.hypothesis/
+.env
 
-# Node.js
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-node_modules/
-dist/
-build/
-.nyc_output/
-coverage/
-*.lcov
-.nyc_output
-coverage/
-lib-cov
-*.info
-
-# Go
-*.o
-*.a
-*.so
-*.exe
-*.dll
-*.dylib
-*.test
-*.prof
-vendor/
-
-# Java
+# Java (if present)
 *.class
 *.jar
 *.war
 *.ear
-*.tar.gz
 target/
 .gradle/
 build/
-out/
-bin/
-gen/
-*.iml
-*.ipr
-*.iws
-.classpath
-.project
-.settings/
 
-# C/C++
+# C/C++ (if present)
 *.o
-*.a
-*.so
 *.obj
+*.exe
+*.dll
+*.so
+*.a
 *.out
+
+# Go (if present)
 *.exe
+*.exe~
 *.dll
+*.so
 *.dylib
-*.plist
-*.dSYM
-.DS_Store
-.svn/
 
-# Ruby
-*.gem
-*.rbc
-.bundle/
-.config/
-.yardoc
-_yardoc/
-doc/
-.rdoc
-.coverage
-SPEC_TAG
-spec/reports/
-.rspec
-test.rbx
-*.fixed
-**/Gemfile.lock
-
-# .NET
-*.dll
-*.exe
-*.pdb
-*.nupkg
-packages/
-bin/
-obj/
-Debug/
-Release/
-.vs/
-.vscode/
-
-# Editor and IDE
-.idea/
-.vscode/
-*.swp
-*.swo
-*~
-.DS_Store
-Thumbs.db
-
-# Archives
+# Compressed files
 *.zip
 *.gz
 *.tar
