@@ -1,7 +1,43 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-sort_array_*
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.DS_Store
+Thumbs.db
+
+# Dependencies
+requirements.txt.bak
+
+# Environment
+.env
+.env.local
+.env.*
+!.env.example
+
+# Docker
+*Dockerfile*
+*.dockerignore
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
 ```
