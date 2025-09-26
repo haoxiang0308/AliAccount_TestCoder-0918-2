@@ -1,17 +1,4 @@
 ```
-# Julia build artifacts and compiled files
-*.ji
-*.so
-*.cache
-
-# Julia installation directory
-julia-*/
-
-# Compressed files
-*.tar.gz
-*.gz
-
-# System files
-.DS_Store
-Thumbs.db
+# Random generated files
+random_*.json
 ```
