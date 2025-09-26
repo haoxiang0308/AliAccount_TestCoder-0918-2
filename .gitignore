@@ -1,1 +1,4 @@
-(database_config.ini is a config file, not a build artifact or temp file, so no ignores needed)
+```
+# Docker
+docker-compose_*.yml
+```
