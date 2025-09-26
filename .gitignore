@@ -1,40 +1,33 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+# Generated from file changes
+# Proto files and their compiled artifacts
+*.proto
+*.pb.go
+*.py
+*.js
+*.ts
 
-# Dependencies
-.venv/
-venv/
+# Dependencies and build artifacts
 node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 dist/
 build/
 target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
-julia-*/
-zig*/
+.go
+.js
+.ts
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Environment
+# Environment and config
 .env
 .env.local
-.env.*
+.env.
 
-# Editors
+# Editors and IDE
 .vscode/
 .idea/
 *.swp
@@ -43,6 +36,9 @@ zig*/
 # System files
 .DS_Store
 Thumbs.db
+
+# Logs
+*.log
 
 # Coverage
 coverage/
