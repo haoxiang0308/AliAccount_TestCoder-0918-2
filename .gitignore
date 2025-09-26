@@ -1,14 +1,43 @@
 ```
-# Terraform files
-*.tfstate
-*.tfstate.*
-*.tfvars
-*.tfplan
-.terraform/
-.terraform.*
+# Unity specific
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+*.unitypackage
+*.userprefs
+*.pidb
+*.suo
+*.user
+*.userosscache
+*.unity-test-report
 
-# Environment files
+# Compiled and build artifacts
+*.dll
+*.exe
+*.pdb
+*.mdb
+*.exe.config
+*.userprefs
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
 .env
 .env.local
-.env.*
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
