@@ -1,1 +1,1 @@
-Nothing should be ignored since only source code files (.cpp and .h) were added.
+Nothing should be ignored based on the provided changes. The added file `focusDirective.vue` is a source code file that should be tracked in version control.
