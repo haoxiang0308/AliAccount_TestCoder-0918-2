@@ -1,49 +1,30 @@
 ```
-# Puppet related
-**/modules/
-**/spec/fixtures/modules/
-**/.tmp/
-**/pkg/
+# Elixir/Mix specific ignores
+*.beam
+*.ez
+ebin/
+_build/
+deps/
+cover/
+.erlang.cookie
 
-# Common system files
-.DS_Store
-Thumbs.db
-
-# Logs
-*.log
-
-# Environment files
+# Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# Editor/IDE files
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
 .vscode/
 .idea/
 *.swp
 *.swo
-*.tmp
 
-# Build artifacts
-*.pyc
-__pycache__/
-*.class
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-
-# Dependencies and packages
-node_modules/
-venv/
-.venv/
-.mypy_cache/
-.pytest_cache/
-dist/
-build/
-target/
-.gradle/
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
