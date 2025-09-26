@@ -1,1 +1,35 @@
-Nothing should be ignored since only source code files (.cpp and .h) were added.
+```
+# Compiled and build artifacts
+*.fsi
+*.dll
+*.exe
+*.pdb
+*.optdata
+*.sourcelink
+
+# Dependencies
+.paket/
+packages/
+bin/
+obj/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.userprefs
+*~
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
