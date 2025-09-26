@@ -1,16 +1,6 @@
 ```
-# Terraform files
-*.tfstate
-*.tfstate.*
-*.tfvars
-*.backup
-.terraform/
-.terraform.lock.hcl
-
-# Environment files
-.env
-.env.local
-.env.*
+# Compiled and build artifacts
+*.pl~
 
 # Logs and temp files
 *.log
@@ -20,10 +10,9 @@
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# OS generated files
-.DS_Store
-Thumbs.db
+# Environment
+.env
+.env.local
+*.env.*
 ```
