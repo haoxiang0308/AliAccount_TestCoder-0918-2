@@ -1,17 +1,21 @@
 ```
-# TypeScript/JavaScript
-*.tsbuildinfo
-*.js.map
-*.ts.map
+# iOS build artifacts and derived data
+*.app
+*.ipa
+*.dSYM
+build/
+DerivedData/
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
 
-# Dependencies
-node_modules/
+# Swift compilation
+*.swiftmodule
+*.swiftdoc
 
-# Editors
-.vscode/
-.idea/
-*.swp
+# iOS simulator
+Library/Developer/CoreSimulator/
 *.swo
+*.swp
 
 # Logs and temp files
 *.log
@@ -20,72 +24,9 @@ node_modules/
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Build artifacts
-dist/
-build/
-target/
-*.out
-
-# Python (if applicable)
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-venv/
-.venv/
-.env
-
-# Java (if applicable)
-*.class
-*.jar
-*.war
-*.ear
-*.war
-target/
-.gradle/
-build/
-
-# C/C++ (if applicable)
-*.o
-*.obj
-*.a
-*.so
-*.dll
-*.exe
-
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
-
-# System files
-.DS_Store
-Thumbs.db
+# Editors
+.vscode/
+.idea/
 ```
