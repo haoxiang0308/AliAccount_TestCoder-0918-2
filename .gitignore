@@ -1,0 +1,49 @@
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+
+# iOS/Mac specific
+*.ipa
+*.app/
+*.dSYM/
+*.xcarchive/
+build/
+DerivedData/
+
+# Dependencies
+Pods/
+Carthage/
+vendor/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.xcodeproj/
+.xcworkspace/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+.env.
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# System
+.DS_Store
+Thumbs.db
+```
