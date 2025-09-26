@@ -1,4 +1,1 @@
-```
-# GraphQL schema
-schema.graphql
-```
+Nothing should be ignored since `square.fs` appears to be a source code file (F# source file) and there are no build artifacts, dependencies, or temporary files in the changes.
