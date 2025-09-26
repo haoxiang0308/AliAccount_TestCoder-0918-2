@@ -1,42 +1,5 @@
-```
-# Temp files and scripts
-*.sh
-*.tmp
-*.swp
+(test_string_utils_9234.py is a source file, so no ignores needed)
 
-# Logs
-*.log
+```python
 
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-venv/
-.venv/
-.env
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage
-.coverage.*
-.cache
-nosetests.xml
-coverage.xml
-*.cover
-*.log
-.git/
-*.git
-.DS_Store
-Thumbs.db
 ```
