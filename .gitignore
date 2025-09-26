@@ -1,32 +1,5 @@
 ```
-# Compiled and build artifacts
-*.rs.bk
-*.o
-*.obj
-*.a
-*.lib
-*.dll
-*.so
-*.dylib
-*.exe
-
-# Dependencies
-target/
-Cargo.lock
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
+# Thrift generated files
+*.thrift.gen-*
+gen-*/
 ```
