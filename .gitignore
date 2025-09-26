@@ -1,44 +1,20 @@
 ```
-# Build artifacts and compiled files
-*.dll
-*.exe
-*.pdb
-*.unity3d
-*.asset
-*.prefab
-*.meta
+# Dependencies
+node_modules/
 
-# Unity specific
-Library/
-Temp/
-Obj/
-Build/
-Builds/
-*.sln
-*.user
-*.userprefs
-*.unityproj
-*.booproj
-*.pidb
-*.swp
-
-# Logs
+# Logs and temp files
 *.log
+*.tmp
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Editor/IDE
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-*.tmp
 
-# Dependencies
-node_modules/
-Packages/
-ProjectSettings/
+# Package lock file
+package-lock.json
 ```
