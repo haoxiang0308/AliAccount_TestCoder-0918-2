@@ -1,5 +1,109 @@
-(test_string_utils_9234.py is a source file, so no ignores needed)
+```
+# Julia installation
+julia-*/**
 
-```python
+# Compressed files
+*.tar.gz
+*.gz
+*.zip
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 
+# Compiled Julia artifacts
+**/*.ji
+**/*.so
+
+# Julia-specific cache/compiled files
+.julia/
+*.ji
+*.ji.bak
+*.so
+*.dll
+*.dylib
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# IDE/Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python cache (if any mixed projects)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build directories (common patterns)
+build/
+dist/
+target/
+out/
+bin/
+obj/
+
+# Dependency directories
+node_modules/
+venv/
+.venv/
+.mypy_cache/
+.pytest_cache/
+.gradle/
+
+# Compressed archives (redundant but comprehensive)
+*.tar
+*.gz
+*.tgz
+*.bz2
+*.xz
+*.zip
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
 ```
