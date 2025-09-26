@@ -1,40 +1,5 @@
-```
-# Build artifacts and compiled files
-*.dll
-*.exe
-*.pdb
-*.unity3d
-*.asset
-*.prefab
-*.meta
+(config.toml is a source/config file, not a build artifact, dependency, or temp file - so no ignores needed)
 
-# Unity specific
-Library/
-Temp/
-Obj/
-Build/
-Builds/
-*.sln
-*.csproj
-*.user
-*.userprefs
-*.unityproj
+```toml
 
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-.env.
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# OS generated files
-.DS_Store
-Thumbs.db
 ```
