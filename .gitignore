@@ -1,26 +1,35 @@
 ```
-# Jenkins artifacts
-*.xml
-*.log
-*.tmp
-*.backup
+# Julia specific
+*.ji
+*.jl.cov
+*.jl.mem
+*.so
+*.dll
+*.dylib
 
-# Environment files
+# Dependencies and build artifacts
+.julia/
+build/
+dist/
+*.o
+*.obj
+
+# Environment
 .env
 .env.local
 *.env.*
 
-# Editor/IDE files
+# Editors
 .vscode/
 .idea/
 *.swp
 *.swo
+
+# Logs and temp files
+*.log
 *.tmp
 
-# System files
+# System
 .DS_Store
 Thumbs.db
-
-# Logs
-*.log
 ```
