@@ -1,24 +1,21 @@
 ```
-# Compiled and build artifacts
-*.rs.bk
-*.o
-*.obj
-*.a
-*.lib
-*.dll
-*.so
-*.dylib
-*.exe
+# Terraform files
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.backup
+.terraform/
+.terraform.lock.hcl
 
-# Dependencies
-target/
-Cargo.lock
+# Environment files
+.env
+.env.local
+.env.*
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
 
 # Editors
 .vscode/
@@ -26,7 +23,7 @@ Cargo.lock
 *.swp
 *.swo
 
-# System files
+# OS generated files
 .DS_Store
 Thumbs.db
 ```
