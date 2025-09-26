@@ -1,24 +1,15 @@
 ```
-# Assembly build artifacts
+# Compiled and build artifacts
 *.o
 *.obj
 *.out
 
-# Common build directories
-build/
-dist/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
-# Editor/IDE files
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-*.tmp
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Logs
-*.log
 ```
