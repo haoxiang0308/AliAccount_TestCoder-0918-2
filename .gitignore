@@ -1,1 +1,40 @@
-Nothing to ignore - the change list contains only a source file (.jl) without any build artifacts, dependencies, or temp files.
+```
+# Build artifacts and compiled files
+*.dll
+*.exe
+*.pdb
+*.unity3d
+*.asset
+*.prefab
+*.meta
+
+# Unity specific
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+*.sln
+*.csproj
+*.user
+*.userprefs
+*.unityproj
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+.env.
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
