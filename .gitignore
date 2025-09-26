@@ -1,26 +1,44 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.hi
+# Build artifacts and compiled files
+*.dll
+*.exe
+*.pdb
+*.unity3d
+*.asset
+*.prefab
+*.meta
 
-# Dependencies
-.stack-work/
-.cabal-sandbox/
-dist/
-dist-newstyle/
-
-# Logs and temp files
-*.log
-*.tmp
+# Unity specific
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+*.sln
+*.user
+*.userprefs
+*.unityproj
+*.booproj
+*.pidb
 *.swp
 
-# Editors
-.vscode/
-.idea/
+# Logs
+*.log
 
 # Environment
 .env
 .env.local
 *.env.*
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Dependencies
+node_modules/
+Packages/
+ProjectSettings/
 ```
