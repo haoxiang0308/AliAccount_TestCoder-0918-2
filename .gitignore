@@ -1,1 +1,9 @@
-(empty)
+```
+# Temp files and scripts
+*.sh
+*.tmp
+*.swp
+
+# Logs
+*.log
+```
