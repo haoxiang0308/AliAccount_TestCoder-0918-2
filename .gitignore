@@ -1,6 +1,45 @@
-(random_latex_doc_12345.tex matches the pattern of a generated/temporary LaTeX file, but it's a single specific file with a random suffix, so it's better to ignore this specific pattern rather than all .tex files)
+```zig
+// Zig build artifacts
+zig-cache/
+zig-out/
+*.zig-cache
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+*.exe
 
-```
-#Generated/temporary LaTeX files
-random_latex_doc_*.tex
+// Dependencies
+deps/
+.llvm-tools/
+
+// Logs and temp files
+*.log
+*.tmp
+*.swp
+
+// Environment
+.env
+.env.local
+.env.*
+
+// Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+// Coverage and testing
+coverage/
+htmlcov/
+.coverage
+*.gcda
+*.gcno
+
+// System files
+.DS_Store
+Thumbs.db
 ```
