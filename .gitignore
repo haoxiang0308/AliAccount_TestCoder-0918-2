@@ -1,1 +1,6 @@
-(script_12345.ps1 is a source code file, not a build artifact, dependency, or temp file, so no .gitignore rules are needed)
+(random_latex_doc_12345.tex matches the pattern of a generated/temporary LaTeX file, but it's a single specific file with a random suffix, so it's better to ignore this specific pattern rather than all .tex files)
+
+```
+#Generated/temporary LaTeX files
+random_latex_doc_*.tex
+```
