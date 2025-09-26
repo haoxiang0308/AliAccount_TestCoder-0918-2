@@ -1,17 +1,32 @@
 ```
 # Compiled and build artifacts
+*.pyc
+__pycache__/
 *.o
 *.obj
+*.cmi
+*.cmo
+*.cmx
+*.cma
+*.cmxa
+*.exe
 *.out
 
-# Executables
-find_max
+# Dependencies
+.opam/
+.dune/
+_build/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Output files
-output_*.txt
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
