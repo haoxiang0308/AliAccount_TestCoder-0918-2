@@ -1,1 +1,15 @@
-(server_12345.js is just a source file, no build artifacts, dependencies, or temp files in the changes)
+```
+# PowerShell temporary files
+*.tmp
+*.temp
+*.log
+
+# System files
+Thumbs.db
+.DS_Store
+
+# Environment files
+.env
+.env.local
+*.env.*
+```
