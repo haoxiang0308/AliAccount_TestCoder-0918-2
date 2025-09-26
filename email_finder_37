@@ -1,0 +1,28 @@
+#!/usr/bin/perl
+use strict;
+use warnings;
+
+# This script finds email addresses in a given string using a regular expression.
+
+my $text = 'Please contact us at support@example.com or sales@company.org for more information. Invalid emails like @.com or user@. will not match.';
+
+# Regular expression to match an email address.
+# It looks for:
+# - One or more word characters, dots, hyphens, or plus signs before the @
+# - The @ symbol
+# - One or more word characters, dots, or hyphens after the @
+# - A dot followed by one or more word characters at the end.
+my $email_regex = qr/\b[\w\.\+\-]+@[\w\-]+(?:\.[\w\-]+)+\b/;
+
+print "Looking for emails in the following text:\n";
+print "$text\n\n";
+
+# Find all matches
+my @emails = $text =~ /$email_regex/g;
+
+print "Found the following email addresses:\n";
+foreach my $email (@emails) {
+    print "- $email\n";
+}
+
+print "\nDone.\n";
