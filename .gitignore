@@ -1,40 +1,31 @@
 ```
 # Compiled and build artifacts
-*.vcd
-*.vvp
-*.out
-*.bin
-*.obj
-*.o
+*.fsxproj
+*.fsproj
+*.dll
+*.exe
+*.pdb
+*.cache
+*.log
 
 # Dependencies
-lib/
-libs/
-dependencies/
+.paket/
+packages/
+bin/
+obj/
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.bak
-*.~
-*~
-
-# Simulation and synthesis outputs
-sim/
-sim_*/
-syn/
-syn_*/
-work/
-work_*/
-
-# Editor/IDE
-.vscode/
-.idea/
+# Editors
+.vs/
+.vim/
 *.swp
 *.swo
 
-# System files
+# Environment
+.env
+.env.local
+*.env.*
+
+# OS generated files
 .DS_Store
 Thumbs.db
 ```
