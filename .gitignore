@@ -1,9 +1,39 @@
 ```
-# Temp files and scripts
-*.sh
+# Go build artifacts
+*.o
+*.a
+*.so
+*.exe
+*.dll
+*.out
+
+# Go cache and build directories
+go.sum
+*.mod
+*.mod~
+*.info
+.cover
+
+# Dependencies
+vendor/
+
+# Logs and temp files
+*.log
 *.tmp
 *.swp
 
-# Logs
-*.log
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System
+.DS_Store
+Thumbs.db
 ```
