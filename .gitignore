@@ -1,30 +1,26 @@
 ```
-# Elixir/Mix specific ignores
-*.beam
-*.ez
-ebin/
-_build/
-deps/
-cover/
-.erlang.cookie
+# F# specific ignores
+*.fsi
+*.fsx~
+*.fs~
+*.fsscript
+*.fsproj.user
+*.fsproj.userosscache
+*.fsproj.userosscache*
+*.fsproj.userosscache.*
 
-# Environment
-.env
-.env.local
-.env.*
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
+*.tmp
 
-# OS generated files
-.DS_Store
-Thumbs.db
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
