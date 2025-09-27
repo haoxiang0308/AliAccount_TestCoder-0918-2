@@ -1,29 +1,18 @@
-```
-# Executables
-sort_array_12345
-
-# Compiled files
+```f90
+# Compiled and build artifacts
 *.o
-*.obj
-*.out
+*.mod
+*.smod
 *.exe
-*.dll
-*.so
+*.out
 *.a
+*.so
+*.dll
 
-# Build directories
+# Dependencies and build directories
 build/
 dist/
-target/
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-.gradle/
+*.egg-info/
 
 # Editors
 .vscode/
@@ -35,12 +24,15 @@ __pycache__/
 *.log
 *.tmp
 
-# System files
-.DS_Store
-Thumbs.db
-
 # Environment
 .env
 .env.local
 *.env.*
+
+# Coverage and testing
+coverage/
+htmlcov/
+*.coverage
+.pytest_cache/
+.mypy_cache/
 ```
