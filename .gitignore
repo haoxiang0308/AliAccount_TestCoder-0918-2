@@ -1,1 +1,34 @@
-(ts is a source file, and there are no build artifacts, dependencies, or temp files in the changes)
+```
+# Puppet related
+**/modules/
+**/spec/fixtures/modules/
+**/.tmp/
+**/.bundle/
+*.pp.bak
+*.rb.bak
+
+# Dependencies
+**/vendor/
+**/librarian/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+```
