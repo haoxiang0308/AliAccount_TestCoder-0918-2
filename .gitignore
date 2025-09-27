@@ -1,9 +1,13 @@
 ```
+# GraphQL files
+*.graphql
+
 # Compiled and build artifacts
 *.pyc
 __pycache__/
 *.o
 *.obj
+*.class
 *.exe
 *.dll
 *.so
@@ -42,6 +46,12 @@ dist/
 build/
 target/
 .gradle/
+
+# Python specific
+*.pyc
+__pycache__/
+.mypy_cache/
+.pytest_cache/
 
 # Compressed files
 *.zip
