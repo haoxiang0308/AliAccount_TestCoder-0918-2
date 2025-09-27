@@ -1,34 +1,15 @@
 ```
 # Compiled and build artifacts
+*.asm
 *.o
 *.obj
-*.hi
-*.chi
-*.chs.h
-*.dyn_o
-*.p_o
-*.so
-*.dll
-*.exe
+*.out
 
-# Dependencies
-.stack-work/
-.cabal-sandbox/
-cabal-dev/
-dist/
-dist-newstyle/
-.cache/
+# Editors
+*.swp
+*.swo
 
 # Logs and temp files
 *.log
 *.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
 ```
