@@ -1,8 +1,1 @@
-```
-# R plots and generated images
-*.pdf
-*.png
-
-# R build artifacts
-Rplots.pdf
-```
+Nothing should be ignored based on the provided changes. The added file `user_mutation_HelloWorld.scala` is a source code file that should be tracked in version control.
