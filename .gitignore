@@ -1,18 +1,33 @@
 ```
+# Terraform
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform/
+.terraform.lock.hcl
+
 # Compiled and build artifacts
-*.class
+*.pyc
+__pycache__/
 *.o
 *.obj
+dist/
+build/
+target/
 
 # Dependencies
-lib/
-libs/
-jars/
+.venv/
+venv/
+node_modules/
+.pip/
+.mypy_cache/
+.pytest_cache/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
 # Environment
 .env
@@ -25,7 +40,7 @@ jars/
 *.swp
 *.swo
 
-# System files
+# System
 .DS_Store
 Thumbs.db
 ```
