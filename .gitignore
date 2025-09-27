@@ -1,1 +1,83 @@
-Nothing to ignore - the added file 'is_even_random.pl' is a source code file (.pl extension indicates Perl source code) and there are no build artifacts, dependencies, or temporary files in the changes.
+```
+# Julia installation
+julia-*/
+
+# Julia compiled files
+*.ji
+*.so
+
+# Compressed files
+*.tar.gz
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+
+# Python
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+*.so
+
+# Compiled files
+*.o
+*.obj
+*.out
+*.a
+*.dll
+*.exe
+
+# Archives
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+```
