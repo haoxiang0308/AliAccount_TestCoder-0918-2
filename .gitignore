@@ -1,48 +1,23 @@
 ```
-# R-specific ignores
-.Rhistory
-.RData
-.Rproj.user/
-*.Rproj
-*.RData
-*.Rds
-*.rds
-*.Rda
-*.rda
-*.Rdump
-*.rdump
-*.Rout
-*.rout
-*.Rout.fail
-*.rout.fail
-*.Rapp.history
-*.Rapp.history~
-
 # Compiled and build artifacts
-*.o
-*.so
-*.dll
-*.dylib
-*.a
-*.obj
-*.out
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
 
 # Dependencies
-.Rproj.user/
-packrat/
-renv/
-library/
-libs/
+.venv/
+venv/
+env/
+.env
+.env.local
+.env.
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-
-# Environment
-.env
-.env.local
-*.env.*
+*.swo
 
 # Editors
 .vscode/
@@ -50,7 +25,21 @@ libs/
 *.swp
 *.swo
 
-# System files
-.DS_Store
-Thumbs.db
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Python cache
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+*.whl
 ```
