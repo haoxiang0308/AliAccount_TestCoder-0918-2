@@ -1,4 +1,11 @@
 ```
-# Random data files
-random_data_*.json
+# Terraform
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
+*.backup
+*.lock.hcl
 ```
