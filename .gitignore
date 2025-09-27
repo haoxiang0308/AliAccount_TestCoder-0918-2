@@ -1,5 +1,1 @@
-```
-# R plot files
-*.pdf
-*.png
-```
+Nothing needs to be added to .gitignore since only a shell script file (`check_memory.sh`) was added, which is a source file that should be tracked in version control.
