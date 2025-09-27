@@ -1,1 +1,1 @@
-Nothing to ignore - the change list contains only a source code file (.f90) without any build artifacts, dependencies, or temporary files.
+Nothing should be ignored based on the provided changes. The added file `get_current_user.ps1` is a PowerShell script file, which is source code and should not be ignored.
