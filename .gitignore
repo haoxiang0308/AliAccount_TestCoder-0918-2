@@ -1,42 +1,9 @@
 ```
-# Compiled files
-*.csproj.user
-*.userosscache
-*.sln.docstates
-*.user
-*.aps
-*.ncb
-*.obj
-*.exe
-*.dll
-*.so
-*.dylib
-*.lib
-*.a
-*.o
-*.out
+# Image files
+*.png
 
-# Dependencies
-packages/
-bin/
-obj/
-out/
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vs/
-.vscode/
-*.swp
-*.swo
-
-# OS
-.DS_Store
-Thumbs.db
+# R-specific
+.Rhistory
+.RData
+.Rproj.user/
 ```
