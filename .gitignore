@@ -1,5 +1,26 @@
-(book_4279.xml is a source/data file, not a build artifact, dependency, or temp file - no ignores needed)
+```
+# Image processing artifacts
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.tiff
+*.webp
 
-```text
+# Python artifacts
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
 
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*~
+.DS_Store
+Thumbs.db
 ```
