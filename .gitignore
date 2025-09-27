@@ -1,17 +1,46 @@
 ```
-# Generated/filtered files
-*.json
+# Compiled and build artifacts
+*.o
+*.obj
+*.ali
+
+# Dependencies
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
 # Logs and temp files
-*.tmp
 *.log
-
-# Editors
-.vscode/
-.idea/
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
 *.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Build directories
+build/
+dist/
+*.egg-info/
+
+# Python specific
+*.py[cod]
+*$py.class
+*.so
+.Python
 ```
