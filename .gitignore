@@ -1,5 +1,11 @@
-(test_string_reverse_kj3n9.py is a source file, so no ignores needed)
+```
+# Logs
+*.log
 
-```python
+# Perl
+*.pl~
 
+# Temp files
+*.tmp
+*.swp
 ```
