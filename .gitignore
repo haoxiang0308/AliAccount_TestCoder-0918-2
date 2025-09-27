@@ -1,22 +1,19 @@
 ```
 # Compiled and build artifacts
-*.class
-*.jar
-*.war
-*.ear
-target/
+*.pyc
+__pycache__/
+*.o
+*.obj
 
 # Dependencies
-lib/
-libs/
-dependency/
-dependencies/
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
 
 # Environment
 .env
@@ -26,24 +23,14 @@ dependencies/
 # Editors
 .vscode/
 .idea/
-*.iml
-*.ipr
-*.iws
 
-# System files
+# Database and cache
+*.db
+*.sqlite
+*.sqlite3
+*.cache
+
+# OS generated files
 .DS_Store
 Thumbs.db
-
-# Testing
-test-results/
-coverage/
-htmlcov/
-.coverage
-
-# Package management
-.m2/
-.gradle/
-.cargo/
-.npm/
-.yarn/
 ```
