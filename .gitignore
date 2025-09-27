@@ -1,88 +1,10 @@
 ```
-# Dependencies
-node_modules/
-
-# Build artifacts
-dist/
-build/
-*.js.map
-*.mjs.map
-*.cjs.map
-*.d.ts
-*.d.cts
-*.d.mts
-*.umd.js
-*.umd.min.js
-*.min.js
-
-# Package lock files
-package-lock.json
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-*.tmp
-
-# Logs
-*.log
-
-# Coverage
-coverage/
-htmlcov/
-*.coverage
-
-# Test files
-*.test.js
-*.spec.js
-*.test.jsx
-*.spec.jsx
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Source maps
-*.map
-
-# Compiled files
-*.cjs
-*.mjs
-*.esm.js
-*.cjs.js
-*.mjs.js
-
-# Distribution files
-*.umd.js
-*.umd.min.js
-*.min.js
-*.min.mjs
-
-# Lock files
-.yarn/
-.pnp.*
-.pnp.js
-
-# System files
-*.tmp
-*.temp
-*.log
-
-# Browser specific files
-*.DS_Store
-Thumbs.db
-
-# Compressed files
+# Docker-related
+*.tar
+*.tar.gz
+*.tar.xz
 *.zip
 *.gz
-*.tar
-*.tgz
 *.bz2
 *.xz
 *.7z
@@ -97,9 +19,35 @@ Thumbs.db
 *.Z
 *.lz
 *.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
 
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+dist/
+build/
+target/
+*.out
+*.exe
+*.dll
+*.so
+*.a
+*.obj
 ```
