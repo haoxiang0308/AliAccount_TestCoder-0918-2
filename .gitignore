@@ -1,3 +1,4 @@
-(config_1758951041.toml is a config file, which should not be ignored)
-
-(empty — output nothing)
+```
+# Random data files
+random_data_*.json
+```
