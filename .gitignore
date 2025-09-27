@@ -1,38 +1,5 @@
-```f90
-# Compiled and build artifacts
-*.o
-*.mod
-*.smod
-*.exe
-*.out
-*.a
-*.so
-*.dll
+(book_4279.xml is a source/data file, not a build artifact, dependency, or temp file - no ignores needed)
 
-# Dependencies and build directories
-build/
-dist/
-*.egg-info/
+```text
 
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Logs and temp files
-*.log
-*.tmp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Coverage and testing
-coverage/
-htmlcov/
-*.coverage
-.pytest_cache/
-.mypy_cache/
 ```
