@@ -1,0 +1,56 @@
+```
+# R-specific ignores
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+*.RData
+*.Rds
+*.rds
+*.Rda
+*.rda
+*.Rdump
+*.rdump
+*.Rout
+*.rout
+*.Rout.fail
+*.rout.fail
+*.Rapp.history
+*.Rapp.history~
+
+# Compiled and build artifacts
+*.o
+*.so
+*.dll
+*.dylib
+*.a
+*.obj
+*.out
+
+# Dependencies
+.Rproj.user/
+packrat/
+renv/
+library/
+libs/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+```
