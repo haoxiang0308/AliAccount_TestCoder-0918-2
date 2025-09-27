@@ -1,8 +1,11 @@
 ```
 # Compiled and build artifacts
-*.o
-*.obj
-*.out
+*.pyc
+__pycache__/
+
+# Dependencies
+.venv/
+venv/
 
 # Logs and temp files
 *.log
@@ -12,12 +15,9 @@
 # Environment
 .env
 .env.local
-.env.
+.env.*
 
 # Editors
 .vscode/
 .idea/
-
-# Output files
-*.txt
 ```
