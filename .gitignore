@@ -1,46 +1,23 @@
 ```
-# Executables
-sort_array_12345
-
-# Compiled files
+# Compiled and build artifacts
 *.o
 *.obj
 *.out
-*.exe
-*.dll
-*.so
-*.a
-
-# Build directories
-build/
-dist/
-target/
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-.gradle/
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
 
 # Logs and temp files
 *.log
 *.tmp
-
-# System files
-.DS_Store
-Thumbs.db
+*.swp
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.
+
+# Editors
+.vscode/
+.idea/
+
+# Output files
+*.txt
 ```
