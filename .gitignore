@@ -1,1 +1,25 @@
-Nothing should be ignored based on the provided changes. The added file `temp_func.jl` is a Julia source code file, which should be tracked in version control. No build artifacts, dependencies, or temporary files are present in the change list.
+```
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+
+# Dependencies
+.venv/
+venv/
+.mypy_cache/
+.pytest_cache/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+```
