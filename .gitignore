@@ -1,1 +1,1 @@
-Nothing needs to be ignored in this case. The added file 'sine_wave_script.m' is a source code file (MATLAB/Octave script) and no build artifacts, dependencies, or temporary files are present in the changes.
+Nothing to output - the change list contains only a source file (.sol) which should not be ignored.
