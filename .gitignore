@@ -1,26 +1,37 @@
 ```
-# LaTeX build artifacts
-*.aux
+# Dependencies
+node_modules/
+
+# Build artifacts
+dist/
+build/
+*.js
+*.js.map
+*.min.js
+*.css
+*.css.map
+*.min.css
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Logs
 *.log
-*.toc
-*.lof
-*.lot
-*.out
-*.bbl
-*.blg
-*.idx
-*.ind
-*.ilg
-*.pdf
-*.dvi
-*.ps
-*.synctex.gz
-*.fls
-*.fdb_latexmk
-*.auxlock
-*.run.xml
-*.bcf
-*.synctex
-*.synctex(busy)
-*.synctex.gz(busy)
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Angular specific
+.angular/
+coverage/
 ```
