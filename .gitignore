@@ -1,1 +1,23 @@
-*.cr
+```
+# Compiled Scala classes
+*.class
+
+# Dependencies
+target/
+
+# Editors
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Temporary files
+*.tmp
+*.swp
+```
