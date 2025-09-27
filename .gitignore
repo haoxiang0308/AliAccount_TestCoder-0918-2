@@ -1,1 +1,33 @@
-Nothing should be ignored since only a source code file (.f90) was added.
+```
+# R environment and build artifacts
+.Rproj.user/
+.Rhistory
+.Rdata
+*.RData
+*.rds
+*.Rds
+
+# Dependencies and packages
+renv/
+packrat/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+```
