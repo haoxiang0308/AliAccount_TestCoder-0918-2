@@ -1,23 +1,26 @@
 ```
-# Compiled and build artifacts
-*.class
-*.jar
-*.war
-*.ear
-target/
-
-# Dependencies
-lib/
-project/target/
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Logs
+# LaTeX build artifacts
+*.aux
 *.log
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.idx
+*.ind
+*.ilg
+*.pdf
+*.dvi
+*.ps
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.auxlock
+*.run.xml
+*.bcf
+*.synctex
+*.synctex(busy)
+*.synctex.gz(busy)
 ```
