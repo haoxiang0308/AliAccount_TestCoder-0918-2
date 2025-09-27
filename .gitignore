@@ -1,17 +1,26 @@
 ```
-# Generated/filtered files
-*.json
+# Compiled and build artifacts
+*.beam
+*.o
+*.obj
+
+# Dependencies
+.erlang/
+ebin/
+_deps/
+_rebar/
+_rebar3/
 
 # Logs and temp files
-*.tmp
 *.log
+*.tmp
+*.swp
 
 # Editors
 .vscode/
 .idea/
 
-# Environment
-.env
-.env.local
-*.env.*
+# System files
+.DS_Store
+Thumbs.db
 ```
