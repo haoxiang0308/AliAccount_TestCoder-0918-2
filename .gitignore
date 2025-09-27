@@ -1,3 +1,26 @@
-(config_1758951041.toml is a config file, which should not be ignored)
+```
+# Kubernetes manifests
+*.yaml
+*.yml
 
-(empty — output nothing)
+# If this is a Kubernetes project with potential build artifacts
+build/
+dist/
+*.tar
+*.gz
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+```
