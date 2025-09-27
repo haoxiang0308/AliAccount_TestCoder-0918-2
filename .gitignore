@@ -1,36 +1,29 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
+*.class
 *.o
 *.obj
+*.out
 
 # Dependencies
-.venv/
-venv/
-node_modules/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
+target/
+lib_managed/
+project/
+.scala_dependencies/
 
 # Editors
 .vscode/
 .idea/
 
-# Database and cache
-*.db
-*.sqlite
-*.sqlite3
-*.cache
-
-# OS generated files
+# System files
 .DS_Store
 Thumbs.db
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
