@@ -1,17 +1,12 @@
 ```
-# LaTeX build artifacts
-*.aux
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Logs and temporary files
 *.log
-*.toc
-*.lof
-*.lot
-*.out
-*.bbl
-*.blg
-*.fls
-*.fdb_latexmk
-*.synctex.gz
-*.pdf
+*.tmp
 
 # System files
 .DS_Store
@@ -22,8 +17,4 @@ Thumbs.db
 .idea/
 *.swp
 *.swo
-*.tmp
-
-# Logs
-*.log
 ```
