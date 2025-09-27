@@ -1,14 +1,1 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-
-# Editors
-*.swp
-*.swo
-
-# Logs and temp files
-*.log
-*.tmp
-```
+Nothing to ignore - the change list contains only a source code file (.f90) without any build artifacts, dependencies, or temporary files.
