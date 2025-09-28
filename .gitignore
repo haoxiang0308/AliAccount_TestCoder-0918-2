@@ -1,14 +1,1 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-
-# Editors
-*.swp
-*.swo
-
-# Logs and temp files
-*.log
-*.tmp
-```
+(current_time.ps1 is a PowerShell script file, which is a source code file, so no ignores are needed)
