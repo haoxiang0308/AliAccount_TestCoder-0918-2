@@ -1,1 +1,18 @@
-(script_gifqlsjh.py is a source file, and there are no build artifacts, dependencies, or temp files in the changes)
+```
+# Compiled files
+*.class
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+```
