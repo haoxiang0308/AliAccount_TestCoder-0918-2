@@ -1,3 +1,30 @@
-(restart_service_playbook_12345.yml is a source/config file, and there are no build artifacts, dependencies, or temp files in the changes)
+```
+# Dependencies
+node_modules/
 
-(empty — output nothing)
+# Build artifacts
+dist/
+build/
+*.js
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Temp files
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db
+```
