@@ -1,5 +1,34 @@
-(js_functions/add_function_1759082194.js is a source file, not a build artifact or dependency, so no .gitignore rules needed)
+```
+# Compiled Java files
+*.class
 
-```javascript
+# Dependencies
+lib/
+libs/
+target/
+build/
 
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage reports
+coverage/
+htmlcov/
+*.coverage
+
+# Distribution artifacts
+dist/
 ```
