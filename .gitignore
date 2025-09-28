@@ -1,1 +1,4 @@
-Nothing to ignore - the change list contains only a source code file (.groovy) with no build artifacts, dependencies, or temporary files.
+```
+# Configuration files
+config_*.xml
+```
