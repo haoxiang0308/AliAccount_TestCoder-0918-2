@@ -1,33 +1,21 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-*.out
-dist/
-build/
-target/
-
 # Dependencies
-.venv/
-venv/
-node_modules/
-.julia/
-.zig/
-.gradle/
+.dart_tool/
+.packages
+pubspec.lock
+
+# Build outputs
+build/
+dist/
 
 # Logs and temp files
 *.log
 *.tmp
-*.swp
-*.swo
-*.bak
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
@@ -35,7 +23,7 @@ node_modules/
 *.swp
 *.swo
 
-# System files
+# OS generated files
 .DS_Store
 Thumbs.db
 ```
