@@ -1,28 +1,37 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+# Scala compiled files
+*.class
+*.jar
+*.scala_bak
+
+# Build artifacts
+target/
+dist/
+build/
 
 # Dependencies
-target/
-Cargo.lock
+lib_managed/
+project/project/
+.project
+.scala_history
 
-# Logs and temp files
-*.log
+# IDE files
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# Temporary files
 *.tmp
 *.swp
+*~
 
-# Editors
-.vscode/
-.idea/
+# Logs
+*.log
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 ```
