@@ -1,5 +1,5 @@
-(server_config.json is a config file, not a build artifact, dependency, or temp file - no ignores needed)
+(js_functions/add_function_1759082194.js is a source file, not a build artifact or dependency, so no .gitignore rules needed)
 
-```
+```javascript
 
 ```
