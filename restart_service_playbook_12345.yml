@@ -1,0 +1,23 @@
+---
+- name: Restart a service
+  hosts: localhost
+  become: yes
+  tasks:
+    - name: Restart the specified service
+      systemd:
+        name: "{{ service_name | default('httpd') }}"
+        state: restarted
+      notify: wait for service
+
+    - name: Wait for the service to be ready
+      wait_for:
+        port: "{{ service_port | default(80) }}"
+        host: "{{ ansible_host }}"
+        timeout: 300
+      delegate_to: localhost
+
+  handlers:
+    - name: wait for service
+      wait_for:
+        path: /var/run/{{ service_name | default('httpd') }}.pid
+        timeout: 300
