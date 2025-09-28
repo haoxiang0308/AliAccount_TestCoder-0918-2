@@ -1,1 +1,18 @@
-Nothing should be ignored based on the provided changes. The added file 'Function1.cs' is a source code file that should be tracked in version control.
+```
+# Docker
+docker-compose_*.yaml
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+```
