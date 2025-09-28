@@ -1,1 +1,11 @@
-Nothing should be ignored based on the provided file changes. The added file `list_files_1234.sh` appears to be a shell script source file, which should be tracked in version control.
+```
+# Dependencies
+node_modules/
+
+# Editors
+.vscode/
+
+# Environment
+.env
+.env.
+```
