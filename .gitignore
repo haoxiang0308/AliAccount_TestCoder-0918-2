@@ -1,1 +1,9 @@
-Nothing to output - the change list contains only a source file (.ads) which should not be ignored.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Executables
+swap_program
+```
