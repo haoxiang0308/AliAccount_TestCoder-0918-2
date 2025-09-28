@@ -1,1 +1,1 @@
-Nothing to ignore - the change list contains only a source file (.vue) without any build artifacts, dependencies, or temporary files.
+Nothing needs to be ignored in this case. The added file is a Lua source file (.lua), which is source code that should be tracked in version control. No build artifacts, dependencies, or temporary files are present in the changes.
