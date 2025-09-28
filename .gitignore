@@ -1,3 +1,15 @@
-(network_fetcher.dart is a source file, and there are no build artifacts, dependencies, or temp files in the changes)
+```
+# OCaml compiled files
+*.cmi
+*.cmo
+*.cmx
+*.o
+*.exe
 
-(empty — output nothing)
+# OCaml build directories
+_dbuild/
+_build/
+*.install
+*.install-info
+*.opam
+```
