@@ -1,1 +1,26 @@
-Nothing should be ignored based on the provided changes. The added file `user_12345.ts` is a TypeScript source file that should be tracked in version control, and there are no build artifacts, dependencies, or temporary files in the change list.
+```
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
+*.out
+
+# Dependencies
+target/
+build/
+dist/
+
+# Editors
+.vscode/
+.idea/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+```
