@@ -1,25 +1,9 @@
 ```
-# VBA specific
-*.frx
-*.bas
-*.cls
-*.frm
-*.vba
-*.vbe
-*.wbk
-*.dot
-*.dotm
-*.docm
-*.xlsm
-*.xlam
-*.xltm
-
-# Office files that may be generated
-*.tmp
-*~
-
-# Backup files
-*.bak
-*.old
-*.~*
+# Terraform
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
 ```
