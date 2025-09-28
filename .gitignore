@@ -1,1 +1,1 @@
-Nothing to ignore - the change list contains only a source code file (.kt) without any build artifacts, dependencies, or temporary files.
+Nothing should be ignored based on the provided file changes. The added file `user_mutation.graphql` is a source code file that should be tracked in version control.
