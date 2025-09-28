@@ -1,4 +1,7 @@
 ```
-# Compiled files
-*.v
+# R build artifacts
+*.png
+*.RData
+*.Rhistory
+.Rproj.user/
 ```
