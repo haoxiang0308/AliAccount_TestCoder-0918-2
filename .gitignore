@@ -1,3 +1,5 @@
-(restart_service_playbook_12345.yml is a source/config file, and there are no build artifacts, dependencies, or temp files in the changes)
+(book.xml is a source/config file, no build artifacts, dependencies, or temp files detected in changes)
 
-(empty — output nothing)
+```xml
+
+```
