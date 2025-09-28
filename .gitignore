@@ -1,5 +1,1 @@
-(js_functions/add_function_1759082194.js is a source file, not a build artifact or dependency, so no .gitignore rules needed)
-
-```javascript
-
-```
+Nothing should be ignored based on the provided changes. The added file `list_files_5N2pVq.sh` appears to be a shell script source file, which should be tracked in version control.
