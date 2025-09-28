@@ -1,3 +1,64 @@
-(restart_service_playbook_12345.yml is a source/config file, and there are no build artifacts, dependencies, or temp files in the changes)
+```
+# Build artifacts and compiled files
+*.dll
+*.exe
+*.obj
+*.o
+*.so
+*.a
+*.class
+*.pyc
+__pycache__/
+*.fsi
+*.fsx
+*.fsscript
+*.dll
+*.exe
+*.pdb
+*.cache
+*.compiled
 
-(empty — output nothing)
+# Dependencies
+paket-files/
+paket/
+packages/
+node_modules/
+venv/
+.venv/
+.env
+.env.local
+.env.
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build output
+bin/
+obj/
+out/
+target/
+dist/
+build/
+
+# Test and coverage
+coverage/
+htmlcov/
+.coverage
+*.cover
+coverage.xml
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+.DS_Store
+```
