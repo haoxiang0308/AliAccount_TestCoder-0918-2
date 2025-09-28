@@ -1,1 +1,10 @@
-Nothing to ignore - the change list contains only a shell script file (.sh) which is a source file and should not be ignored.
+```
+# Zig installation directory
+zig-install/
+
+# Compressed archive
+zig.tar.xz
+
+# Dependencies and build artifacts
+zig-*/
+```
