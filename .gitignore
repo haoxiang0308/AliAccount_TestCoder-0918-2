@@ -1,1 +1,24 @@
-Nothing to ignore - the change list contains only a Swift source file (.swift) which is source code and should not be ignored.
+```
+# Puppet related
+**/manifests/**/*.pp.bak
+**/modules/**/*.pp.bak
+**/hieradata/**/*.yaml.bak
+
+# General temp files
+*.tmp
+*.bak
+*.swp
+*~
+
+# Logs
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+.env.
+```
