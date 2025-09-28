@@ -1,26 +1,25 @@
 ```
-# Temporary files
+# VBA specific
+*.frx
+*.bas
+*.cls
+*.frm
+*.vba
+*.vbe
+*.wbk
+*.dot
+*.dotm
+*.docm
+*.xlsm
+*.xlam
+*.xltm
+
+# Office files that may be generated
 *.tmp
-*.temp
+*~
 
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Logs
-*.log
-
-# System files
-.DS_Store
-Thumbs.db
-
-# UUID-based temporary files
-*-[0-9a-f][0-9a-f][0-9a-f][0-9a-f]-[0-9a-f][0-9a-f][0-9a-f][0-9a-f]-[0-9a-f][0-9a-f][0-9a-f][0-9a-f]-[0-9a-f][0-9a-f][0-9a-f][0-9a-f]-[0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f].json
+# Backup files
+*.bak
+*.old
+*.~*
 ```
