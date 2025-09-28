@@ -1,12 +1,30 @@
 ```
-# Backup files
-*.bak
-backup_*
+# Compiled files
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+*.out
 
-# Shell scripts (if not part of source)
-*.sh
+# Dependencies
+packages/
+bin/
+obj/
 
-# Temp files
+# Logs and temp files
+*.log
 *.tmp
-*.temp
+*.swp
+
+# Editors
+.vs/
+.ReSharper*/
+*.userprefs
+*.user
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
