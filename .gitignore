@@ -1,4 +1,19 @@
 ```
-# Compiled files
-*.v
+# Configuration and setup files
+*.pp
+
+# Puppet specific
+*.pp.bak
+*.pp~
+Modulefile
+metadata.json
+spec/
+pkg/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
 ```
