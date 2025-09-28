@@ -1,11 +1,1 @@
-```
-# Logs
-*.log
-
-# Perl
-*.pl~
-
-# Temp files
-*.tmp
-*.swp
-```
+Nothing should be ignored based on the provided changes. The added file `server_config.json` is a configuration file that should typically be tracked in version control.
