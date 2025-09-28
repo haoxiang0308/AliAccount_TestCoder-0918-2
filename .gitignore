@@ -1,38 +1,40 @@
 ```
-# Zig build artifacts
-zig-cache/
-zig-out/
+# Generated from Thrift file
+*.thrift~
 
-# Dependencies
-.zig/
-zig-*/
-
-# Compiled files
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 *.o
 *.obj
-*.exe
-*.dll
+*.class
+*.jar
+*.war
+*.class
 *.so
-*.a
+*.dll
+*.exe
 *.out
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+.env
+.env.local
+.env.*
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-
-# Environment
-.env
-.env.local
-*.env.*
+*.swo
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# System files
+# OS
 .DS_Store
 Thumbs.db
 
@@ -41,28 +43,26 @@ coverage/
 htmlcov/
 .coverage
 
-# Python (if present)
-__pycache__/
-*.pyc
-*.pyo
-.Python
+# Build directories
+dist/
+build/
+target/
+.gradle/
+
+# Python
+*.py[co]
+*$py.class
 *.so
-
-# Node.js (if present)
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-
-# Virtual environments
-venv/
-.venv/
+.Python
 env/
+.venv/
+venv/
 ENV/
+.ENV/
 
-# Testing
-.pytest_cache/
+# MyPy
 .mypy_cache/
+.pytest_cache/
 
 # Compressed files
 *.zip
