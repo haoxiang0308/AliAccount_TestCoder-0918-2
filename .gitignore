@@ -1,25 +1,17 @@
 ```
-# R environment and build artifacts
-.Rproj.user/
-.Rhistory
-.Rdata
-*.RData
-*.rds
-*.Rds
+# Compiled and build artifacts
+*.class
+*.jar
+*.war
+*.ear
+*.scala
+*.sbt
+target/
 
-# Dependencies and packages
-renv/
-packrat/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
+# Dependencies
+lib_managed/
+project/project/
+project/target/
 
 # Editors
 .vscode/
@@ -27,7 +19,12 @@ packrat/
 *.swp
 *.swo
 
-# System files
-.DS_Store
-Thumbs.db
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+.env.*
 ```
