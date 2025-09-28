@@ -1,38 +1,35 @@
-```f90
+```
 # Compiled and build artifacts
 *.o
-*.mod
-*.smod
-*.exe
+*.obj
 *.out
-*.a
-*.so
-*.dll
 
-# Dependencies and build directories
-build/
-dist/
-*.egg-info/
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
+# Dependencies
+vendor/
+*.mod
+*.sum
 
 # Logs and temp files
 *.log
 *.tmp
+*.swp
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.
 
-# Coverage and testing
-coverage/
-htmlcov/
-*.coverage
-.pytest_cache/
-.mypy_cache/
+# Editors
+.vscode/
+.idea/
+
+# Go specific
+*.exe
+*.dll
+*.so
+*.a
+*.dylib
+*.test
+*.prof
+cover.out
 ```
