@@ -1,11 +1,3 @@
 ```
-# Logs
-*.log
-wget-log
-
-# Julia specific
-*.ji
-*.jl.cov
-*.jl.mem
-.julia/
+# Configuration and source files only - no build artifacts or dependencies detected
 ```
