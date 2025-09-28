@@ -1,26 +1,24 @@
 ```
-# Compiled and build artifacts
+# Swift build artifacts
+*.swiftmodule
+*.swiftdoc
+*.sib
+*.sib~
+*.d
 *.o
-*.obj
-*.mod
-*.smod
-*.exe
+*.dylib
+*.so
+*.a
 
-# Dependencies
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+*.xcuserstate
+xcuserdata/
 build/
-dist/
+DerivedData/
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
+# General
+.DS_Store
+Thumbs.db
 ```
