@@ -1,51 +1,19 @@
 ```
-# Dependencies
-node_modules/
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 
-# Build outputs
-dist/
-build/
-coverage/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
-# Environment variables
+# Environment
 .env
 .env.local
-.env.
+*.env.*
 
-# IDE files
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# Logs
-*.log
-
-# Python cache (if any Python files exist)
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Temporary files
-*.tmp
-*.temp
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Test and coverage
-.nyc_output/
-coverage/
-htmlcov/
-.coverage
-
-# TypeScript/JavaScript build artifacts
-*.tsbuildinfo
-dist/
-out/
-
-# Vite specific
-.vite/
 ```
