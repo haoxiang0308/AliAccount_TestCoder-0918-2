@@ -1,5 +1,4 @@
-(server_abc123.js is a source file, so no ignores needed)
-
-```javascript
-
+```
+# Workflow files
+test_workflow_*.yml
 ```
