@@ -1,0 +1,9 @@
+# This is a basic Makefile rule to compile a C program.
+# It assumes your source file is named 'main.c' and the output executable will be named 'my_program'.
+
+my_program: main.c
+	gcc -o my_program main.c
+
+# Optional: A 'clean' rule to remove the compiled executable.
+clean:
+	rm -f my_program
