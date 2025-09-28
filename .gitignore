@@ -1,4 +1,4 @@
 ```
 # CI/CD
-Jenkinsfile*
+.gitlab-ci.yml
 ```
