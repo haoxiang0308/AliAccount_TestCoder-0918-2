@@ -1,4 +1,1 @@
-```
-# CI/CD
-Jenkinsfile*
-```
+Nothing should be ignored since only a source file (fibonacci_generator.js) was added without any build artifacts, dependencies, or temporary files.
