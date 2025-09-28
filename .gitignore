@@ -1,3 +1,26 @@
-(mongo_insert_script.py is a source file, no build artifacts, dependencies, or temp files detected in the changes)
+```
+# Compiled and build artifacts
+*.beam
+*.ez
+ebin/
+_build/
 
-(empty — output nothing)
+# Dependencies
+deps/
+mix.lock
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+```
