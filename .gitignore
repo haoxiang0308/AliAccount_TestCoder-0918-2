@@ -1,0 +1,5 @@
+(server_config.json is a config file, not a build artifact, dependency, or temp file - no ignores needed)
+
+```
+
+```
