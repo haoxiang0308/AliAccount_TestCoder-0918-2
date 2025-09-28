@@ -1,24 +1,17 @@
 ```
-# XML files
-*.xml
-
-# Temp files
-*.tmp
-*.temp
-
-# Logs
-*.log
-
-# Environment
+# Environment files
 .env
 .env.local
-.env.*
+.env.
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
 # Dependencies
 node_modules/
@@ -32,6 +25,10 @@ build/
 target/
 .gradle/
 
+# System files
+.DS_Store
+Thumbs.db
+
 # Compiled files
 *.pyc
 *.class
@@ -42,10 +39,6 @@ target/
 *.a
 *.obj
 *.out
-
-# System files
-.DS_Store
-Thumbs.db
 
 # Coverage
 coverage/
