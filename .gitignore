@@ -1,23 +1,5 @@
-```
-# Compiled Scala classes
-*.class
+(service-config-2847.yaml is a config file, so no ignores needed)
 
-# Dependencies
-target/
+```yaml
 
-# Editors
-.idea/
-.vscode/
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Temporary files
-*.tmp
-*.swp
 ```
