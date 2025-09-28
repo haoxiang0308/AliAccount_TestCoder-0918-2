@@ -1,1 +1,41 @@
-(redis_script_8729.py is a source file, and there are no build artifacts, dependencies, or temp files in the changes)
+```
+# Unity specific ignores
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+*.sln
+*.user
+*.userprefs
+*.pidb
+*.swp
+*.booproj
+*.unityproj
+*.meta
+*.log
+
+# Compiled files
+*.dll
+*.exe
+*.pdb
+*.mdb
+*.exe.config
+*.userprefs
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# System
+.DS_Store
+Thumbs.db
+```
