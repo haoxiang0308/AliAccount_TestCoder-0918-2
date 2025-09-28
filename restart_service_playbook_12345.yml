@@ -1,0 +1,19 @@
+---
+- name: Restart a service
+  hosts: localhost
+  become: yes
+  tasks:
+    - name: Restart the specified service
+      ansible.builtin.systemd:
+        name: "{{ service_name | default('some-service') }}"
+        state: restarted
+      notify: Check service status
+
+    - name: Reload systemd daemon
+      ansible.builtin.systemd:
+        daemon_reload: yes
+
+  handlers:
+    - name: Check service status
+      ansible.builtin.debug:
+        msg: "Service {{ service_name | default('some-service') }} has been restarted."
