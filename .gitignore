@@ -1,4 +1,12 @@
 ```
-# CI/CD
-Jenkinsfile*
+# Backup files
+*.bak
+backup_*
+
+# Shell scripts (if not part of source)
+*.sh
+
+# Temp files
+*.tmp
+*.temp
 ```
