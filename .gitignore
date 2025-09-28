@@ -1,26 +1,48 @@
 ```
-# Image processing artifacts
-*.png
-*.jpg
-*.jpeg
-*.gif
-*.bmp
-*.tiff
-*.webp
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+*.a
+*.so
+*.dll
+*.exe
 
-# Python artifacts
-*.pyc
+# Dependencies
 __pycache__/
+*.pyc
 *.pyo
-*.pyd
+.Python
+env/
+venv/
+.venv/
+.env
+.env.local
+.env.
 
-# Logs
+# Logs and temp files
 *.log
-
-# Temporary files
 *.tmp
-*.temp
-*~
+*.swp
+*.swo
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
 .DS_Store
 Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Build directories
+build/
+dist/
+target/
 ```
