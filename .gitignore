@@ -1,41 +1,69 @@
 ```
-# Rust specific
-target/
-Cargo.lock
-
-# Dependencies
-vendor/
-
-# Compiled and build artifacts
+# Compiled files
+*.pyc
+*.class
 *.o
 *.obj
-*.a
-*.lib
-*.so
-*.dylib
-*.dll
 *.exe
+*.dll
+*.so
+*.a
+*.out
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+.dart_tool/
 
-# Editors
+# Build artifacts
+dist/
+build/
+*.jar
+*.war
+*.zip
+*.tar
+*.gz
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+
+# Editor/IDE files
 .vscode/
 .idea/
+*.swp
+*.swo
+*.tmp
 
-# Environment
-.env
-.env.local
-*.env.*
+# System files
+.DS_Store
+Thumbs.db
+*.log
+*.env
+*.env.local
+.env.*
 
 # Coverage
 coverage/
 htmlcov/
 .coverage
 
-# OS specific
-.DS_Store
-Thumbs.db
+# Dart specific
+.dart_tool/
+.pub-cache/
+*.dill
+*.summary
+*.unlinked
+*.incremental.dill
+*.packages
+.packages
+
 ```
