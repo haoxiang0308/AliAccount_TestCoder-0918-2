@@ -1,1 +1,21 @@
-Nothing should be ignored based on the provided file changes. The added file `d_flipflop_tb_random.v` appears to be a Verilog source file, which should be tracked in version control.
+```
+# Compiled and build artifacts
+*.pl~
+
+# Logs and temp files
+*.log
+error.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
