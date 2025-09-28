@@ -1,1 +1,8 @@
-Nothing should be ignored based on the provided changes. The only added file is `RandomActivity.kt`, which appears to be a source code file and should not be ignored.
+```
+# Deployment files
+*.yaml
+!*.yaml  # Keep the deployment yaml file
+
+# If this is a Kubernetes deployment, we might want to ignore other generated files
+# But based on the single file change, keeping .gitignore minimal
+```
