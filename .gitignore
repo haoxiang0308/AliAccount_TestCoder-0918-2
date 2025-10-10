@@ -1,1 +1,1 @@
-Nothing should be ignored since only a source code file (.bas) was added.
+Nothing needs to be added to .gitignore since only a markdown file (todo_list_20251011.md) was added, which is a source/config file and should not be ignored.
