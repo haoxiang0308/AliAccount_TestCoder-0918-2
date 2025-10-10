@@ -1,43 +1,14 @@
 ```
-# Dependencies
-node_modules/
-
-# Environment
-.env
-.env.local
-.env.
-
-# Editors
-.vscode/
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Build outputs
-dist/
-build/
-*.js
-*.jsx
-*.ts
-*.tsx
+# Process output files
+*.txt
+!README.txt
+!LICENSE.txt
+!CHANGELOG.txt
 
 # Logs
 *.log
 
-# Temp files
+# Temporary files
 *.tmp
-*.swp
-*.swo
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
+*.temp
 ```
