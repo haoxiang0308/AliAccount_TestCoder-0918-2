@@ -1,5 +1,39 @@
-(postgres_connect_98765.py is a source file, so no .gitignore content is needed)
+```
+# Ada build artifacts
+*.ali
+*.o
+*.obj
+*.so
+*.dll
+*.exe
 
-```python
+# Dependencies and build directories
+obj/
+build/
+dist/
+target/
 
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Coverage and test results
+coverage/
+htmlcov/
+.coverage
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
