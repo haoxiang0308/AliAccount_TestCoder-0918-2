@@ -1,38 +1,11 @@
+(random_name_1760123882153448876.lua matches a pattern of a randomly generated lua file, likely a temporary or build artifact)
+
 ```
-# Compiled and build artifacts
-*.nimble
-*.nims
-*.so
-*.dll
-*.exe
-*.out
-
-# Dependencies
-.nimble/
-nimcache/
-
-# Logs and temp files
-*.log
+# Temporary/Lock files
+*.lock
 *.tmp
-*.swp
+*.temp
 
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# System files
-.DS_Store
-Thumbs.db
+# Randomly generated files
+random_name_*.lua
 ```
