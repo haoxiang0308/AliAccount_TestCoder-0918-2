@@ -1,24 +1,35 @@
 ```
-# Compiled and build artifacts
-*.cr
+# API response files
+api_responses/
+
+# Environment files
+.env
+.env.local
+*.env.*
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment
-.env
-.env.local
-*.env.*
-
 # Editors
 .vscode/
 .idea/
 
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
 # Dependencies
-.julia/
-zig*/
+node_modules/
+.venv/
+venv/
+.env/
+
+# Build artifacts
+dist/
+build/
 target/
 ```
-crystal_1.14.0-1_amd64.deb
