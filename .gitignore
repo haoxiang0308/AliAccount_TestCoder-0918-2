@@ -1,13 +1,10 @@
 ```
-# Thrift generated files
-*.py
-*.js
-*.java
-*.go
-*.rb
-*.php
-*.cpp
-*.c
-*.h
-gen-*/
+# Executable files
+find_max
+
+# Output files
+*.txt
+!README.md
+!LICENSE
+!CHANGELOG.md
 ```
