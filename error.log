@@ -1,0 +1,7 @@
+[2023-10-12 10:00:01] INFO: Application started
+[2023-10-12 10:00:05] ERROR: Database connection failed
+[2023-10-12 10:00:10] INFO: Retrying connection...
+[2023-10-12 10:00:15] ERROR: Database connection failed
+[2023-10-12 10:00:20] ERROR: Invalid user input
+[2023-10-12 10:00:25] DEBUG: User ID 12345 logged in
+[2023-10-12 10:00:30] ERROR: Timeout occurred
