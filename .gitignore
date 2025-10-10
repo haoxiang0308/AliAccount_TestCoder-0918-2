@@ -1,1 +1,1 @@
-(empty)
+Nothing should be ignored based on the provided file changes. The added file `user_info_script.ps1` is a PowerShell script source file, which should be tracked in version control.
