@@ -1,5 +1,4 @@
-(my_latex_document.tex is a source file, so no .gitignore rules needed)
-
-```text
-
+```
+# Configuration files
+config_*.xml
 ```
