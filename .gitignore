@@ -1,25 +1,4 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.hi
-
-# Dependencies
-dist/
-build/
-cabal-dist/
-.stack-work/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
+# No build artifacts, dependencies, or temp files detected in changes
+# Only source/config files present, so no additional ignores needed
 ```
