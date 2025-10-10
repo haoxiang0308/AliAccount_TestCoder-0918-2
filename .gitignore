@@ -1,29 +1,29 @@
 ```
-# Compiled files
-*.class
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
 
 # Dependencies
-lib/
-libs/
-jars/
+.Packages/
+.build/
+DerivedData/
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Build artifacts
-build/
-dist/
-target/
-out/
+# System files
+.DS_Store
+Thumbs.db
 ```
