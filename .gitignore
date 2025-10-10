@@ -1,50 +1,7 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+# Executables
+find_max
 
-# Dependencies
-vendor/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Go-specific
-*.exe
-*.dll
-*.so
-*.a
-*.pyc
-__pycache__/
-*.class
-*.jar
-*.war
-*.ear
-target/
-node_modules/
-venv/
-.venv/
-.mypy_cache/
-.pytest_cache/
-.dist-info/
-*.egg-info/
-build/
-dist/
+# Generated result files
+*.txt
 ```
