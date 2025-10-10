@@ -1,1 +1,1 @@
-Nothing needs to be added to .gitignore since only a markdown file (todo_list_20251011.md) was added, which is a source/config file and should not be ignored.
+Nothing should be ignored based on the provided file changes. The added file 'family_tree_1011.pl' is a source code file (Perl script) which should be tracked in version control.
