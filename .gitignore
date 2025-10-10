@@ -1,32 +1,27 @@
 ```
 # Compiled and build artifacts
-*.mex*
+*.class
 *.o
 *.obj
-*.out
 
 # Dependencies
-matlab/
-*.mat
-*.fig
+target/
+lib_managed/
+project/
+*.lock
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment
-.env
-.env.local
-.env.*
-
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Backup files
-*~
-\#*\#
+# Scala specific
+*.jar
+*.war
+*.ear
+.DS_Store
 ```
