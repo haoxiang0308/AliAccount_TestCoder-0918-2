@@ -1,4 +1,1 @@
-```
-# No build artifacts, dependencies, or temp files detected
-# Only source/config files present
-```
+(factorial_func_a7b2.py is a source file, so no .gitignore rules needed)
