@@ -1,0 +1,1 @@
+Nothing should be ignored in this case, as the only change is adding a VBA source file (.bas) which is legitimate source code that should be tracked in version control.
