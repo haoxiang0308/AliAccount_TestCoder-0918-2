@@ -1,4 +1,4 @@
 ```
-# Configuration and compose files
-docker-compose_*.yml
+# Build system
+Makefile.*
 ```
