@@ -1,1 +1,5 @@
-Nothing should be ignored since the added file `square_function_8927.fs` is a source code file (.fs is a F# source file extension) and there are no build artifacts, dependencies, or temporary files in the changes.
+(point_struct_1234.swift is a source code file, so no .gitignore rules needed)
+
+```swift
+
+```
