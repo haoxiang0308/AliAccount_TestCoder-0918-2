@@ -1,1 +1,12 @@
-Nothing to output - the change list contains only a source code file (.dart) and no build artifacts, dependencies, or temp files that need to be ignored.
+```
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Scripts and executables
+*.sh
+*.exe
+*.bat
+*.cmd
+```
