@@ -1,1 +1,36 @@
-(filter_closure_abc123.groovy)
+```
+# Compiled files
+*.o
+*.obj
+*.hi
+*.chi
+*.chs.h
+*.dump
+*.prof
+
+# Dependencies
+.cabal-sandbox/
+cabal-dev/
+dist/
+dist-newstyle/
+.stack-work/
+.hie/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+*.env.*
+```
