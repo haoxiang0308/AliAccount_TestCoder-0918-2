@@ -5,10 +5,10 @@ __pycache__/
 *.o
 *.obj
 *.class
-*.exe
 *.dll
 *.so
 *.a
+*.exe
 *.out
 
 # Dependencies
@@ -23,11 +23,12 @@ venv/
 dist/
 build/
 target/
-coverage/
-htmlcov/
+.gradle/
 .mypy_cache/
 .pytest_cache/
-.gradle/
+coverage/
+htmlcov/
+.coverage
 
 # Logs and temp files
 *.log
@@ -43,7 +44,7 @@ htmlcov/
 .DS_Store
 Thumbs.db
 
-# Common compressed files
+# Compressed files
 *.zip
 *.gz
 *.tar
