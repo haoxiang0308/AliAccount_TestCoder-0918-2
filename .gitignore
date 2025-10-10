@@ -1,35 +1,16 @@
 ```
-# LaTeX build artifacts
-*.aux
-*.log
-*.toc
-*.lof
-*.lot
+# Compiled and build artifacts
+*.o
+*.obj
 *.out
-*.bbl
-*.blg
-*.idx
-*.ind
-*.ilg
-*.pdf
-*.dvi
-*.ps
-*.synctex.gz
-*.fls
-*.fdb_latexmk
-*.auxlock
+swap_program
 
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
+# Logs and temp files
 *.tmp
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Logs
 *.log
+
+# Build directories
+build/
+dist/
+output/
 ```
