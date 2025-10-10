@@ -1,0 +1,12 @@
+.user-profile {
+  max-width: 400px;
+  margin: 20px auto;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-family: Arial, sans-serif;
+}
+
+.profile-info p {
+  margin: 10px 0;
+}
