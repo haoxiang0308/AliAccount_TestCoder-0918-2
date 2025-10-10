@@ -1,11 +1,14 @@
 ```
 # Compiled and build artifacts
+*.class
 *.o
 *.obj
 *.out
 
 # Dependencies
-vendor/
+target/
+build/
+dist/
 
 # Logs and temp files
 *.log
@@ -21,30 +24,33 @@ vendor/
 .vscode/
 .idea/
 
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.so
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+hs_err_pid*
+
+# Gradle
+.gradle/
+build/
+
+# Maven
+target/
+
 # Coverage
 coverage/
 htmlcov/
 .coverage
 
-# Go-specific
-*.exe
-*.dll
-*.so
-*.a
-*.pyc
-__pycache__/
-*.class
-*.jar
-*.war
-*.ear
-target/
-node_modules/
-venv/
-.venv/
-.mypy_cache/
-.pytest_cache/
-.dist-info/
-*.egg-info/
-build/
-dist/
+# System files
+.DS_Store
+Thumbs.db
 ```
