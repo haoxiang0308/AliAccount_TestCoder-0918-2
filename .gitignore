@@ -1,15 +1,17 @@
 ```
 # Compiled and build artifacts
-*.nimble
-*.nims
-*.so
-*.dll
-*.exe
-*.out
+*.pyc
+__pycache__/
+*.o
+*.obj
 
 # Dependencies
-.nimble/
-nimcache/
+.venv/
+venv/
+node_modules/
+dist/
+build/
+*.egg-info/
 
 # Logs and temp files
 *.log
@@ -19,20 +21,20 @@ nimcache/
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# OS
-.DS_Store
-Thumbs.db
+# Django specific
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+db.sqlite3
+media/
+staticfiles/
+*.mo
+*.pot
 ```
