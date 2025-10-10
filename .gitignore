@@ -1,4 +1,4 @@
 ```
-# Configuration files
-config_*.toml
+# Compiled and build artifacts
+*.ex
 ```
