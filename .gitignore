@@ -1,4 +1,14 @@
 ```
-# GraphQL schema
-schema.graphql
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+find_max
+
+# Logs and temp files
+*.tmp
+*.log
+
+# Output files
+output_*.txt
 ```
