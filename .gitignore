@@ -1,16 +1,1 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-swap_program
-
-# Logs and temp files
-*.tmp
-*.log
-
-# Build directories
-build/
-dist/
-output/
-```
+Nothing should be ignored since only a Haskell source file (.hs) was added and no build artifacts, dependencies, or temporary files are present in the changes.
