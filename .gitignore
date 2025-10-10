@@ -1,5 +1,8 @@
-(point_struct_1234.swift is a source code file, so no .gitignore rules needed)
+```
+# Workflow files
+*.yml
+*.yaml
 
-```swift
-
+# If this is a specific workflow file pattern, preserve it
+test_workflow_*.yml
 ```
