@@ -1,0 +1,8 @@
+[INFO] 2023-10-26 10:00:01: Application started.
+[ERROR] 2023-10-26 10:01:22: Database connection failed.
+[INFO] 2023-10-26 10:02:00: User login attempt from 192.168.1.100.
+[ERROR] 2023-10-26 10:02:05: Invalid user credentials.
+[ERROR] 2023-10-26 10:02:10: Database query timeout.
+[INFO] 2023-10-26 10:03:00: System check passed.
+[WARN] 2023-10-26 10:04:00: High memory usage detected.
+[ERROR] 2023-10-26 10:05:15: Disk space low.
