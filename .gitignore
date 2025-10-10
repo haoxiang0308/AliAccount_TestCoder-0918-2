@@ -1,5 +1,1 @@
-```
-# Process and script related temporary files
-processes_*.txt
-*.ps1
-```
+Nothing should be ignored since only a source code file (.rb) was added.
