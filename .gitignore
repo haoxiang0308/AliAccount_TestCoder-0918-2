@@ -1,5 +1,5 @@
-(point_struct_1234.swift is a source code file, so no .gitignore rules needed)
-
-```swift
-
+```
+# Process and script related temporary files
+processes_*.txt
+*.ps1
 ```
