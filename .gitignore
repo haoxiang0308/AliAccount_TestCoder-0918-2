@@ -1,24 +1,45 @@
 ```
-# Compiled and build artifacts
-*.cr
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+.venv*/
+pip-log.txt
+pip-delete-this-directory.txt
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# Generated files
+dist/
+build/
+*.egg
+*.egg-info/
+.eggs/
+.coverage
+coverage/
+htmlcov/
+.pytest_cache/
+.mypy_cache/
 
 # Environment
 .env
 .env.local
 *.env.*
 
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
 # Editors
 .vscode/
 .idea/
-
-# Dependencies
-.julia/
-zig*/
-target/
+*.swp
+*.swo
+*.tmp
 ```
-crystal_1.14.0-1_amd64.deb
