@@ -1,32 +1,3 @@
-```
-# Compiled and build artifacts
-*.class
-*.o
-*.obj
+Nothing should be ignored in this case, as only a Python source file was added without any build artifacts, dependencies, or temporary files.
 
-# Dependencies
-lib/
-libs/
-target/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-*.iml
-*.ipr
-*.iws
-
-# OS
-.DS_Store
-Thumbs.db
-```
+(matrix_mult_9384752.py is a source code file and should not be ignored)
