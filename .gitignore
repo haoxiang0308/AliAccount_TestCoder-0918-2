@@ -1,98 +1,48 @@
 ```
-# Scala compiled files
-*.class
-*.scala.bak
-
-# Backup files
-*.bak
-*~
-
-# Temporary files
-*.tmp
-*.temp
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Logs
-*.log
-
-# IDE files
-.vscode/
-.idea/
-*.iml
-*.iws
-*.ipr
-
-# Build artifacts (if any)
-target/
-dist/
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
 build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
 
-# Dependencies
-lib_managed/
-project/project/
-*.lock
-
-# Generated files
-*~
-*.swp
-*.swo
+# Django
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
 
 # Environment
 .env
 .env.local
-*.env.*
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Package manager
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-
-# Python (if mixed project)
-__pycache__/
-*.pyc
-*.pyo
-.Python
-env/
+.env.*
 venv/
 .venv/
-pip-log.txt
-pip-delete-this-directory.txt
-*.so
-.Python
 env/
-venv/
-.venv/
-.python-version
-*.pyc
-*.pyo
-*.pyd
-__pycache__/
-.Python
-env/
-venv/
-.venv/
-.python-version
-*.pyc
-*.pyo
-*.pyd
-__pycache__/
-.pytest_cache/
-.mypy_cache/
-.tox/
-.coverage
-coverage.xml
-*.coverage
-htmlcov/
-.nox/
-.pyre/
-.pytype/
+ENV/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
 ```
