@@ -1,13 +1,5 @@
-```
-# Backup files
-*.bak
-backup_*.sh
+(useCounter.jsx is a source file, so no ignores needed)
 
-# Temporary files
-*.tmp
-*.swp
-*.swo
+```javascript
 
-# Logs
-*.log
 ```
