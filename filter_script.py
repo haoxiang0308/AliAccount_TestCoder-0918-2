@@ -10,11 +10,11 @@ data = {
 }
 df = pd.DataFrame(data)
 
-# Filter the DataFrame (e.g., Age > 30)
+# Filter the DataFrame (example: Age > 30)
 filtered_df = df[df['Age'] > 30]
 
 # Generate a random filename
-random_filename = 'filtered_data_' + ''.join(random.choices(string.ascii_lowercase + string.digits, k=8)) + '.py'
+random_filename = ''.join(random.choices(string.ascii_lowercase + string.digits, k=10)) + '.py'
 
 # Save the filtered DataFrame to the randomly named .py file
 with open(random_filename, 'w') as f:
