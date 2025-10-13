@@ -1,19 +1,31 @@
 ```
-# Puppet-specific ignores
-*.pp.bak
-*.rb.bak
-.rpmmacros
-pkg/
-spec/fixtures/modules/
-spec/fixtures/hiera/
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
-# General ignores
+# Dependencies
+.venv/
+venv/
+node_modules/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
+
+# Logs and temp files
 *.log
 *.tmp
 *.swp
-*~
-.DS_Store
-Thumbs.db
+*.swo
 
 # Environment
 .env
@@ -23,23 +35,12 @@ Thumbs.db
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Dependencies and build artifacts
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-dist/
-build/
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
 coverage/
 htmlcov/
 .coverage
