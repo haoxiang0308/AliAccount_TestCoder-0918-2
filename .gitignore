@@ -1,34 +1,49 @@
 ```
-# Compiled Java files
-*.class
+# R-specific ignores
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# Compiled and build artifacts
+*.o
+*.obj
+*.so
+*.dll
+*.exe
 
 # Dependencies
-lib/
-libs/
-jars/
+*.tar.gz
+*.zip
+*.tgz
 
-# IDE
-.idea/
-.vscode/
-
-# Logs
+# Logs and temp files
 *.log
-
-# Temp files
 *.tmp
-*.temp
+*.swp
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# Build directories
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Distribution artifacts
+dist/
 build/
 target/
-out/
-dist/
-
-# Package manager
-node_modules/
 ```
