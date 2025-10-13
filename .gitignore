@@ -1,5 +1,49 @@
-(api_script_template.py and b6tpagvs.py are Python source files, which should not be ignored according to rule 7, and there are no build artifacts, dependencies, or temp files in the changes, so following rule 6, output nothing)
+```
+# Compiled files
+*.class
 
-```python
+# Dependencies
+__pycache__/
+*.pyc
+*.pyo
 
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Python specific
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
 ```
