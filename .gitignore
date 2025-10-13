@@ -1,1 +1,33 @@
-Nothing to output - the change list contains only a source code file (.java) and no build artifacts, dependencies, or temp files that need to be ignored.
+```
+# Kubernetes/OpenShift deployment files
+*.yaml
+*.yml
+
+# If this is a Node.js project (based on deployment file name)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swo
+*.swp
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
