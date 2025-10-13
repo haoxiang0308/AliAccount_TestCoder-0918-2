@@ -1,4 +1,13 @@
-```toml
-# Configuration
-app_config.toml
+```
+# Backup files
+*.bak
+backup_*.sh
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# Logs
+*.log
 ```
