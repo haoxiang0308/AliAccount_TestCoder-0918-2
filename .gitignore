@@ -1,13 +1,12 @@
 ```
-# Backup files
-*.bak
-backup_*.sh
+# Terraform
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfplan
+.terraform/
+.terraform.lock.hcl
 
-# Temporary files
-*.tmp
-*.swp
-*.swo
-
-# Logs
-*.log
+# Variables
+variable.tf
 ```
