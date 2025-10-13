@@ -1,3 +1,5 @@
-(service_config_random_name.yaml is a config file, so it should not be ignored)
-
-Nothing to ignore.
+```
+# Data files
+*.csv
+*.sql
+```
