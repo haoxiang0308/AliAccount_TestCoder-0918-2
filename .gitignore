@@ -1,4 +1,16 @@
-```powershell
-# PowerShell script output files
-*.ps1
+```
+#Temp files
+*.tmp
+*.swp
+*.swo
+
+#System files
+.DS_Store
+Thumbs.db
+
+#Logs
+*.log
+
+#Temp file from changes
+tmp.qgyfE1nY6O.hs
 ```
