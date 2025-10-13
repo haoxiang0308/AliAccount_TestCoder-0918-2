@@ -1,17 +1,17 @@
 ```
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+coverage/
+htmlcov/
+
 # Environment
 .env
 .env.local
-.env.*
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
+.env.
 
 # Python
 __pycache__/
@@ -19,36 +19,36 @@ __pycache__/
 *.pyo
 *.pyd
 .Python
+env/
 venv/
 .venv/
-.env
-.env.local
-.env.*
-
-# Build artifacts
-dist/
-build/
-*.o
-*.obj
-*.so
-*.a
-*.dll
-*.exe
-*.out
-
-# Dependencies
-node_modules/
-target/
-.gradle/
-.mypy_cache/
+.ENV
+.python-version
 .pytest_cache/
-coverage/
-htmlcov/
-.coverage
+.mypy_cache/
 
-# System files
+# Logs
+*.log
+
+# OS generated files
 .DS_Store
 Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Compiled and binary
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
 # Compressed files
 *.zip
@@ -73,4 +73,13 @@ Thumbs.db
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+
+# Coverage
+.coverage
+
+# TypeScript/Vite
+vite.config.ts.bak
+
+# Random component file that shouldn't be versioned
+todo_component_random_name.tsx
 ```
