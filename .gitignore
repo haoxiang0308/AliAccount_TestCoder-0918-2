@@ -1,16 +1,24 @@
 ```
-#Temp files
-*.tmp
-*.swp
-*.swo
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.lock.hcl
+*.backup
 
-#System files
-.DS_Store
-Thumbs.db
+# Dependencies
+.terraform.lock.hcl
 
-#Logs
+# Logs and temp files
 *.log
+*.tmp
 
-#Temp file from changes
-tmp.qgyfE1nY6O.hs
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
 ```
