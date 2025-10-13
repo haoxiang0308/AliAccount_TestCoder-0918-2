@@ -1,0 +1,24 @@
+# This is a simple Makefile to demonstrate compile and clean targets.
+# It assumes a simple C project with a main.c file and a program named 'my_program'.
+
+CC = gcc
+CFLAGS = -Wall -g
+SRCS = main.c
+TARGET = my_program
+
+# Default target
+all: $(TARGET)
+
+# Compile the program
+$(TARGET): $(SRCS)
+	$(CC) $(CFLAGS) -o $(TARGET) $(SRCS)
+
+# Clean build artifacts
+clean:
+	rm -f $(TARGET)
+
+# Run the program (optional)
+run: all
+	./$(TARGET)
+
+.PHONY: all clean run
