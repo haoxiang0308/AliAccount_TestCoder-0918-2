@@ -1,5 +1,10 @@
 ```
-# Build artifacts
+# Build system files
+*.mk
+Makefile
+makefile
+
+# Compiled and build artifacts
 *.o
 *.obj
 *.out
@@ -18,24 +23,26 @@ __pycache__/
 target/
 .gradle/
 
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
 # Editors
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# System
+# System files
 .DS_Store
 Thumbs.db
-*.tmp
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-*.env.*
 
 # Coverage
 coverage/
@@ -61,8 +68,4 @@ htmlcov/
 *.Z
 *.lz
 *.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
 ```
