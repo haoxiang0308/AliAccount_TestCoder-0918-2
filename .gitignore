@@ -1,1 +1,4 @@
-(groovy_filter_closure_123.groovy is a source code file, so nothing should be ignored)
+```
+# No build artifacts, dependencies, or temporary files detected in changes
+# Only source/config files present, so no additional ignores needed
+```
