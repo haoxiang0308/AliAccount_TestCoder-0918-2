@@ -1,3 +1,16 @@
-```zig
+```
+# Environment and config files
+*.env
+*.env.local
+*.env.*
 
+# Backup/config files
+*~
+*.bak
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
