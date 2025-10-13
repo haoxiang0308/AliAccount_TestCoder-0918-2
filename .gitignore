@@ -1,20 +1,37 @@
 ```
-# Logs
+# SQL query files
+*.sql
+
+# Temporary and generated files
+*.tmp
+*.temp
 *.log
 
-# Angular build artifacts
-dist/
-build/
-*.js
-
-# Dependencies
-node_modules/
-
-# Editor
-.vscode/
-
-# Environment
+# Environment and configuration
 .env
 .env.local
-*.env.*
+.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependencies and build artifacts
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+dist/
+build/
+target/
+.venv/
+venv/
+.env
+
+# System files
+.DS_Store
+Thumbs.db
 ```
