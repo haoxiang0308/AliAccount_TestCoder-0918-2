@@ -1,19 +1,24 @@
 ```
-# Environment files
-.env
-.env.local
-.env.*
-
-# Logs and temp files
+# Jenkins-related files
 *.log
 *.tmp
 *.swp
 
-# Editors
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
 .vscode/
 .idea/
+*.swp
+*.swo
 
 # System files
 .DS_Store
 Thumbs.db
+
+# Logs
+*.log
 ```
