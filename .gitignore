@@ -1,4 +1,11 @@
 ```
-# GraphQL schema
-schema.graphql
+# Backup directories
+backups/
+
+# Temporary and generated files
+*.tmp
+*.temp
+
+# Logs
+*.log
 ```
