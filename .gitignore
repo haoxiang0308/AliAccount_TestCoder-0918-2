@@ -1,31 +1,33 @@
 ```
-# Temporary files
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+
+# Dependencies
+.venv/
+venv/
+node_modules/
+
+# Logs and temp files
+*.log
 *.tmp
 *.swp
-*.swo
 
-# Log files
-*.log
-
-# Environment files
+# Environment
 .env
 .env.local
 *.env.*
 
-# Backup files
-*~
-*.bak
-*.backup
+# Editors
+.vscode/
+.idea/
 
-# System files
-.DS_Store
-Thumbs.db
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
 
-# Text files that might be temporary
-*.txt.swp
-*.txt~
-*.tmp.txt
-
-# Backup script
-backup_script.sh
+# Python cache
+.mypy_cache/
+.pytest_cache/
 ```
