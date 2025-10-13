@@ -1,20 +1,29 @@
 ```
-# Logs
+# Puppet-related ignores
+*.pp.bak
+*.rb.bak
+.r10k-*
+.puppet-lint.rc
+
+# Dependencies and modules
+modules/
+.r10k/
+
+# Logs and temp files
 *.log
-
-# Angular build artifacts
-dist/
-build/
-*.js
-
-# Dependencies
-node_modules/
-
-# Editor
-.vscode/
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
 *.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
