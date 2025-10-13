@@ -1,16 +1,1 @@
-```
-#Temp files
-*.tmp
-*.swp
-*.swo
-
-#System files
-.DS_Store
-Thumbs.db
-
-#Logs
-*.log
-
-#Temp file from changes
-tmp.qgyfE1nY6O.hs
-```
+Nothing to ignore - the change list contains only a source code file (.rb) without any build artifacts, dependencies, or temporary files.
