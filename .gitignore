@@ -1,24 +1,15 @@
 ```
-# VBA specific ignores
-*.db
-*.accdb
-*.mdb
-*.ldb
-*.tmp
-*.~*
-*.bak
-*.old
+# LaTeX build artifacts
+*.aux
 *.log
-*.err
+*.toc
+*.lof
+*.lot
 *.out
-
-# Editor/IDE files
-*.swp
-*.swo
-*.tmp
-*.log
-
-# System files
-.DS_Store
-Thumbs.db
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.pdf
 ```
