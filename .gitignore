@@ -1,34 +1,44 @@
 ```
-# Compiled Java files
-*.class
+# Jenkins artifacts
+Jenkinsfile_*
 
-# Dependencies
-lib/
-libs/
-jars/
-
-# IDE
-.idea/
-.vscode/
-
-# Logs
+# Logs and temp files
 *.log
-
-# Temp files
 *.tmp
-*.temp
+*.swp
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# Build directories
+# Editors
+.vscode/
+.idea/
+
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+
+# Build artifacts
+dist/
 build/
 target/
-out/
-dist/
+*.pyc
+*.class
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
-# Package manager
-node_modules/
+# System files
+.DS_Store
+Thumbs.db
 ```
