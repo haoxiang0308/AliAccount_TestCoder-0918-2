@@ -1,25 +1,43 @@
 ```
+# Zig build artifacts and dependencies
+zig-linux-x86_64-0.13.0/
+zig_project/zig-linux-x86_64-0.13.0/
+zig.tar.xz
+zig_project/zig.tar
+
 # Compiled and build artifacts
-*.class
 *.o
 *.obj
+*.out
+*.exe
+*.dll
+*.so
+*.a
 
 # Dependencies
-lib/
-target/
-build/
+zig*/
+zig-*/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Environment
+.env
+.env.local
+.env.*
+
 # Editors
 .vscode/
 .idea/
 
-# Environment
-.env
-.env.local
-*.env.*
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
