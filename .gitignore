@@ -1,1 +1,20 @@
-Nothing should be ignored since only a Python source file was added.
+```
+# Julia build artifacts and compiled files
+*.ji
+*.so
+*.cache
+
+# Julia installation directory
+julia-*/
+
+# Compressed Julia distribution
+*.tar.gz
+
+# Julia test files
+.share/julia/test/
+
+# Julia stdlib artifacts
+.share/julia/compiled/
+.share/julia/stdlib/v*/**/*.ji
+.share/julia/stdlib/v*/**/*.so
+```
