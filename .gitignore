@@ -1,98 +1,25 @@
 ```
-# Scala compiled files
+# Compiled and build artifacts
 *.class
-*.scala.bak
-
-# Backup files
-*.bak
-*~
-
-# Temporary files
-*.tmp
-*.temp
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Logs
-*.log
-
-# IDE files
-.vscode/
-.idea/
-*.iml
-*.iws
-*.ipr
-
-# Build artifacts (if any)
-target/
-dist/
-build/
+*.o
+*.obj
 
 # Dependencies
-lib_managed/
-project/project/
-*.lock
+lib/
+target/
+build/
 
-# Generated files
-*~
+# Logs and temp files
+*.log
+*.tmp
 *.swp
-*.swo
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Package manager
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-
-# Python (if mixed project)
-__pycache__/
-*.pyc
-*.pyo
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-*.so
-.Python
-env/
-venv/
-.venv/
-.python-version
-*.pyc
-*.pyo
-*.pyd
-__pycache__/
-.Python
-env/
-venv/
-.venv/
-.python-version
-*.pyc
-*.pyo
-*.pyd
-__pycache__/
-.pytest_cache/
-.mypy_cache/
-.tox/
-.coverage
-coverage.xml
-*.coverage
-htmlcov/
-.nox/
-.pyre/
-.pytype/
+# Editors
+.vscode/
+.idea/
 ```
