@@ -1,45 +1,36 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
+*.swiftmodule
+*.swiftdoc
 *.o
-*.obj
-dist/
-build/
-*.class
-*.exe
-*.dll
-*.so
 *.a
-*.out
+*.dylib
+*.so
+*.framework
 
 # Dependencies
-.venv/
-venv/
-node_modules/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
-julia-*/
-zig*/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
+Pods/
+Carthage/
+.swiftPM/
+build/
+dist/
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
+*.tmp
 
-# System files
+# Logs
+*.log
+
+# OS
 .DS_Store
 Thumbs.db
 
@@ -47,6 +38,16 @@ Thumbs.db
 coverage/
 htmlcov/
 .coverage
+
+# Cache
+__pycache__/
+*.pyc
+*.pyo
+.Python
+.pytest_cache/
+.mypy_cache/
+.tox/
+.coverage*
 
 # Compressed files
 *.zip
