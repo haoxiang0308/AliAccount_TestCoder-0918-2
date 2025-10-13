@@ -1,3 +1,51 @@
-(copy_task_5678.yml and source_file.txt are source/config files, no build artifacts, dependencies, or temp files in the changes)
+```
+# VBA/Excel related
+*.vba
+*.bas
+*.cls
+*.frm
+*.vbp
+*.ds_store
 
-(empty - no output)
+# Compiled and build artifacts
+*.pyc
+*.class
+*.o
+*.obj
+*.out
+*.dll
+*.so
+*.a
+*.exe
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+target/
+.gradle/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
