@@ -1,32 +1,29 @@
 ```
-# TypeScript/JavaScript build artifacts
-*.js
-*.js.map
-*.tsbuildinfo
+# Compiled and build artifacts
+*.rs.bk
+*.rs~*
+*.tmp
 
 # Dependencies
-node_modules/
+target/
 
-# Editor/IDE files
+# Logs and temp files
+*.log
+
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# Logs
-*.log
-
-# Coverage
+# Coverage reports
 coverage/
 htmlcov/
 *.coverage
 
-# Temporary files
-*.tmp
-*.temp
+# Rust-specific
+Cargo.lock
 ```
