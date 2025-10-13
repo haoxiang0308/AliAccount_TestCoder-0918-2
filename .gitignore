@@ -1,37 +1,13 @@
+```yaml
+# Configuration file for copy task
+copy_task_9742.yml
+
+# Source file
+source_file.txt
 ```
-# SQL query files
-*.sql
 
-# Temporary and generated files
-*.tmp
-*.temp
-*.log
+Wait, I need to reconsider this. The files `copy_task_9742.yml` and `source_file.txt` appear to be regular source/configuration files, not build artifacts or temporary files that should be ignored. Following rule #7, I should not ignore source code or config files unless they are clearly generated or sensitive.
 
-# Environment and configuration
-.env
-.env.local
-.env.*
+Since these appear to be regular source/config files and there are no build artifacts, dependencies, or temp files in the changes, the output should be empty.
 
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Dependencies and build artifacts
-node_modules/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-dist/
-build/
-target/
-.venv/
-venv/
-.env
-
-# System files
-.DS_Store
-Thumbs.db
-```
+(copy_task_9742.yml and source_file.txt are regular files that should be tracked in git)
