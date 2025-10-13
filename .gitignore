@@ -1,1 +1,38 @@
-(connect_to_postgres.py is a source file, so no ignores needed)
+```
+# Compiled and build artifacts
+*.plc
+*.plx
+*.po
+*.so
+*.o
+*.obj
+
+# Dependencies
+cpanfile/
+local/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage and testing
+.coverage
+coverage/
+htmlcov/
+
+# System files
+.DS_Store
+Thumbs.db
+```
