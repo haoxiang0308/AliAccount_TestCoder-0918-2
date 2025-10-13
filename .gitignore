@@ -1,1 +1,11 @@
-Nothing should be ignored based on the provided file changes. The added file `add.test.js` is a source code file that should be tracked in version control.
+```
+# XML files
+*.xml
+
+# Temp files
+*.tmp
+*.temp
+
+# Logs
+*.log
+```
