@@ -1,13 +1,12 @@
 ```
 # Compiled and build artifacts
-*.class
+*.beam
 *.o
 *.obj
 
 # Dependencies
-lib/
-target/
-build/
+.rebar3/
+_build/
 
 # Logs and temp files
 *.log
