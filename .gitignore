@@ -1,12 +1,17 @@
 ```
 # Compiled and build artifacts
-*.beam
 *.o
 *.obj
+*.mod
+*.smod
+*.exe
 
 # Dependencies
-.rebar3/
-_build/
+build/
+dist/
+*.so
+*.dll
+*.a
 
 # Logs and temp files
 *.log
@@ -21,4 +26,20 @@ _build/
 .env
 .env.local
 *.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python specific
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.pyd
+
+# System files
+.DS_Store
+Thumbs.db
 ```
