@@ -1,58 +1,46 @@
 ```
-# Dependencies
-node_modules/
-
-# Build outputs
-dist/
-build/
-coverage/
-
-# Logs
+# Temporary and build files
+*.tmp
 *.log
 
-# Environment variables
+# Environment files
 .env
 .env.local
-.env.*
+*.env.*
 
-# IDE files
+# Editor/IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Python related (in case Python is used alongside)
+# Python
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
-.Python
+
+# Dependencies
+node_modules/
 venv/
 .venv/
 pip-log.txt
-pip-delete-this-directory.txt
+pipenv.lock
 
-# Testing
-.coverage
-htmlcov/
-.nyc_output/
+# Build/dist directories
+build/
+dist/
+*.egg-info/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Coverage reports
 coverage/
+htmlcov/
+.coverage
 
-# Temporary files
-*.tmp
-*.temp
-*.bak
-
-# Compressed files
-*.zip
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.gz
-*.rar
-*.7z
+# API response files
+api_response.json
 ```
