@@ -1,26 +1,7 @@
 ```
-# R plot files
-*.Rplot
+# PDF files
+*.pdf
 
-# Python compiled files
-*.pyc
-__pycache__/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# OS specific
-.DS_Store
-Thumbs.db
+# R temporary files
+*.r
 ```
