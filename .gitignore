@@ -1,15 +1,3 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+(check_disk_usage.sh is a shell script, which is a source file, so no need to add to .gitignore)
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-```
+(empty)
