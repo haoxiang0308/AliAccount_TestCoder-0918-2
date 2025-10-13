@@ -1,34 +1,5 @@
-```
-# Build artifacts
-*.o
-*.obj
-*.out
+(load_and_summarize_data.r is a source code file, so no ignores needed)
 
-# Environment
-.env
-.env.local
-*.env.*
+```r
 
-# Logs
-*.log
-
-# Temp files
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-dist/
-build/
-target/
-.gradle/
 ```
