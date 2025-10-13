@@ -1,4 +1,1 @@
-```
-# Docker
-docker-compose_*.yml
-```
+Nothing needs to be added to .gitignore for this change list. The added file `list_files_6a9b2d.sh` is a shell script source file, which should be tracked in version control. No build artifacts, dependencies, or temporary files are present in the changes.
