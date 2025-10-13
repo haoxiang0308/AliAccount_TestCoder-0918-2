@@ -1,1 +1,1 @@
-Nothing should be ignored in this case, as the only change is adding a Python source file (.py) without any build artifacts, dependencies, or temporary files.
+Nothing needs to be added to .gitignore since the only added file is `find_emails.pl` which is a source code file (Perl script) and doesn't fall into any of the categories that should be ignored.
