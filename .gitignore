@@ -4,7 +4,6 @@
 __pycache__/
 *.o
 *.obj
-*.class
 *.exe
 *.dll
 *.so
@@ -51,8 +50,6 @@ __pycache__/
 *.pyd
 .Python
 *.so
-*.egg-info/
-.eggs/
 
 # Compressed files
 *.zip
