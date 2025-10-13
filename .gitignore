@@ -4,8 +4,6 @@
 __pycache__/
 *.o
 *.obj
-dist/
-build/
 *.class
 *.exe
 *.dll
@@ -17,12 +15,12 @@ build/
 .venv/
 venv/
 node_modules/
-.mypy_cache/
-.pytest_cache/
+dist/
+build/
 target/
 .gradle/
-julia-*/
-zig*/
+.mypy_cache/
+.pytest_cache/
 
 # Logs and temp files
 *.log
@@ -33,7 +31,7 @@ zig*/
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
 # Editors
 .vscode/
