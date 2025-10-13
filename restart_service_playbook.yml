@@ -1,0 +1,21 @@
+---
+- name: Restart a service
+  hosts: all
+  become: yes
+  tasks:
+    - name: Restart the specified service
+      ansible.builtin.systemd:
+        name: "{{ service_name | default('httpd') }}"
+        state: restarted
+      notify: Check service status
+
+    - name: Ensure service is enabled
+      ansible.builtin.systemd:
+        name: "{{ service_name | default('httpd') }}"
+        enabled: yes
+
+  handlers:
+    - name: Check service status
+      ansible.builtin.systemd:
+        name: "{{ service_name | default('httpd') }}"
+        state: started
