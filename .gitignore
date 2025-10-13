@@ -1,40 +1,23 @@
-```
-# Compiled and build artifacts
-*.swiftmodule
-*.swiftdoc
-*.sib
-*.sib~
-*.bc
-*.o
-*.obj
+```bash
+# Script backup files
+*.sh.bak
+*~
 
-# Dependencies
-Pods/
-Carthage/
-build/
-DerivedData/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
-.env.
+*.env.*
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# System
+# System files
 .DS_Store
 Thumbs.db
-
-# Logs
-*.log
-*.tmp
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
 ```
