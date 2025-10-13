@@ -1,3 +1,5 @@
-(check_disk_usage.sh is a shell script, which is a source file, so no need to add to .gitignore)
-
-(empty)
+```
+# Compiled and build artifacts
+*.hi
+*.o
+```
