@@ -1,5 +1,10 @@
-(person_12345.rb is a source code file, and there are no build artifacts, dependencies, or temp files in the changes, so no .gitignore rules are needed)
+```
+# Environment files
+.env
+.env.local
+.env.*
 
-```ruby
-
+# Configuration files that might contain sensitive data
+*config*.ini
+config*.ini
 ```
