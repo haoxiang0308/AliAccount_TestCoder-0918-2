@@ -1,56 +1,31 @@
 ```
-# Build system
-Makefile
-
-# Dependencies
-node_modules/
-.venv/
-venv/
-__pycache__/
-*.egg-info/
-dist/
-build/
-target/
-.gradle/
-
-# Compiled files
-*.pyc
-*.class
-*.o
-*.exe
-*.dll
-*.so
-*.a
-*.obj
-*.out
-
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
 *.swp
 *.swo
 
-# Environment
+# Log files
+*.log
+
+# Environment files
 .env
 .env.local
 *.env.*
 
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
+# Backup files
+*~
+*.bak
+*.backup
 
 # System files
 .DS_Store
 Thumbs.db
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
+# Text files that might be temporary
+*.txt.swp
+*.txt~
+*.tmp.txt
 
-# Cache
-.mypy_cache/
-.pytest_cache/
+# Backup script
+backup_script.sh
 ```
