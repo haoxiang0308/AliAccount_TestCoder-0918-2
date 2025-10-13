@@ -1,11 +1,40 @@
 ```
-# Perl compilation artifacts
-*.pl~
+# Compiled and build artifacts
+*.swiftmodule
+*.swiftdoc
+*.sib
+*.sib~
+*.bc
+*.o
+*.obj
 
-# Temp files
-*.tmp
+# Dependencies
+Pods/
+Carthage/
+build/
+DerivedData/
+
+# Environment
+.env
+.env.local
+.env.
+
+# Editors
+.vscode/
+.idea/
 *.swp
+*.swo
+
+# System
+.DS_Store
+Thumbs.db
 
 # Logs
 *.log
+*.tmp
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
 ```
