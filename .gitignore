@@ -1,4 +1,10 @@
-```
-# Compiled files
-*.fs
+```yaml
+# Configuration files
+*.yml
+*.yaml
+
+# If this is a specific task configuration, you might want to keep it
+# But generally ignoring all yml files unless they're clearly needed
+# Remove this if task_45wrbc8fyr.yml should be tracked
+*.yml
 ```
