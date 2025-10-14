@@ -1,19 +1,21 @@
 ```
+# Lua specific
+*.lua.bak
+*.luac
+
 # Dependencies
-venv/
-.venv/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+?.lua.d/
+lua_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
 *.env.*
-
-# Logs
-*.log
 
 # Editors
 .vscode/
@@ -21,8 +23,7 @@ __pycache__/
 *.swp
 *.swo
 
-# Build artifacts
-dist/
-build/
-*.egg-info/
+# System files
+.DS_Store
+Thumbs.db
 ```
