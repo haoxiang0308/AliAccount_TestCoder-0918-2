@@ -1,1 +1,41 @@
-(binary_classifier_4567.py is a source code file, and there are no build artifacts, dependencies, or temporary files in the changes)
+```
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
+
+# Dependencies
+lib/
+libs/
+target/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Java specific
+*.jar
+*.war
+*.ear
+*.class
+*.java~
+*~
+
+# Build tools
+.gradle/
+build/
+out/
+```
