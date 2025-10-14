@@ -1,33 +1,94 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.mod
-*.smod
+# F# build artifacts
 *.exe
+*.dll
+*.pdb
+*.exe.config
+*.dll.config
+*.nupkg
+*.snupkg
 
-# Dependencies
-build/
+# F# project directories
+bin/
+obj/
+out/
+output/
 dist/
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# Dependencies
+packages/
+node_modules/
+.nuget/
+.nuget/packages/
 
-# Editors
+# IDE files
+.vs/
 .vscode/
 .idea/
+*.userprefs
+*.userosscache
+*.suo
+*.user
+*.aps
+*.ncb
+*.opendb
+*.opensdf
 
-# Environment
+# Temporary files
+*.tmp
+*.temp
+*.log
+*.cache
+*.db
+*.zip
+*.tar
+*.gz
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+
+# Environment files
 .env
 .env.local
+.env.
 *.env.*
 
-# Coverage and testing
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+Icon?
+._*
+
+# Test and coverage
+TestResults/
 coverage/
 htmlcov/
-*.coverage
-.pytest_cache/
+.coverage
+
+# Build system
+.npm/
+.yarn/
+target/
+.gradle/
+.cargo/
+.pip/
 .mypy_cache/
+.pytest_cache/
+.julia/
+zig-cache/
+zig-out/
 ```
