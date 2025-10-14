@@ -1,8 +1,1 @@
-```matlab
-# Compiled MATLAB files
-*.mex*
-*.p
-*.fig
-*.mat
-*.m~
-```
+Nothing should be ignored in this case, as the added files are Python source code files (.py) which are legitimate project files that should be tracked in version control. There are no build artifacts, dependencies, or temporary files in the changes that would warrant adding ignore rules.
