@@ -1,5 +1,30 @@
-(button_styles_45678.css is a source file, so no ignores needed)
+```
+# Zig build artifacts
+zig-cache/
+zig-out/
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
 
-```css
+# Dependencies
+.zig-cache/
+zig-cache/
+zig-out/
 
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
