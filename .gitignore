@@ -2,81 +2,31 @@
 # Compiled and build artifacts
 *.o
 *.obj
-*.exe
-*.dll
-*.so
+*.mod
+*.smod
 *.a
+*.so
+*.dylib
+*.dll
+*.exe
 *.out
 
 # Dependencies
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-.conda/
-.conda-meta/
+build/
+dist/
+*.egg-info/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-*.coverage
-
-# Distribution artifacts
-dist/
-build/
-*.egg-info/
-*.egg
-*.tar.gz
-*.whl
-
-# Environment files
+# Environment
 .env
 .env.local
-*.env.*
-
-# MyPy
-.mypy_cache/
-.dmypy.json
-dmypy.json
-
-# Pytest
-.pytest_cache/
-
-# Jupyter
-.ipynb_checkpoints/
-
-# Gradle
-.gradle/
-build/
-
-# Target directories
-target/
-
-# Julia
-julia-*/
-.JuliaFormatter.cfg
-
-# Zig
-zig*/
+.env.*
 ```
