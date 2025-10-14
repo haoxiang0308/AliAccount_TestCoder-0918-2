@@ -1,1 +1,28 @@
-Nothing should be ignored based on the provided file changes. The added file 'README_12345.md' is a source/config file and should not be added to .gitignore.
+```
+# Unity specific ignores
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+*.unitypackage
+*.user
+*.sln
+*.csproj
+*.pidb
+*.userprefs
+*.usermeta
+*.tmp
+*.log
+
+# Compiled files
+*.dll
+*.exe
+*.pdb
+*.mdb
+*.pidb
+
+# System files
+.DS_Store
+Thumbs.db
+```
