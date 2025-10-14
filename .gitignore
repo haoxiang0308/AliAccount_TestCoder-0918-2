@@ -1,1 +1,40 @@
-Nothing should be ignored based on the provided file changes. The added file `form_handler_A5B2C8.php` is a source code file that should be tracked in version control.
+```rust
+# Compiled and build artifacts
+*.rs.bk
+*.rlib
+*.so
+*.dylib
+*.dll
+*.exe
+*.dSYM/
+*.o
+*.obj
+
+# Dependencies
+target/
+Cargo.lock
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# System files
+.DS_Store
+Thumbs.db
+```
