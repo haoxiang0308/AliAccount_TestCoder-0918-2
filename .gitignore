@@ -1,1 +1,1 @@
-Nothing should be ignored based on the provided file changes. The added file `app_settings.toml` is a configuration file that should be tracked in version control.
+(test_workflow_9847.yml is a workflow configuration file, which is source/config file, so output nothing)
