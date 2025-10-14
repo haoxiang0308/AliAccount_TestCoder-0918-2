@@ -1,33 +1,7 @@
 ```
-# Elixir compiled files
-*.beam
-*.ez
-*.plt
-*.dump
-
-# Build artifacts
-_build/
-deps/
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Logs
-*.log
-
-# Editor/IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System
-.DS_Store
-Thumbs.db
-
-# Coverage
-cover/
-.coverage
+# R build artifacts
+*.Rproj.user/
+.Rhistory
+.RData
+*.png
 ```
