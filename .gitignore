@@ -1,44 +1,30 @@
 ```
-# Compiled and build artifacts
-*.class
-*.jar
-*.war
-*.ear
-*.apk
-*.aar
-
-# Dependencies
-.gradle/
-build/
-target/
-
-# IDE
-.idea/
-*.iml
-*.ipr
-*.iws
-.vscode/
-
-# Logs
-*.log
+# Elixir build artifacts
+*.beam
+*.ez
+ebin/
+_build/
+deps/
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
+
+# Logs
+*.log
 
 # Temporary files
 *.tmp
-*.temp
 *.swp
-*~
 
-# OS
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
 .DS_Store
 Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
 ```
