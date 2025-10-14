@@ -1,28 +1,7 @@
 ```
-# VBA/Excel related
-*.tmp
-*.log
-*.bak
-*.~*
-Thumbs.db
-desktop.ini
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Editors
-.vscode/
-.idea/
-
-# OS generated files
-.DS_Store
-Thumbs.db
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+sort_array_12345
 ```
