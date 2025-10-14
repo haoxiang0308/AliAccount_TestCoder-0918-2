@@ -1,1 +1,7 @@
-Nothing needs to be ignored based on the provided file changes. The added file `page_42.html` is a source file that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+sort_array_9f3b1a
+```
