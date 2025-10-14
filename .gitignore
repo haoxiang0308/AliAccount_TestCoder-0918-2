@@ -1,34 +1,7 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+```yaml
+# GitHub Actions workflow files
+.github/
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
+# If this is a specific workflow file that gets generated
+test_workflow_1.yml
 ```
