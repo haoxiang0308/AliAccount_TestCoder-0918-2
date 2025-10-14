@@ -1,29 +1,11 @@
 ```
-# VBA/Office files
-*.tmp
-*.log
-*.bak
-*.~*
-*.cache
-*.obj
-*.tlb
-*.err
-*.~*
-*.tmp
-*.log
-*.bak
-*.cache
-*.err
+# Dependencies
+node_modules/
 
-# General temp and backup files
-*.tmp
-*.temp
-*.bak
-*.backup
-*~
-*.~
-*.swp
-*.swo
+# Build artifacts
+dist/
+build/
+target/
 
 # Logs
 *.log
@@ -31,5 +13,93 @@
 # Environment
 .env
 .env.local
-.env.*
+.env.
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+.env
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+
+# Package lock files
+package-lock.json
+yarn.lock
+
+# Test and coverage
+.nyc_output/
+coverage/
+*.lcov
+*.profdata
+*.coverage
+
+# Temporary files
+*.tmp
+*.temp
+*~
+.DS_Store
+Thumbs.db
+
+# Compiled files
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Cache directories
+.cache/
+.mypy_cache/
+.pytest_cache/
+.npm
+.npmrc
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
 ```
