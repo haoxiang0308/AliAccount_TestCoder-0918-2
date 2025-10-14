@@ -1,4 +1,1 @@
-```
-# Configuration files
-config_*.xml
-```
+Nothing should be ignored based on the provided file changes. The added file `test_google_48bef698.py` is a Python source file that should be tracked in version control.
