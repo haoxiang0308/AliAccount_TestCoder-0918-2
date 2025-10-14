@@ -1,65 +1,50 @@
 ```
-# VBA/Excel related
-*.vba
-*.bas
-*.cls
-*.frm
-*.vbp
-*.ds_store
-
-# Compiled and build artifacts
-*.pyc
-*.class
-*.o
-*.exe
-*.dll
-*.so
-*.a
-*.obj
-*.out
-__pycache__/
-*.pyo
+# TypeScript/JavaScript build artifacts
+*.js
+*.js.map
+*.tsbuildinfo
 
 # Dependencies
 node_modules/
-venv/
-.venv/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
 .env
 .env.local
-*.env.*
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage
+coverage/
+htmlcov/
+*.coverage
 
 # Build directories
 dist/
 build/
 target/
-*.egg-info/
 
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
+# Python artifacts (if any Python files exist)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
-# Logs and temp files
-*.log
-*.tmp
+# Virtual environments
+venv/
+.venv/
+.env/
 
 # System files
 .DS_Store
 Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python specific
-.mypy_cache/
-.pytest_cache/
-__pycache__/
-
-# Gradle
-.gradle/
 
 # Compressed files
 *.zip
