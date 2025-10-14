@@ -1,17 +1,1 @@
-```
-# Temp files
-*.tmp
-temp_*
-
-# Compiled files
-*.o
-*.obj
-*.out
-*.exe
-*.dll
-*.so
-*.a
-
-# Swap files
-swap_template
-```
+Nothing should be ignored based on the provided file changes. The added file 'LoginForm_8374.vue' is a source code file that should be tracked in version control.
