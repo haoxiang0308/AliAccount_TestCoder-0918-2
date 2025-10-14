@@ -1,7 +1,4 @@
-```yaml
-# GitHub Actions workflow files
-.github/
-
-# If this is a specific workflow file that gets generated
-test_workflow_1.yml
+```
+# CI/CD
+.gitlab-ci.yml
 ```
