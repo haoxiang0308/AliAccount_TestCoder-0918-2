@@ -1,15 +1,7 @@
 ```
-# LaTeX build artifacts
-*.aux
-*.log
-*.toc
-*.lof
-*.lot
-*.out
-*.bbl
-*.blg
-*.fls
-*.fdb_latexmk
-*.synctex.gz
-*.pdf
+# Temporary Ansible task files
+ansible_task_*.yml
+
+# Source files - keeping as these appear to be legitimate project files
+# source_file.txt is preserved as it appears to be a source/config file
 ```
