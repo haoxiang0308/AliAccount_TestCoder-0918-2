@@ -1,3 +1,17 @@
-(book_data.xml is a source/data file that should not be ignored, and there are no build artifacts, dependencies, or temp files in the changes)
+```
+# R-specific ignores
+.Rproj.user/
+.Rhistory
+.Rdata
+*.RData
+*.rds
+*.Rds
+*.Rout
+*.Rcheck/
+```
 
-(empty — output nothing)
+Wait, let me reconsider. The only file added is `summary_stats.R`, which is a source code file. There are no build artifacts, dependencies, or temporary files in the changes. According to rule #6, if the change list contains only source or config files and no build artifacts, dependencies, or temp files, I should output an empty .gitignore.
+
+```
+
+```
