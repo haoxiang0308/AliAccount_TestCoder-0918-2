@@ -1,5 +1,45 @@
-(index.html is a source file, so no .gitignore content needed)
+```
+# Dependencies
+node_modules/
 
-```html
+# Build outputs
+dist/
+build/
+*.js
+*.js.map
+*.min.js
+*.css
+*.css.map
+*.min.css
 
+# Angular specific
+.angular/
+coverage/
+tmp/
+.angular-cli.json.backup
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*~
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
 ```
