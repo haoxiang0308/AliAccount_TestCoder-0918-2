@@ -1,8 +1,1 @@
-```matlab
-# Compiled MATLAB files
-*.mex*
-*.p
-*.fig
-*.mat
-*.m~
-```
+Nothing should be ignored based on the provided file changes. The added file `app_settings.toml` is a configuration file that should be tracked in version control.
