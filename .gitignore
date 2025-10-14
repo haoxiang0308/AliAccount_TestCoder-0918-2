@@ -1,23 +1,39 @@
 ```
-# VBA/Office files
-*.tmp
+# LaTeX build artifacts
+*.aux
 *.log
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.idx
+*.ind
+*.ilg
+*.pdf
+*.dvi
+*.ps
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.pdfsync
+*.nav
+*.snm
+*.vrb
+*.run.xml
+*.bcf
+*.synctex(busy)
+*.synctex.gz(busy)
+
+# Temporary files
+*.tmp
 *.bak
-*.~*
-Thumbs.db
-desktop.ini
-
-# Environment and temp files
-.env
-.env.local
-*.env.*
-
-# Editor/IDE files
-.vscode/
-.idea/
+*.backup
 *.swp
 *.swo
 
 # System files
 .DS_Store
+Thumbs.db
 ```
