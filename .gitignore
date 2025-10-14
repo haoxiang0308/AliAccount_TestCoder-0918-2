@@ -1,7 +1,17 @@
-```yaml
-# GitHub Actions workflow files
-.github/
+```
+# Temp files
+*.tmp
+temp_*
 
-# If this is a specific workflow file that gets generated
-test_workflow_1.yml
+# Compiled files
+*.o
+*.obj
+*.out
+*.exe
+*.dll
+*.so
+*.a
+
+# Swap files
+swap_template
 ```
