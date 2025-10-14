@@ -1,36 +1,19 @@
 ```
-# VBA specific ignores
-*.vba.bak
-*.vbs.bak
-*.bas.bak
+# Process output files
+*.txt
+!README.txt
+!LICENSE.txt
+!CHANGELOG.txt
 
-# Excel related
-*.tmp
-*~$*.xlsx
-*~$*.xls
-*.xlsm.bak
+# PowerShell and shell scripts (if they are build artifacts)
+*.ps1
+*.sh
 
-# General temp files
+# Temp files
 *.tmp
 *.temp
-*.swp
-*.swo
-
-# Logs
 *.log
 
-# Environment
-.env
-.env.local
-.env.*
-
-# Editor/IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# OS specific
-.DS_Store
-Thumbs.db
+# Process-related files
+processes_*.txt
 ```
