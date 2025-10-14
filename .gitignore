@@ -1,33 +1,19 @@
 ```
-# PHP specific
-*.php~
+# Configuration and deployment files
+*.yml
+*.yaml
 
-# Compiled and build artifacts
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-
-# Dependencies
-vendor/
-node_modules/
-composer.lock
-
-# Logs and temp files
+# Logs and temporary files
 *.log
 *.tmp
 *.swp
-*.swo
 
-# Environment
+# Environment files
 .env
 .env.local
-.env.*
+*.env.*
 
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
 *.swp
@@ -37,13 +23,41 @@ composer.lock
 .DS_Store
 Thumbs.db
 
-# Coverage
+# Coverage reports
 coverage/
 htmlcov/
 .coverage
 
+# Python specific
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg-info/
+.eggs/
+
+# Virtual environments
+venv/
+.venv/
+env/
+.venv.bak/
+venv.bak/
+
 # Build directories
-dist/
 build/
-target/
+dist/
+*.egg
+
+# Cache directories
+.mypy_cache/
+.pytest_cache/
+.__pycache__/
+
+# Ansible specific
+*.retry
+*.log
+.j2.swp
+
 ```
