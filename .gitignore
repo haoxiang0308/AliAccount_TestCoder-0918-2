@@ -1,5 +1,41 @@
-(index.html is a source file, so no .gitignore content needed)
+```
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.mex
+*._mex
+*.oct
+*.octave
+*.fig
 
-```html
+# Dependencies
+venv/
+.venv/
+env/
+.conda/
 
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# MATLAB specific
+*.mat
+*.fig
+*.mex*
+*.oct*
 ```
