@@ -1,28 +1,19 @@
 ```
-# VBA/Excel related
-*.tmp
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+
+# Logs and temp files
 *.log
-*.bak
-*.~*
-Thumbs.db
-desktop.ini
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
 # Editors
 .vscode/
 .idea/
-
-# OS generated files
-.DS_Store
-Thumbs.db
 ```
