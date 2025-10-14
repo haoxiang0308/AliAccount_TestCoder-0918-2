@@ -1,54 +1,5 @@
-```
-# Compiled and build artifacts
-*.class
-*.jar
-*.war
-*.aar
-*.so
-*.dll
-*.exe
-*.out
-*.o
-*.obj
+(todo_list_5f3b1a.md is a markdown file, which is a source/config file, so no ignores needed)
 
-# Dependencies
-.gradle/
-build/
-target/
-dist/
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.egg-info/
-.Python/
-.pytest_cache/
-.mypy_cache/
-.cargo/
-node_modules/
+```markdown
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-*~
-
-# Environment
-.env
-.env.local
-.env.
-
-# Editors
-.vscode/
-.idea/
-*.iml
-*.iws
-*.ipr
-*.swp
-*.swo
-
-# System
-.DS_Store
-Thumbs.db
 ```
