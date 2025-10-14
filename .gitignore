@@ -1,8 +1,4 @@
-```matlab
-# Compiled MATLAB files
-*.mex*
-*.p
-*.fig
-*.mat
-*.m~
+```
+# Generated from file changes
+*.thrift
 ```
