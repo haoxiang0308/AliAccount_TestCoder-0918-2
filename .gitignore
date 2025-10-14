@@ -1,13 +1,16 @@
-```
+```rust
 # Compiled and build artifacts
-*.class
 *.o
 *.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
 # Dependencies
-lib/
-libs/
 target/
+Cargo.lock
 
 # Logs and temp files
 *.log
@@ -22,20 +25,9 @@ target/
 # Editors
 .vscode/
 .idea/
-*.iml
-*.ipr
-*.iws
+*.swp
+*.swo
 
-# Java specific
-*.jar
-*.war
-*.ear
-*.class
-*.java~
-*~
-
-# Build tools
-.gradle/
-build/
-out/
+# Rust-specific
+**/rust_ownership_demo_*.rs
 ```
