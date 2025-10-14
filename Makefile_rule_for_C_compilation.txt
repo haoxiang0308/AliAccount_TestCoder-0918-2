@@ -1,0 +1,14 @@
+# Makefile rule to compile a C program
+# This rule compiles 'main.c' into an executable named 'main'
+# Usage: make main
+
+CC = gcc
+CFLAGS = -Wall -g
+
+main: main.c
+	$(CC) $(CFLAGS) -o main main.c
+
+clean:
+	rm -f main
+
+.PHONY: clean
