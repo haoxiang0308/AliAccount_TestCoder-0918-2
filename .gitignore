@@ -1,1 +1,14 @@
-Nothing needs to be ignored in this case. The added file `check_even_98765.pl` is a Perl source code file, which should be tracked in version control. There are no build artifacts, dependencies, or temporary files in the changes that require ignoring.
+```
+# Temp files
+*.tmp
+tmp.*
+
+# Executables and build artifacts
+mult_table_*
+*.exe
+*.out
+
+# Nim build artifacts
+*.nim.cfg
+nimcache/
+```
