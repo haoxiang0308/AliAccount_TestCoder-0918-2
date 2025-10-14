@@ -1,15 +1,12 @@
 ```
-# LaTeX build artifacts
-*.aux
-*.log
-*.toc
-*.lof
-*.lot
-*.out
-*.bbl
-*.blg
-*.fls
-*.fdb_latexmk
-*.synctex.gz
-*.pdf
+# Configuration and deployment files
+*.yaml
+*.yml
+*.json
+*.toml
+*.cfg
+*.ini
+*.env
+*.env.*
+config/
 ```
