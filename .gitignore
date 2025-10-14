@@ -1,5 +1,1 @@
-(connect_to_postgres.py is a source file, so no ignores needed)
-
-```python
-
-```
+Nothing should be ignored in this case, as the added file `get_processes.ps1` is a PowerShell script source file, which is a legitimate source code file that should be tracked in version control. There are no build artifacts, dependencies, or temporary files in the changes that would warrant adding ignore rules.
