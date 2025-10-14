@@ -1,54 +1,28 @@
 ```
-# Compiled and build artifacts
-*.class
-*.jar
-*.war
-*.aar
-*.so
-*.dll
-*.exe
-*.out
-*.o
-*.obj
+# Configuration files
+*.env
+*.env.local
+*.env.*
 
-# Dependencies
-.gradle/
-build/
-target/
-dist/
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.egg-info/
-.Python/
-.pytest_cache/
-.mypy_cache/
-.cargo/
-node_modules/
-
-# Logs and temp files
+# Logs and temporary files
 *.log
 *.tmp
 *.swp
-*.swo
-*~
-
-# Environment
-.env
-.env.local
-.env.
 
 # Editors
 .vscode/
 .idea/
-*.iml
-*.iws
-*.ipr
-*.swp
-*.swo
 
-# System
-.DS_Store
-Thumbs.db
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+
+# Build artifacts
+dist/
+build/
+target/
 ```
