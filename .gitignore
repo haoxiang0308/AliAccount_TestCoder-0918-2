@@ -1,54 +1,35 @@
 ```
-# VBA/Office files
-*.bas
-*.vba
-*.vbs
-*.db
-*.accdb
-*.mdb
-*.xls
-*.xlsx
-*.doc
-*.docx
-*.ppt
-*.pptx
-
-# Backup and temporary files
-*~
-*.tmp
-*.temp
-*.bak
-*.old
-*.cache
-
-# Logs
-*.log
-
-# Environment and config
-.env
-.env.local
-.env.
-*.env
+# Compiled and build artifacts
+*.m
+*.o
+*.obj
+*.out
 
 # Dependencies
 node_modules/
-.venv/
 venv/
+.venv/
 __pycache__/
-*.egg-info/
-build/
-dist/
+.mypy_cache/
+.pytest_cache/
 target/
 .gradle/
-.cargo/
-zig-cache/
-julia-*/
 
-# Editor/IDE
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
+
+# System files
 .DS_Store
 Thumbs.db
 
