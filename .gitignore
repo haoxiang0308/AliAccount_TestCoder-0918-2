@@ -1,29 +1,43 @@
 ```
-# Generated files
-*numbers_*.json
+# Dart tooling
+.dart_tool/
 
-# Logs and temp files
-*.log
-*.tmp
+# Dependencies
+.dart_tool/package_config.json
+.dart_tool/package_graph.json
+
+# Pub dependencies
+.pub-cache/
+.dart/
+packages/
+
+# Build artifacts
+build/
+dist/
+*.so
+*.dylib
+*.dll
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
-# Editors
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+
+# IDE
 .vscode/
 .idea/
+*.iml
+*.ipr
+*.iws
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.pyc
-
-# Build artifacts
-dist/
-build/
-target/
+# OS
+.DS_Store
+Thumbs.db
 ```
