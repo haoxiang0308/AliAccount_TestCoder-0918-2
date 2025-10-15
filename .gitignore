@@ -1,1 +1,57 @@
-Nothing should be ignored based on the provided file changes. The added file 'form_handler_random.php' is a source code file that should be tracked in version control.
+```
+# GraphQL files
+*.graphql
+
+# Dependencies
+node_modules/
+
+# Compiled/Generated
+*.pyc
+__pycache__/
+*.class
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Build artifacts
+dist/
+build/
+target/
+*.jar
+*.war
+
+# Virtual environments
+venv/
+.venv/
+.env
+.env.local
+*.env.*
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Cache
+.mypy_cache/
+.pytest_cache/
+.gradle/
+```
