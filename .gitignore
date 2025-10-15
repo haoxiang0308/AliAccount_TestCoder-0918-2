@@ -1,4 +1,13 @@
 ```
-# Ansible task files
-ansible_task_*.yml
+# Compiled and build artifacts
+*.pl~
+
+# Logs and temp files
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
