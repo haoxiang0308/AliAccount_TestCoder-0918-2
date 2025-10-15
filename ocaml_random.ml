@@ -1,0 +1,1 @@
+(* Function to check if a number is even *)\nlet is_even n =\n  n mod 2 = 0\n\n(* Example usage *)\nlet () =\n  let num = 4 in\n  if is_even num then\n    Printf.printf "%d is even\\n" num\n  else\n    Printf.printf "%d is odd\\n" num
