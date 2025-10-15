@@ -1,1 +1,26 @@
-Nothing should be ignored based on the provided file changes. The added file `greeting_widget_12345.dart` appears to be a source code file that should be tracked in version control.
+```
+# Crystal build artifacts
+*.cr
+
+# Dependencies
+lib/
+deps/
+.crystal/
+.sass-cache/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+```
