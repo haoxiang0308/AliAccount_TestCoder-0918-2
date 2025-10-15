@@ -1,44 +1,23 @@
 ```
-# Python
-__pycache__/
+# Compiled and build artifacts
 *.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
+__pycache__/
+
+# Dependencies
 .venv/
-pip-log.txt
-pip-delete-this-directory.txt
+venv/
 
-# Django
+# Logs and temp files
 *.log
-local_settings.py
-db.sqlite3
-db.sqlite3-journal
-
-# IDE
-.vscode/
-.idea/
+*.tmp
 *.swp
-*.swo
-
-# OS
-.DS_Store
-Thumbs.db
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# Coverage
-.coverage
-htmlcov/
-coverage/
-
-# Build artifacts
-dist/
-build/
-*.egg-info/
+# Editors
+.vscode/
+.idea/
 ```
