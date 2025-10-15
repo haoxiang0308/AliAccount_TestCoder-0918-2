@@ -1,1 +1,44 @@
-Nothing should be ignored based on the provided file changes. The added file `hello_world_12345.html` is a source file and should not be added to .gitignore.
+```
+# Compiled and build artifacts
+*.vcd
+*.fst
+*.log
+*.txt
+*.hex
+*.bin
+*.out
+*.obj
+*.a
+*.so
+*.dll
+*.exe
+
+# Dependencies and build directories
+build/
+dist/
+lib/
+obj/
+
+# Simulation and synthesis tools
+*.vvp
+*.blif
+*.eblif
+*.svf
+*.bit
+*.mif
+*.mem
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+```
