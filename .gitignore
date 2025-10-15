@@ -1,66 +1,10 @@
 ```
-# LaTeX build artifacts
-*.aux
-*.log
-*.toc
-*.lof
-*.lot
-*.out
-*.bbl
-*.blg
-*.idx
-*.ind
-*.ilg
-*.pdf
-*.dvi
-*.ps
-*.synctex.gz
-*.fls
-*.fdb_latexmk
-*.synctex
-*.synctex(busy)
-*.bcf
-*.run.xml
-*.xwm
-*.nav
-*.snm
-*.vrb
-*.tdo
-*.glo
-*.gls
-*.ist
-*.acn
-*.acr
-*.alg
-*.glg
-*.glsdefs
-*.xdy
-*.pdfsync
-*.bbl~
-*.bcf~
-*.fls~
-*.log~
-*.run.xml~
-*.acn~
-*.acr~
-*.alg~
-*.glg~
-*.glo~
-*.ist~
-*.xdy~
-*.tdo~
-*.glg~
-*.glsdefs~
-*.xdy~
-*.glg~
-*.glsdefs~
-*.xdy~
+# Zig build artifacts and dependencies
+zig-*/
+**/zig-*/
 
-# Temporary files
-*.tmp
-*.bak
-*.backup
-*~
+# Compressed files
+*.tar.xz
 
 # System files
 .DS_Store
