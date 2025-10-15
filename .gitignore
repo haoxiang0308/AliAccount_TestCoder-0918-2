@@ -1,29 +1,28 @@
 ```
-# Compiled and build artifacts
-*.beam
-*.o
-*.obj
-
-# Erlang/Elixir specific
-.eunit/
-.coverage/
-.erlang.cookie
-
-# Dependencies
-rebar3/
-_rebuild/
-ebin/
-
-# Logs and temp files
+# Log and temp files
 *.log
 *.tmp
 *.swp
+
+# Environment files
+.env
+.env.local
+*.env.*
 
 # Editors
 .vscode/
 .idea/
 
-# System files
+# Backup and temporary files
+*~
+*.bak
+*.backup
+
+# OS generated files
 .DS_Store
 Thumbs.db
+
+# PowerShell specific
+UserInfo_*.txt
+user_info_*_*.ps1
 ```
