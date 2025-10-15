@@ -1,29 +1,36 @@
 ```
-# Compiled and build artifacts
-*.beam
+# Build artifacts
+zig-cache/
+zig-out/
 *.o
 *.obj
-
-# Erlang/Elixir specific
-.eunit/
-.coverage/
-.erlang.cookie
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
 # Dependencies
-rebar3/
-_rebuild/
-ebin/
+.zigmod/
+deps/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Environment
+.env
+.env.local
+*.env.*
+
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# System files
+# OS
 .DS_Store
 Thumbs.db
 ```
