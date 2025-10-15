@@ -1,8 +1,1 @@
-```
-# Temporary files
-*.tmp
-temp_*
-
-# Configuration files that might contain sensitive data
-*.ini
-```
+Nothing should be ignored based on the provided file changes. The added file `add_309156.lua` is a source code file that should be tracked in version control.
