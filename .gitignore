@@ -1,1 +1,30 @@
-(empty)
+```
+# Logs
+*.log
+
+# Perl-specific
+*.pl~
+*.plx~
+*.pm~
+*.pod~
+
+# Temp files
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+```
