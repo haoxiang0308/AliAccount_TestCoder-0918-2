@@ -1,44 +1,34 @@
 ```
 # Compiled and build artifacts
-*.vcd
-*.fst
-*.log
-*.txt
-*.hex
-*.bin
-*.out
+*.pyc
+__pycache__/
+*.o
 *.obj
-*.a
-*.so
-*.dll
-*.exe
 
-# Dependencies and build directories
-build/
-dist/
-lib/
-obj/
+# Dependencies
+.venv/
+venv/
 
-# Simulation and synthesis tools
-*.vvp
-*.blif
-*.eblif
-*.svf
-*.bit
-*.mif
-*.mem
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
-# Editor/IDE files
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-*.tmp
 
-# System files
-.DS_Store
-Thumbs.db
+# Coverage
+.coverage
+coverage/
+htmlcov/
 
-# Logs
-*.log
+# Python cache
+.mypy_cache/
+.pytest_cache/
 ```
