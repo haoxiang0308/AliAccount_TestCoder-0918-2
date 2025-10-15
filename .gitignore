@@ -1,1 +1,37 @@
-Nothing to ignore - the added file 'factorial_func_1724.py' is a source code file and no build artifacts, dependencies, or temporary files are present in the changes.
+```
+# Lua-specific ignores
+*.lua.bak
+*.luac
+.luacache
+
+# Dependencies and build artifacts
+?.o
+?.obj
+?.a
+?.so
+?.dll
+?.exe
+?.out
+
+# Environment and temporary files
+.env
+.env.local
+*.env.*
+*.tmp
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build and distribution directories
+build/
+dist/
+target/
+```
