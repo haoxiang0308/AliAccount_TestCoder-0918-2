@@ -1,35 +1,54 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-*.class
-*.exe
-*.dll
-*.so
-*.a
-*.out
+# VBA/Office files
+*.bas
+*.vba
+*.vbs
+*.db
+*.accdb
+*.mdb
+*.xls
+*.xlsx
+*.doc
+*.docx
+*.ppt
+*.pptx
 
-# Dependencies
-node_modules/
-venv/
-.venv/
+# Backup and temporary files
+*~
+*.tmp
+*.temp
+*.bak
+*.old
+*.cache
+
+# Logs
+*.log
+
+# Environment and config
 .env
 .env.local
 .env.
+*.env
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.egg-info/
+build/
+dist/
+target/
+.gradle/
+.cargo/
+zig-cache/
+julia-*/
 
-# Editors
+# Editor/IDE
 .vscode/
 .idea/
-
-# System files
+*.swp
+*.swo
 .DS_Store
 Thumbs.db
 
@@ -37,12 +56,6 @@ Thumbs.db
 coverage/
 htmlcov/
 .coverage
-
-# Build directories
-dist/
-build/
-target/
-.gradle/
 
 # Compressed files
 *.zip
