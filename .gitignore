@@ -1,3 +1,68 @@
-(restart_service_playbook_20250319.yml is a YAML configuration file, which is source/config file, so nothing should be ignored)
+```
+# LaTeX build artifacts
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.idx
+*.ind
+*.ilg
+*.pdf
+*.dvi
+*.ps
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.synctex
+*.synctex(busy)
+*.bcf
+*.run.xml
+*.xwm
+*.nav
+*.snm
+*.vrb
+*.tdo
+*.glo
+*.gls
+*.ist
+*.acn
+*.acr
+*.alg
+*.glg
+*.glsdefs
+*.xdy
+*.pdfsync
+*.bbl~
+*.bcf~
+*.fls~
+*.log~
+*.run.xml~
+*.acn~
+*.acr~
+*.alg~
+*.glg~
+*.glo~
+*.ist~
+*.xdy~
+*.tdo~
+*.glg~
+*.glsdefs~
+*.xdy~
+*.glg~
+*.glsdefs~
+*.xdy~
 
-(empty - no output)
+# Temporary files
+*.tmp
+*.bak
+*.backup
+*~
+
+# System files
+.DS_Store
+Thumbs.db
+```
