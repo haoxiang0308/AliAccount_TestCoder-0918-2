@@ -1,68 +1,29 @@
 ```
-# LaTeX build artifacts
-*.aux
-*.log
-*.toc
-*.lof
-*.lot
-*.out
-*.bbl
-*.blg
-*.idx
-*.ind
-*.ilg
-*.pdf
-*.dvi
-*.ps
-*.synctex.gz
-*.fls
-*.fdb_latexmk
-*.synctex
-*.synctex(busy)
-*.bcf
-*.run.xml
-*.xwm
-*.nav
-*.snm
-*.vrb
-*.tdo
-*.glo
-*.gls
-*.ist
-*.acn
-*.acr
-*.alg
-*.glg
-*.glsdefs
-*.xdy
-*.pdfsync
-*.bbl~
-*.bcf~
-*.fls~
-*.log~
-*.run.xml~
-*.acn~
-*.acr~
-*.alg~
-*.glg~
-*.glo~
-*.ist~
-*.xdy~
-*.tdo~
-*.glg~
-*.glsdefs~
-*.xdy~
-*.glg~
-*.glsdefs~
-*.xdy~
+# Compiled and build artifacts
+*.pl~
+*.plx~
+*.plx
+*.pl.bak
+*.bak
 
-# Temporary files
+# Logs and temp files
 *.tmp
+*.log
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Backup files
+*~
 *.bak
 *.backup
-*~
-
-# System files
-.DS_Store
-Thumbs.db
 ```
