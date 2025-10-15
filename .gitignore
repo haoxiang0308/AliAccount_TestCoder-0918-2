@@ -1,24 +1,20 @@
 ```
-# Puppet related
-**/modules/
-**/spec/fixtures/modules/
-.r10k*
-.Puppetfile.lock
-**/pkg/
-**/vendor/
+# Compiled and build artifacts
+*.class
+*.jar
+*.war
+*.ear
+target/
 
-# Common ignores
-*.log
-*.tmp
-*.swp
-*~
-.DS_Store
-Thumbs.db
-
-# Environment
-.env
-.env.local
-*.env.*
+# Dependencies
+lib_managed/
+project/target/
+**/node_modules/
+**/.venv/
+**/venv/
+**/__pycache__/
+**/.mypy_cache/
+**/.pytest_cache/
 
 # Editors
 .vscode/
@@ -26,33 +22,24 @@ Thumbs.db
 *.swp
 *.swo
 
-# Dependencies and build artifacts
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
-target/
-build/
-dist/
-*.class
-*.jar
-*.war
-*.ear
-*.dll
-*.exe
-*.out
-*.o
-*.a
-*.obj
-*.swp
-*.swo
+# System
+.DS_Store
+Thumbs.db
 
-# Compression and archives
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Compressed files
 *.zip
 *.gz
 *.tar
@@ -75,21 +62,4 @@ dist/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
-# Testing and coverage
-.coverage
-coverage/
-htmlcov/
-.nyc_output/
-*.lcov
-.pytest_cache/
-.mypy_cache/
-.tox/
-.hypothesis/
-
-# OS generated
-.DS_Store
-ehthumbs.db
-Icon?
-Thumbs.db
 ```
