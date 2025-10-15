@@ -1,28 +1,50 @@
 ```
-# Compiled files
-*.hi
-*.o
-*.chi
-*.chs
-
-# Dependencies
-.cabal-sandbox/
-dist/
-dist-newstyle/
-.stack-work/
-
-# Editor/IDE
-.vscode/
-.idea/
-*.swp
-*.swo
+# PowerShell session files
+*.ps1
 
 # Logs and temp files
 *.log
 *.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
+
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+
+# Compiled files
+*.pyc
+*.class
+*.o
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+*.out
+
+# Build artifacts
+dist/
+build/
+coverage/
+htmlcov/
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
 ```
