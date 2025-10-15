@@ -1,0 +1,16 @@
+Original list: [1; 2; 3; 4; 5; 6; 7; 8; 9; 10; 15; 20; 25]
+Sum: 115
+Average: 8.85
+Maximum: 25
+Minimum: 1
+Even numbers: [2; 4; 6; 8; 10; 20]
+Odd numbers: [1; 3; 5; 7; 9; 15; 25]
+
+Processing another list with negative numbers:
+Original list: [-5; -2; 0; 3; 7; -10; 15]
+Sum: 8
+Average: 1.14
+Maximum: 15
+Minimum: -10
+Even numbers: [-2; 0; -10]
+Odd numbers: [-5; 3; 7; 15]
