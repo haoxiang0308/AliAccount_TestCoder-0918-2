@@ -1,29 +1,33 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-*.sol
+# Erlang/OTP
+.eunit/
+.coverage/
+.erlang.cookie
+*.beam
+*.app
+*.appup
+*.rel
+*.script
+*.boot
+*.swp
+*.swo
 
 # Dependencies
-node_modules/
-venv/
-.venv/
-.env
-.env.local
-*.env.*
+deps/
+_build/
 
 # Logs and temp files
 *.log
 *.tmp
-*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
 
 # Editors
 .vscode/
 .idea/
-
-# System files
-.DS_Store
-Thumbs.db
+*.swp
+*.swo
 ```
