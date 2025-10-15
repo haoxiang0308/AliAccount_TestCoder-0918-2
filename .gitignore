@@ -1,3 +1,49 @@
-(restart_service_playbook_20250319.yml is a YAML configuration file, which is source/config file, so nothing should be ignored)
+```
+# API data files
+api_data_*.json
 
-(empty - no output)
+# Python
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Coverage reports
+.coverage
+coverage/
+htmlcov/
+
+# Python virtual environments
+venv/
+.venv/
+env/
+.ENV
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+```
