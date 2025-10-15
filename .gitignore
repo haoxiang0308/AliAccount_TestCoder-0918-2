@@ -1,1 +1,36 @@
-(empty — output nothing)
+```
+# Elixir specific ignores
+*.beam
+*.ez
+.eex.swp
+.elixir_ls/
+.coverage/
+.erlang.cookie
+*.plt
+*.dump
+ebin/
+.cover/
+
+# Dependencies
+deps/
+_build/
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System
+.DS_Store
+Thumbs.db
+```
