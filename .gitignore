@@ -1,5 +1,16 @@
 ```
-# Compiled files
-*.adb
-*.ali
+# Compiled Java files
+*.class
+
+# Dependencies
+target/
+build/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Editors
+.vscode/
+.idea/
 ```
