@@ -1,43 +1,32 @@
 ```
-# Dart tooling
-.dart_tool/
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
 
 # Dependencies
-.dart_tool/package_config.json
-.dart_tool/package_graph.json
+vendor/
 
-# Pub dependencies
-.pub-cache/
-.dart/
-packages/
-
-# Build artifacts
-build/
-dist/
-*.so
-*.dylib
-*.dll
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.swp
-
-# IDE
+# Editors
 .vscode/
 .idea/
-*.iml
-*.ipr
-*.iws
 
-# OS
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# System files
 .DS_Store
 Thumbs.db
 ```
