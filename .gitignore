@@ -1,1 +1,5 @@
-Nothing needs to be added to .gitignore for this change list, as it only contains Lua source files (.lua) which are legitimate source code files that should be tracked in version control.
+(double_number_4279.erl is a source code file, so no .gitignore rules needed)
+
+```erlang
+
+```
