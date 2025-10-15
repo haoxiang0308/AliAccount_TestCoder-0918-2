@@ -1,29 +1,28 @@
 ```
-# Generated files
-*numbers_*.json
+# Compiled files
+*.plc
+*.plx
 
-# Logs and temp files
-*.log
+# Editor/IDE files
+*.swp
+*.swo
 *.tmp
+
+# Logs
+*.log
 
 # Environment
 .env
 .env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
+*.env.*
 
 # Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.pyc
+cpan/
+local/
 
-# Build artifacts
-dist/
-build/
-target/
+# Backup files
+*~
+*.bak
+*.orig
+*.rej
 ```
