@@ -1,1 +1,4 @@
-Nothing should be ignored based on the provided file changes. The added file 'uRkmVaJVFS.ts' is a TypeScript source file that should be tracked in version control.
+```
+# PowerShell script files (randomly generated)
+script_*.ps1
+```
