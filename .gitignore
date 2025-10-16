@@ -1,1 +1,53 @@
-(empty)
+```
+# Compiled and build artifacts
+*.vcd
+*.vvp
+*.bin
+*.out
+*.obj
+*.o
+*.a
+*.so
+*.dll
+*.exe
+
+# Dependencies
+*.lib
+*.so
+*.dylib
+
+# Temp files
+*.tmp
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+
+# Simulation and synthesis outputs
+sim/
+sim_*/
+syn/
+syn_*/
+work/
+work_*/
+
+# Project specific temp/build files
+*.vcd
+*.fst
+*.ghw
+*.sdf
+*.sdc
+*.pdc
+*.mmi
+*.bmm
+*.drc
+*.ltx
+*.bit
+*.bin
+*.hex
+*.mif
+*.mem
+*.out
+```
