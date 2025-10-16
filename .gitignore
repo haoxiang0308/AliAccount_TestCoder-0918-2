@@ -1,1 +1,36 @@
-Nothing should be ignored based on the provided file changes. The added file `hello_world_12345.html` is a source file and should not be added to .gitignore.
+```
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.beam
+*.ez
+*.app
+*.so
+*.o
+*.obj
+
+# Dependencies
+deps/
+_build/
+mix.lock
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+```
