@@ -1,1 +1,26 @@
-Nothing should be ignored based on the provided file changes. The added files (`app_config.toml` and `tctcattto4.toml`) are configuration files that should be tracked in version control.
+```
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Configuration backup/temp files
+*.ini.bak
+*.ini~
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+```
