@@ -1,5 +1,33 @@
 ```
-# CI/CD
-.gitlab-ci.yml
-vykxdbqz.yml
+# Elixir compiled files
+*.beam
+*.ex~
+
+# Build artifacts
+_build/
+ebin/
+cover/
+
+# Dependencies
+deps/
+.hex/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
