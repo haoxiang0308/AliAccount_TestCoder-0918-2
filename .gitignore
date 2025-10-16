@@ -1,18 +1,51 @@
 ```
 # Compiled and build artifacts
-*.cmi
-*.cmo
-*.cma
-*.cmx
-*.cmxa
-*.cmxs
+*.class
+*.jar
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.so
+*.dll
 *.exe
-*.out
 
 # Dependencies
-.opam/
-_dbuild/
-_build/
+node_modules/
+venv/
+.venv/
+.libs/
+julia-*/
+zig*/
+.gradle/
+target/
+build/
+libs/
+
+# Python specific
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+.python-version
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+.env.*
 
 # Editors
 .vscode/
@@ -20,11 +53,7 @@ _build/
 *.swp
 *.swo
 
-# Logs and temp files
-*.log
-*.tmp
-
-# System files
+# OS generated files
 .DS_Store
 Thumbs.db
 ```
