@@ -1,23 +1,20 @@
 ```
-# Compiled and build artifacts
-*.pyc
+# Zig toolchain
+zig-*/
+
+# Dependencies and build artifacts
+node_modules/
+venv/
+.venv/
 __pycache__/
+*.pyc
 *.o
 *.obj
-*.class
 *.exe
 *.dll
 *.so
 *.a
 *.out
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-.env
-.env.local
-.env.*
 
 # Logs and temp files
 *.log
@@ -25,9 +22,16 @@ venv/
 *.swp
 *.swo
 
-# Editors
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors and IDEs
 .vscode/
 .idea/
+*.swp
+*.swo
 
 # System files
 .DS_Store
@@ -37,22 +41,6 @@ Thumbs.db
 coverage/
 htmlcov/
 .coverage
-
-# Build directories
-dist/
-build/
-target/
-.gradle/
-
-# Python specific
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-.Python
-*.so
-*.egg-info/
-.eggs/
 
 # Compressed files
 *.zip
@@ -77,4 +65,31 @@ __pycache__/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+
+# Java/Gradle
+target/
+.gradle/
+*.class
+
+# Python specific
+*.pyo
+*.pyd
+*.pyc
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+
+# Build systems
+build/
+dist/
+*.egg-info/
+
+# Documentation builds
+docs/_build/
+
+# OS generated files
+.DS_Store
+ehthumbs.db
+Icon?
+Thumbs.db
 ```
