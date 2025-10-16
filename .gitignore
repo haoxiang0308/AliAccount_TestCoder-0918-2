@@ -1,12 +1,4 @@
 ```
-# Zig build artifacts and dependencies
-zig-*/
-**/zig-*/
-
-# Compressed files
-*.tar.xz
-
-# System files
-.DS_Store
-Thumbs.db
+# Configuration files
+*.json
 ```
