@@ -1,3 +1,1 @@
-```
-*.sql
-```
+Nothing needs to be added to .gitignore for this change list, as it only contains a single source file (.asm) without any build artifacts, dependencies, or temporary files.
