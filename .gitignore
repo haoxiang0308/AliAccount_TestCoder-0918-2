@@ -1,40 +1,21 @@
 ```
-# Database files
-*.db
+# Temporary shell scripts
+*.sh~
 
-# Python
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-
-# Logs
-*.log
-
-# Temporary files
+# Logs and temp files
 *.tmp
-*.temp
-*~
+*.log
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-pip-log.txt
-pipenv.lock
-
-# OS
+# System files
 .DS_Store
 Thumbs.db
 ```
