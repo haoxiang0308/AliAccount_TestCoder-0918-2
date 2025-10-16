@@ -1,32 +1,41 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+# VBA/Office files
+*.vba
+*.bas
+
+# Python
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
 
 # Dependencies
-vendor/
+.venv/
+venv/
+env/
+Lib/
+Scripts/
+Include/
+pyenv/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# System files
+# OS
 .DS_Store
 Thumbs.db
 ```
