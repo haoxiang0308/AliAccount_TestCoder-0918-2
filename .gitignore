@@ -1,26 +1,5 @@
-```
-# Crystal build artifacts
-*.cr
-
-# Dependencies
-lib/
-deps/
-.crystal/
-.sass-cache/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
+```json
+{
+  "book_6789.json": "added"
+}
 ```
