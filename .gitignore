@@ -1,14 +1,8 @@
 ```
-# Compiled files
-*.plc
-*.plx
+# Dependencies
+node_modules/
 
-# Editor/IDE files
-*.swp
-*.swo
-*.tmp
-
-# Logs
+# Logs and temp files
 *.log
 
 # Environment
@@ -16,13 +10,6 @@
 .env.local
 *.env.*
 
-# Dependencies
-cpan/
-local/
-
-# Backup files
-*~
-*.bak
-*.orig
-*.rej
+# Package manager
+package-lock.json
 ```
