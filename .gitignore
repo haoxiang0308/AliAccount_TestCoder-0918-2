@@ -1,18 +1,1 @@
-```
-# PowerShell files
-*.ps1
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-.env.*
-```
+(lambda_success_handler_938475.py is a source file, and there are no build artifacts, dependencies, or temporary files in the changes)
