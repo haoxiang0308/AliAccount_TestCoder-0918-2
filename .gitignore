@@ -1,4 +1,16 @@
 ```
-# Compiled and build artifacts
-*.ml
+#Perl
+*.pl~
+
+#Temp files
+*.tmp
+*.swp
+*.swo
+
+#Logs
+*.log
+
+#Editor/IDE
+.vscode/
+.idea/
 ```
