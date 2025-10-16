@@ -1,44 +1,24 @@
 ```
 # Compiled and build artifacts
-*.vcd
-*.fst
-*.log
-*.txt
-*.hex
-*.bin
-*.out
+*.o
 *.obj
-*.a
-*.so
-*.dll
-*.exe
+*.ali
 
-# Dependencies and build directories
-build/
-dist/
-lib/
-obj/
+# Dependencies
+*.gpr
+*.ada
 
-# Simulation and synthesis tools
-*.vvp
-*.blif
-*.eblif
-*.svf
-*.bit
-*.mif
-*.mem
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
-# Editor/IDE files
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-*.tmp
 
-# System files
-.DS_Store
-Thumbs.db
-
-# Logs
-*.log
+# Environment
+.env
+.env.local
+*.env.*
 ```
