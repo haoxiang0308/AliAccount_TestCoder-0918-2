@@ -1,30 +1,10 @@
 ```
-# Logs
-*.log
-
-# Perl-specific
-*.pl~
-*.plx~
-*.pm~
-*.pod~
-
-# Temp files
-*.tmp
-*.swp
-*.swo
-
-# Environment
+# Environment files
 .env
 .env.local
 *.env.*
 
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# OS
-.DS_Store
-Thumbs.db
+# Configuration files (if they contain sensitive data)
+*config*.ini
+db_config_*.ini
 ```
