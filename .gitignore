@@ -1,21 +1,35 @@
 ```
-# Temporary files from GitHub workflow
+# Temp files
 *.tmp
-*.temp
+*.swp
+*.swo
 
 # Logs
 *.log
 
-# Environment files
+# Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# Editor/IDE files
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
+
+# Build artifacts
+*.o
+*.obj
+*.out
+build/
+dist/
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
 
 # System files
 .DS_Store
