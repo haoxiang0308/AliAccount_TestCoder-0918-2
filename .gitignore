@@ -1,49 +1,48 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-*.bin
-*.hex
-*.vcd
-*.fst
-*.lxt
-*.lxt2
-*.vvp
-*.blif
-*.eblif
-*.svi
-*.log
-*.tmp
+# Dependencies
+node_modules/
 
-# Simulation and synthesis outputs
-sim/
-sim_build/
-build/
-dist/
-target/
-out/
-obj/
+# Package manager
+package-lock.json
 
-# Editors and IDEs
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Environment and config
+# Environment
 .env
 .env.local
-.env.*
+.env.
 
-# Coverage and testing
-coverage/
-htmlcov/
-*.gcda
-*.gcno
-*.info
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
 
 # OS generated files
 .DS_Store
 Thumbs.db
+
+# Editor/IDE files
+.vscode/
+.idea/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build outputs
+dist/
+build/
+target/
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Virtual environments
+venv/
+.venv/
 ```
