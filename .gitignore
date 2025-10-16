@@ -1,12 +1,10 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-
-# Logs and temp files
-*.log
+# PowerShell/Windows artifacts
+*.ps1
+*.psm1
+*.psd1
 *.tmp
-*.swp
+*.log
 
 # Environment
 .env
@@ -16,4 +14,10 @@ __pycache__/
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# OS specific
+.DS_Store
+Thumbs.db
 ```
