@@ -1,1 +1,20 @@
-Nothing should be ignored in this case, as the only added file is a source code file (.vue) without any build artifacts, dependencies, or temporary files.
+```
+#Temp files
+*.tmp
+*.swp
+*.swo
+
+#Editor/IDE files
+.vscode/
+.idea/
+
+#System files
+.DS_Store
+Thumbs.db
+
+#Logs
+*.log
+
+#Temp file patterns
+tmp.*
+```
