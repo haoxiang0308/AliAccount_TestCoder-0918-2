@@ -1,5 +1,5 @@
 ```
-# Compiled and binary files
+# Compiled files
 *.o
 *.obj
 *.out
@@ -16,17 +16,5 @@
 # Environment
 .env
 .env.local
-.env.*
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-dist/
-build/
-target/
-.gradle/
+*.env.*
 ```
