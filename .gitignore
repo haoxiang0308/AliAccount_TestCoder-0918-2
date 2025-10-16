@@ -1,5 +1,1 @@
-```
-# Thrift generated files
-*.thrift.gen-*
-gen-*/
-```
+Nothing needs to be ignored in this case. The changes consist only of Julia source files (.jl), which are source code files that should be tracked in version control. No build artifacts, dependencies, or temporary files are present in the change list.
