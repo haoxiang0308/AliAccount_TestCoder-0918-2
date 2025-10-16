@@ -1,73 +1,87 @@
 ```
-# Script files
-*.sh
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfplan
+*.lock.hcl
 
-# Temporary and build artifacts
-*.tmp
-*.log
-*.out
-
-# Environment and config
+# Environment
 .env
 .env.local
 *.env.*
 
-# Editors and IDE
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.egg-info/
+dist/
+build/
+target/
+.gradle/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Editors
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# Dependencies and caches
-node_modules/
+# OS
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
 .Python
-venv/
-.venv/
-.env/
-target/
-build/
-dist/
-*.egg-info/
-.tox/
-.nox/
-.pytest_cache/
-.mypy_cache/
-.coverage
-coverage/
-htmlcov/
+*.so
 
-# OS generated files
-.DS_Store
-Thumbs.db
-ehthumbs.db
-Icon?
-*.DS_Store
-._*
+# Compiled
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
-# Compressed files
+# Compressed
 *.zip
-*.tar.gz
-*.tar.bz2
-*.tar.xz
 *.gz
-*.rar
-*.7z
+*.tar
+*.tgz
 *.bz2
 *.xz
-*.tgz
-*.tar
-*.Z
-*.lz
-*.lzo
+*.7z
+*.rar
+*.zst
 *.lz4
 *.lzh
 *.cab
 *.arj
 *.rpm
 *.deb
-*.zst
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
