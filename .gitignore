@@ -1,35 +1,23 @@
 ```
-# SQL query files
-*.sql
-
-# Compiled and build artifacts
-*.pyc
-*.class
+# Zig build artifacts
+zig-cache/
+zig-out/
 *.o
+*.obj
 *.exe
 *.dll
 *.so
 *.a
-*.obj
 *.out
 
 # Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-dist/
-build/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
+.zig/
+zig-*/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
 
 # Environment
 .env
@@ -39,6 +27,8 @@ target/
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
 # System files
 .DS_Store
