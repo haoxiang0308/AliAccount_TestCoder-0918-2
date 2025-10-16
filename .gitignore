@@ -1,1 +1,23 @@
-Nothing should be ignored since only a Ruby source file (.rb) was added without any build artifacts, dependencies, or temporary files.
+```
+# Compiled and build artifacts
+*.solc
+*.bin
+*.abi
+*.json
+
+# Dependencies
+node_modules/
+
+# Editors
+.vscode/
+.idea/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+```
