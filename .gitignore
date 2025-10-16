@@ -1,28 +1,30 @@
 ```
-# Build artifacts
-zig-cache/
-zig-out/
+# Compiled and build artifacts
+*.fs
 *.o
 *.obj
-*.exe
-*.dll
+*.class
+*.pyc
+__pycache__/
 *.so
-*.a
-*.out
+*.dll
+*.exe
 
 # Dependencies
-.zigmod/
-deps/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
+node_modules/
+venv/
+.venv/
 .env
 .env.local
 *.env.*
+
+# Build directories
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
 
 # Editors
 .vscode/
@@ -30,7 +32,12 @@ deps/
 *.swp
 *.swo
 
-# OS
+# System files
 .DS_Store
 Thumbs.db
+*.log
+*.tmp
+coverage/
+htmlcov/
+.coverage
 ```
