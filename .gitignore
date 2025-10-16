@@ -1,32 +1,32 @@
 ```
 # Compiled files
-*.nimble
-*.nims
-*.so
-*.dll
-*.exe
-*.o
-*.obj
+*.dart.js
+*.js
+*.map
+
+# Build artifacts
+build/
+dist/
+out/
 
 # Dependencies
-.nimble/
-nimcache/
+.pub/
+.dart_tool/
 
-# Logs and temp files
+# Logs
 *.log
-*.tmp
-*.swp
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
-# Editors
+# Editor/IDE
 .vscode/
 .idea/
 *.swp
 *.swo
+*.tmp
 
 # Coverage
 coverage/
