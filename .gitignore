@@ -1,1 +1,32 @@
-(useCounter.jsx is a source file, no build artifacts, dependencies, or temp files in the changes, so output nothing)
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Dependencies
+vendor/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Go-specific
+*.a
+*.so
+*.dylib
+*.exe
+*.dll
+go.mod
+go.sum
+```
