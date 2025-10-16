@@ -1,1 +1,15 @@
-Nothing should be ignored based on the provided file changes. The added file 'uRkmVaJVFS.ts' is a TypeScript source file that should be tracked in version control.
+```
+# Assembly build artifacts
+*.o
+*.obj
+*.out
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+```
