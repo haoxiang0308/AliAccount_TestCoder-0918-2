@@ -1,4 +1,22 @@
 ```
-# CI/CD
-.gitlab-ci.yml
+# Script files that might be generated or temporary
+*.sh~
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
