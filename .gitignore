@@ -1,1 +1,1 @@
-Nothing should be ignored based on the provided file changes. The added file 'uRkmVaJVFS.ts' is a TypeScript source file that should be tracked in version control.
+Nothing should be ignored since only a source code file (.go) was added.
