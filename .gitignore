@@ -1,1 +1,57 @@
-Nothing should be ignored based on the provided file changes. The added file 'is_even_predicate.pl' is a source code file that should be tracked in version control.
+```fsharp
+# F# specific
+*.fsproj.user
+*.fsi
+*.fsx
+*.fsscript
+
+# Build artifacts
+*.dll
+*.exe
+*.pdb
+*.so
+*.dylib
+*.o
+*.obj
+*.out
+
+# Directories
+bin/
+obj/
+out/
+dist/
+build/
+target/
+
+# Dependencies
+.paket/
+packages/
+node_modules/
+venv/
+.venv/
+__pycache__/
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# OS
+.DS_Store
+Thumbs.db
+```
