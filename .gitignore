@@ -1,13 +1,16 @@
 ```
+# SQL query files
+*.sql
+
 # Compiled and build artifacts
-*.class
 *.pyc
+*.class
 *.o
-*.obj
 *.exe
 *.dll
 *.so
 *.a
+*.obj
 *.out
 
 # Dependencies
@@ -17,10 +20,10 @@ venv/
 __pycache__/
 dist/
 build/
-target/
-.gradle/
 .mypy_cache/
 .pytest_cache/
+target/
+.gradle/
 
 # Logs and temp files
 *.log
