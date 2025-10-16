@@ -1,11 +1,6 @@
 ```
-# Swap result files
-swap_result_*.txt
-
-# Temporary files
-*.tmp
-*.temp
-
-# Logs
-*.log
+# Zig compiler distribution
+zig-*/
+zig.tar.xz
+zig_index.json
 ```
