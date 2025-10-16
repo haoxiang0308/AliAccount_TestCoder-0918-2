@@ -1,17 +1,87 @@
 ```
-# Compiled and build artifacts
-*.pl~
+# Compiled files
+*.csproj.user
+*.useros
+*.userprefs
+*.suo
+*.user
+*.aps
+*.ncb
+*.opt
+*.plg
+*.ilk
+*.idb
+*.pdb
+*.dll
+*.exe
+*.obj
+*.lib
+*.so
+*.dylib
+*.class
+*.pyc
+*.pyo
+*.o
+*.a
+*.obj
+*.out
 
-# Logs and temp files
-*.tmp
+# Dependencies
+packages/
+node_modules/
+venv/
+.venv/
+.env/
+.env.local
+.env.
+
+# Build directories
+bin/
+obj/
+Debug/
+Release/
+build/
+dist/
+target/
+out/
+
+# IDE files
+.vs/
+.vscode/
+.idea/
 *.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temp files
+*.tmp
+*.temp
+*.bak
+*.backup
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Editors
-.vscode/
-.idea/
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Cache
+__pycache__/
+*.pyc
+*.pyo
+.Python
+.pytest_cache/
+.mypy_cache/
+.julia/
+.cargo/
+.pip/
 ```
