@@ -1,1 +1,1 @@
-Nothing needs to be added to .gitignore since the changes only include source/config files (`.sh`, `.txt`) without any build artifacts, dependencies, or temporary files that should be ignored.
+Nothing should be ignored based on the provided file changes. The added file 'compiler_macro.ex' appears to be a source code file that should be tracked in version control.
