@@ -1,47 +1,10 @@
 ```
-# Perl-specific
-*.pl~
-*.plx~
-*.pm~
-*.t~
-core
-*.out
+# Swap files
+*swap_output_*.txt
+swap_template
 
-# Compiled and build artifacts
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-
-# Dependencies
-lib/
-blib/
-pm_to_blib/
-
-# Logs and temp files
-*.log
+#Temp files
 *.tmp
 *.swp
-
-# Editors
-.vscode/
-.idea/
-*.swp
 *.swo
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Coverage and testing
-.coverage
-coverage/
-htmlcov/
-
-# System files
-.DS_Store
-Thumbs.db
 ```
