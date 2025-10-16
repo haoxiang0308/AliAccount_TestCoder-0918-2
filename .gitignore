@@ -1,7 +1,49 @@
 ```
-# Executable files
-max_finder
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+*.bin
+*.hex
+*.vcd
+*.fst
+*.lxt
+*.lxt2
+*.vvp
+*.blif
+*.eblif
+*.svi
+*.log
+*.tmp
 
-# Text result files
-*.txt
+# Simulation and synthesis outputs
+sim/
+sim_build/
+build/
+dist/
+target/
+out/
+obj/
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment and config
+.env
+.env.local
+.env.*
+
+# Coverage and testing
+coverage/
+htmlcov/
+*.gcda
+*.gcno
+*.info
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
