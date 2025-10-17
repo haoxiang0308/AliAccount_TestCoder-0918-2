@@ -1,1 +1,35 @@
-Nothing should be ignored since only a Lua source file was added.
+```
+# Compiled and build artifacts
+*.dart.js
+*.js
+*.map
+*.pem
+*.key
+*.crt
+*.cert
+
+# Dependencies
+.pub/
+.dart_tool/
+build/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
