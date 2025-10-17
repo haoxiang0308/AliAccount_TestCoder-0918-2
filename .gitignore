@@ -1,1 +1,1 @@
-Nothing needs to be added to .gitignore since the changes only include source/config files (`.sh`, `.txt`) without any build artifacts, dependencies, or temporary files that should be ignored.
+Nothing needs to be added to .gitignore as the changes only include a source file (.r) without any build artifacts, dependencies, or temporary files that require ignoring.
