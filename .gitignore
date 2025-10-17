@@ -1,1 +1,47 @@
-Nothing to output - the added file 'ShHgEcOmiv.cpp' is a source code file and should not be ignored.
+```
+# OCaml build artifacts
+*.cmi
+*.cmo
+*.cmx
+*.cma
+*.cmxa
+*.exe
+*.out
+*.o
+*.obj
+
+# OCaml dependency directories
+_dbuild/
+.opam/
+esy.lock/
+
+# General build directories
+build/
+dist/
+target/
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+```
