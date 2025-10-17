@@ -1,25 +1,8 @@
 ```
-# Compiled and build artifacts
-*.class
-*.o
-*.obj
-*.out
+# Configuration files
+*.yaml
+*.yml
 
-# Dependencies
-target/
-.gradle/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
+# Preserve the specific file that was added
+!2763755de3d9a84d.yaml
 ```
