@@ -1,5 +1,4 @@
-(memory_check.sh is a shell script file, which is a source code file, so no .gitignore rules needed)
-
-```bash
-
+```
+# Compiled and build artifacts
+*.r
 ```
