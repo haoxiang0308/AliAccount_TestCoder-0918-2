@@ -1,5 +1,38 @@
-(load_and_summarize.r is a source file, so no ignores needed)
+```
+# Dart/Flutter
+.dart_tool/
+.dart_tool/
+.packages
+.pub/
+build/
 
-```r
+# Dependencies
+pubspec.lock
 
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Temporary files
+*.tmp
+*.temp
 ```
