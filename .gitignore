@@ -1,3 +1,27 @@
 ```
-# SQL query files - assuming these are source files, no ignores needed
+# Dependencies
+node_modules/
+
+# Package manager
+package-lock.json
+
+# Environment
+.env
+.env.local
+.env.
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+
+# Editor/IDE
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
