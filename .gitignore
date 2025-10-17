@@ -1,1 +1,33 @@
-Nothing should be ignored based on the provided file changes. The added file 'cz5XWjtr.erl' is a source code file (.erl extension indicates Erlang source code), and there are no build artifacts, dependencies, or temporary files in the changes list.
+```
+# Compiled files
+*.nimble
+*.nims
+*.so
+*.dll
+*.exe
+*.out
+
+# Build artifacts
+build/
+dist/
+.nimcache/
+
+# Dependencies
+nimbleDir/
+vendor/
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+```
