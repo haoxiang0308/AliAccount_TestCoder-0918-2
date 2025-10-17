@@ -1,4 +1,32 @@
 ```
-# Compiled and build artifacts
-*.ex
+# Compiled files
+*.mex*
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
+
+# Dependencies and build directories
+mexw*
+build/
+dist/
+*.m~
+*.fig
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
