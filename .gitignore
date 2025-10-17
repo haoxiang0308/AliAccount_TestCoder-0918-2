@@ -1,57 +1,79 @@
 ```
-# LaTeX build artifacts
-*.aux
+# Configuration files
+*.env
+*.env.local
+*.env.*
+
+# Logs and temporary files
 *.log
-*.toc
-*.lof
-*.lot
-*.out
-*.bbl
-*.blg
-*.idx
-*.ind
-*.ilg
-*.pdf
-*.dvi
-*.ps
-*.synctex.gz
-*.fls
-*.fdb_latexmk
-*.synctex
-*.synctex(busy)
-*.nav
-*.snm
-*.vrb
-*.run.xml
-*.bcf
-*.ist
-*.glg
-*.glo
-*.gls
-*.acn
-*.acr
-*.alg
-*.glstex
-*.glstex.yaml
-*.xdv
-*.pdfsync
-*.lbx
-*.md5
-*.dep
-*.synctex.gz(busy)
-
-# Temp files
 *.tmp
-*.bak
-*.backup
-
-# Editors
-.vscode/
-.idea/
 *.swp
 *.swo
 
 # System files
 .DS_Store
 Thumbs.db
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.gitattributes
+.pytest_cache/
+.mypy_cache/
+hypothesis-reports/
+
+# Build artifacts
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
