@@ -1,12 +1,1 @@
-```
-# R plots and generated images
-Rplots.pdf
-*.png
-
-# Temporary files
-*.tmp
-*.swp
-
-# Logs
-*.log
-```
+Nothing should be ignored since only a source code file (.java) was added.
