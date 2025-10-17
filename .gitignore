@@ -1,45 +1,31 @@
 ```
-# Perl-specific
-*.pl~
-*.plx~
-*.pm~
-*.t~
-core
-*.out
-
 # Compiled and build artifacts
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
+*.swiftmodule
+*.swiftdo
+*.sib
+*.sib~
+*.dSYM/
 
 # Dependencies
-lib/
-blib/
-pm_to_blib/
+Packages/
+.build/
+.Packages/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Environment
+.env
+.env.local
+.env.*
+
 # Editors
 .vscode/
 .idea/
 *.swp
 *.swo
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Coverage and testing
-.coverage
-coverage/
-htmlcov/
 
 # System files
 .DS_Store
