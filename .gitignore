@@ -1,11 +1,23 @@
 ```
-# Script files
-*.sh
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 
-# Temporary files
-*.tmp
-*.temp
-
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# CSV output files
+*.csv
 ```
