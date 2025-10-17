@@ -1,8 +1,1 @@
-```
-# Temporary files
-*.tmp
-temp_*
-
-# Configuration files that might contain sensitive data
-*.ini
-```
+Nothing to ignore - the added file 'hello_golang.go' is a source code file and should not be ignored.
