@@ -1,4 +1,9 @@
 ```
-# Compiled and build artifacts
-*.fs
+# Image files
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.gif
+*.webm
 ```
