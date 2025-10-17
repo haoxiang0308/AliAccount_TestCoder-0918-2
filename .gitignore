@@ -1,12 +1,15 @@
 ```
-# Compiled and build artifacts
-*.pl~
-
-# Editor/IDE files
-*.swp
-*.swo
-*.tmp
-
-# Logs
+# LaTeX auxiliary files
+*.aux
 *.log
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.pdf
 ```
