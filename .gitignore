@@ -1,1 +1,93 @@
-Nothing should be ignored in this case, as the added files are source code files (.m files, which are MATLAB files) and no build artifacts, dependencies, or temporary files are present in the changes.
+```
+# Build artifacts and intermediate files
+obj/
+bin/
+dist/
+build/
+
+# .NET specific
+*.nupkg
+*.snupkg
+*.pdb
+*.dll
+*.exe
+*.so
+*.dylib
+
+# Temporary files
+*.tmp
+*.temp
+*.cache
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+.env.
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Package manager caches
+node_modules/
+.npm/
+.yarn/
+.pnpm-store/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.nosetests.xml
+.pytest_cache/
+.mypy_cache/
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+target/
+.gradle/
+build/
+.settings/
+bin/
+
+# C#
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# F#
+*.fsproj.user
+*.fsproj.userosscache
+*.fssproj.user
+*.fssproj.userosscache
+```
