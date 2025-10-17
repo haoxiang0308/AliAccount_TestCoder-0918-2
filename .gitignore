@@ -1,64 +1,51 @@
 ```
-# Temporary files
+# GraphQL files
+*.graphql
+
+# Cache and temporary files
 *.tmp
-*~
-
-# Backup files
-*.bak
-*.backup
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Editor/IDE files
-.vscode/
-.idea/
 *.swp
 *.swo
+
+# Logs
+*.log
 
 # Environment files
 .env
 .env.local
 *.env.*
 
-# Logs
-*.log
+# Editor/IDE files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
 
-# Build artifacts
-*.o
-*.obj
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+.venv/
+.env
+
+# Build outputs
+dist/
+build/
+target/
 *.out
 *.exe
 *.dll
 *.so
-*.a
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-.Python
-*.pyd
-
-# Node.js
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-
-# Virtual environments
-venv/
-.venv/
-env/
-.venv.bak/
-
-# Build directories
-build/
-dist/
-*.egg-info/
-.coverage
-htmlcov/
+*.dylib
 
 # Compression files
 *.zip
@@ -83,4 +70,354 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+
+# Testing and coverage
+.coverage
+coverage/
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+.nyc_output/
+coverage-final.json
+
+# Gradle
+.gradle/
+build/
+
+# Go
+*.o
+*.a
+*.so
+*.out
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+*.hprof
+hs_err_pid*
+
+# C/C++
+*.obj
+*.i
+*.ii
+*.s
+*.mod
+*.ilk
+*.manifest
+*.res
+
+# Rust
+Cargo.lock
+target/
+
+# Node.js
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Python
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Ruby
+*.gem
+*.rbc
+.bundle/
+.coverage
+.rakeopts
+.rspec
+.yardoc
+Gemfile.lock
+
+# PHP
+*.phar
+.php_cs.cache
+.php_cs.dist.cache
+.phpunit.result.cache
+vendor/
+
+# C#
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.userprefs
+[Thumbs.db]
+ehthumbs.db
+*.stackdump
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+build/
+bld/
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio Code
+.vscode/settings.json
+.vscode/tasks.json
+.vscode/launch.json
+.vscode/extensions.json
+
+# Vim
+*.un~
+Session.vim
+.netrwhist
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# Eclipse
+.metadata
+bin/
+tmp/
+*.tmp
+*.bak
+*.swp
+*~.nib
+local.properties
+.settings/
+.loadpath
+.recommenders
+
+# IntelliJ IDEA
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# Code::Blocks
+*.depend
+*.layout
+*.cbp
+
+# Qt Creator
+*.pro.user
+*.pro.user.*
+*.qbs.user
+*.qbs.user.*
+*.moc
+*.moc.cpp
+*.qm
+
+# Visual Studio
+*.obj
+*.iobj
+*.pch
+*.pdb
+*.ipdb
+*.i
+*.ii
+*.ilk
+*.manifest
+*.res
+*.dotsettings.user
+*.sln.docstates
+*.userosscache
+*.VC.db
+*.VC.VC.opendb
+
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+*.playground/
+*.xcuserstate
+project.xcworkspace/
+xcuserdata/
+*.moved-aside
+DerivedData/
+*.hmap
+*.app.dSYM.zip
+*.app.dSYM/
+
+# Android
+*.iml
+.gradle/
+local.properties
+.pro
+.cxx/
+.externalNativeBuild/
+.cmake/
+.idea/
+*.keystore
+*.jks
+
+# Cordova
+hooks/
+platforms/
+plugins/
+
+# Ionic
+ionic.config.json
+
+# React Native
+*.jks
+*.keystore
+node_modules/
+ios/Pods/
+android/app/build/
+
+# Flutter
+*.nupkg
+**/packages/
+**/doc/api/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+ios/Flutter/.last_build_id
+
+# Docker
+.dockerignore
+!Dockerfile
+
+# Kubernetes
+*.kubeconfig
+
+# Ansible
+.retry/
+.ansible-lint
+.ansible.cfg
+
+# Terraform
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform/
+.terraform.lock.hcl
+
+# Vagrant
+.vagrant/
+vagrant-*.out
+
+# Virtualenv
+venv/
+ENV/
+env/
+ENV/
+.venv/
+.env/
+
+# Conda
+env/
+.conda/
+.conda-env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Julia
+.julia/
+*.ji
+*.jl.cov
+*.jl.mem
+.JuliaProject.new
+.JuliaProject.new~
+
+# Zig
+zig-cache/
+zig-out/
+
+# Rust
+Cargo.lock
+target/
+
+# Webpack
+webpack-stats.json
+
+# Jest
+coverage/
+*.log
+
+# Mocha
+.mocharc.json
+
+# Nyc
+.nyc_output/
+
+# ESLint
+.eslintcache
+
+# Prettier
+.prettierignore
+
+# Babel
+.babelrc
+.babelrc.js
+.babelrc.json
+
+# TypeScript
+*.tsbuildinfo
+*.d.ts.map
+*.js.map
+*.jsx.map
+*.ts.map
+
+# NuGet
+*.nupkg
+*.snupkg
+*.nuspec
+packages/
+.nuget/
+[Nn]uget
+[Nn]uget.*
+[NuGet]
+[NuGet].*
+
+# MSBuild
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.userprefs
+[Bb]in/
+[Dd]ebug/
+[Dd]ebugPublic/
+[Oo]bj/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+build/
+bld/
+[Bb]uild/
 ```
