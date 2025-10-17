@@ -1,5 +1,5 @@
 ```
-# LaTeX auxiliary files
+# LaTeX build artifacts
 *.aux
 *.log
 *.toc
@@ -8,8 +8,50 @@
 *.out
 *.bbl
 *.blg
+*.idx
+*.ind
+*.ilg
+*.pdf
+*.dvi
+*.ps
+*.synctex.gz
 *.fls
 *.fdb_latexmk
-*.synctex.gz
-*.pdf
+*.synctex
+*.synctex(busy)
+*.nav
+*.snm
+*.vrb
+*.run.xml
+*.bcf
+*.ist
+*.glg
+*.glo
+*.gls
+*.acn
+*.acr
+*.alg
+*.glstex
+*.glstex.yaml
+*.xdv
+*.pdfsync
+*.lbx
+*.md5
+*.dep
+*.synctex.gz(busy)
+
+# Temp files
+*.tmp
+*.bak
+*.backup
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
 ```
