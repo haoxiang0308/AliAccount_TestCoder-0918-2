@@ -1,4 +1,35 @@
 ```
-# Configuration files
-*.hcl
+# Compiled and build artifacts
+*.cmi
+*.cmo
+*.cma
+*.cmx
+*.cmxa
+*.cmxs
+*.exe
+*.out
+D5pdRWfp0P.ml
+*.o
+*.obj
+
+# Dependencies
+.opam/
+.dune/
+_build/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
