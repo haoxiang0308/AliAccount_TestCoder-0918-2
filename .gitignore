@@ -1,22 +1,23 @@
 ```
-# Compiled and build artifacts
-*.class
-*.o
-*.obj
+# Dart/Flutter
+.dart_tool/
+.dart_server/
+.ports
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.local-history/
 
 # Dependencies
-target/
-.gradle/
-lib/
+pubspec.lock
 
-# Logs and temp files
+# Compiled/Generated files
+*.g.dart
+*.freezed.dart
+
+# Logs
 *.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
 
 # Environment
 .env
