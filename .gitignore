@@ -1,3 +1,18 @@
-multiplication_table_1234.nim is a source code file and should not be ignored. Since there are no build artifacts, dependency directories, or temporary files in the changes, the .gitignore should remain empty.
+```
+# SQL build artifacts and temp files
+*.tmp
+*.log
 
-(empty — output nothing)
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
