@@ -1,27 +1,10 @@
 ```
+# XML files
+*.xml
+
 # Temporary files
 *.tmp
-*.swp
-*.swo
 
 # Logs
 *.log
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Perl-specific
-*.pl~
-*.bak
-
-# Generated files
-found_emails.txt
 ```
