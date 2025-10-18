@@ -1,18 +1,30 @@
 ```
-# Erlang/OTP build artifacts
-*.beam
-*.app
-ebin/
-logs/
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.class
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
 # Dependencies
-rebar3
-rebar.lock
-.erlang.cookie
+venv/
+.venv/
+node_modules/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
 
-# Editors
-.vscode/
-.idea/
+# Logs and temp files
+*.log
+*.tmp
 *.swp
 *.swo
 
@@ -21,12 +33,40 @@ rebar.lock
 .env.local
 *.env.*
 
-# Logs
-*.log
-log/
+# Editors
+.vscode/
+.idea/
 
-# Temporary files
-*.tmp
+# System files
 .DS_Store
 Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
