@@ -1,1 +1,10 @@
-(empty)
+```
+# Backup files
+backup_*
+
+# Temporary test files
+test_file*.txt
+
+# Backup script
+backup_script.sh
+```
