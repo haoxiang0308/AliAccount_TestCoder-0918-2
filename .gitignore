@@ -1,1 +1,39 @@
-Nothing should be ignored in this case, as the added file is a source code file (.f90) and there are no build artifacts, dependencies, or temporary files in the changes.
+```
+# Compiled and build artifacts
+*.css
+*.js
+*.min.css
+*.min.js
+dist/
+build/
+out/
+coverage/
+htmlcov/
+*.log
+*.tmp
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.egg-info/
+.Python
+.pytest_cache/
+.mypy_cache/
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System
+.DS_Store
+Thumbs.db
+```
