@@ -1,0 +1,42 @@
+/* CSS Rotation Animation */
+
+.rotating-element {
+  width: 100px;
+  height: 100px;
+  background-color: #3498db;
+  margin: 50px auto;
+  animation: rotate 2s linear infinite;
+}
+
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Additional styling for better visualization */
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  background-color: #f0f0f0;
+}
+
+/* Alternative animation with different timing */
+.rotating-slow {
+  animation: rotate 4s linear infinite;
+}
+
+.rotating-fast {
+  animation: rotate 0.5s linear infinite;
+}
+
+/* Rotate with different easing */
+.rotating-ease-in-out {
+  animation: rotate 2s ease-in-out infinite;
+}
