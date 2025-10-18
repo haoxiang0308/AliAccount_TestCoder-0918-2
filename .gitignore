@@ -1,41 +1,5 @@
-```kotlin
-# Compiled files
-*.class
-*.jar
-*.war
-*.ear
-*.kotlin_metadata
+(linear_regression_3319c10f0e81.py is a source file, so no .gitignore rules needed)
 
-# Build directories
-build/
-out/
-dist/
+```python
 
-# Dependencies
-.gradle/
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.egg-info/
-
-# IDE files
-.idea/
-.vscode/
-*.iml
-*.iws
-*.swp
-*.swo
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# System files
-.DS_Store
-Thumbs.db
 ```
