@@ -1,15 +1,14 @@
 ```
 # Compiled and build artifacts
-*.nimble
-*.nims
-*.so
-*.dll
-*.exe
-*.out
+*.o
+*.obj
+*.ali
 
 # Dependencies
-.nimble/
-nimcache/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
 # Logs and temp files
 *.log
@@ -27,12 +26,8 @@ nimcache/
 *.swp
 *.swo
 
-# Coverage and testing
-coverage/
-htmlcov/
-.coverage
-
-# System files
-.DS_Store
-Thumbs.db
+# Build directories
+build/
+dist/
+target/
 ```
