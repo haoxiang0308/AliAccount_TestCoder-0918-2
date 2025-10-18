@@ -1,5 +1,31 @@
-```
-*.tf
+```fsharp
+# Compiled and build artifacts
+*.fsi
+*.fsx
+*.dll
+*.exe
+*.pdb
+*.optdata
+*.obj
+
+# Dependencies
+.paket/
+packages/
+bin/
+obj/
+
+# Editors
+.vs/
+.vim/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
 *.tmp
-temp_*
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
