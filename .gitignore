@@ -1,17 +1,11 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-*.out
+*.plc
+*.plx
 
 # Dependencies
-.venv/
-venv/
-node_modules/
-dist/
-build/
+cpanfile/
+local/
 
 # Logs and temp files
 *.log
@@ -26,17 +20,10 @@ build/
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# Python specific
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
-*.egg-info/
+# System files
+.DS_Store
+Thumbs.db
 ```
