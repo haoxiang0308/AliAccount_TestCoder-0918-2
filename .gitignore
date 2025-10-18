@@ -1,64 +1,44 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
+# Julia installation
+julia-*/
+julia.tar.gz
 
-# Dependencies
-.venv/
-venv/
-node_modules/
+# Compressed files
+*.tar.gz
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# Compiled Julia artifacts
+*.ji
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python specific
-*.pyc
-*.pyo
-*.pyd
-.Python
+# Julia-specific build artifacts
 *.so
-*.egg-info/
-.eggs/
+*.so.*
+*.dylib
+*.dll
+*.exe
 
-# Web specific
-*.min.js
-*.min.css
-.sass-cache/
+# Documentation and man pages
+/share/doc/julia/html/
+/man/man1/julia.1
 
-# Backup files
-*~
-*.bak
-*.swp
-*.swo
+# Certificates and cache
+/share/julia/cert.pem
+/share/julia/base.cache
 
-# OS generated files
-.DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Thumbs.db
+# Julia stdlib internal files
+/share/julia/stdlib/v1.9/*/.gitignore
+
+# Julia configuration
+/share/julia/julia-config.jl
+
+# Compiled Julia libraries
+/lib/julia/*.so*
+/lib/julia/*.dylib*
+/lib/julia/*.dll*
+/lib/libjulia.so*
+/lib/libjulia.dylib*
+/lib/libjulia.dll*
+
+# Julia desktop integration
+/share/applications/julia.desktop
+/share/appdata/julia.appdata.xml
 ```
