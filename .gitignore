@@ -1,8 +1,9 @@
 ```
-# Temporary files
-*.tmp
-temp_*
+# Environment files
+.env
+.env.local
+*.env.*
 
-# Logs
-*.log
+# Configuration backup
+db_config.ini
 ```
