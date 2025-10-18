@@ -1,41 +1,29 @@
 ```
 # Compiled and build artifacts
-*.class
-*.jar
-*.war
-*.ear
-*.scala
-*.sbt
-target/
+*.pyc
+__pycache__/
 
 # Dependencies
-lib_managed/
-project/project/
-.project
-.classpath
-.scala_dependencies
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
 *.tmp
+*.swp
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
+# Editors
+.vscode/
+.idea/
 
-# System files
-.DS_Store
-Thumbs.db
+# Build directories
+dist/
+build/
+target/
 ```

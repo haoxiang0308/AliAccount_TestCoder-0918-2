@@ -70,3 +70,49 @@ This would run the testbench and show the state transitions over time.
 ## Safety Features
 
 The design includes a safe default state where both directions show red lights in case of an unexpected state transition.
+
+# Thrift Сервис для обработки заказов
+
+Этот проект также содержит определение и реализацию Thrift-сервиса для обработки заказов.
+
+## Файлы проекта
+
+- `b49f4613d70ed3fb.thrift` - Определение Thrift-сервиса
+- `order_service_impl.py` - Реализация обработчика сервиса на Python
+
+## Определение сервиса
+
+Файл `b49f4613d70ed3fb.thrift` содержит:
+
+- Структуру `Order` - представляет заказ с полями: ID, имя клиента, email, список товаров, общая сумма, статус и даты создания/обновления
+- Структуру `OrderItem` - представляет товар в заказе
+- Исключение `OrderException` - для обработки ошибок
+- Сервис `OrderService` - с методами для создания, получения, обновления и удаления заказов
+
+## Генерация кода
+
+Для генерации клиентского/серверного кода из .thrift файла выполните:
+
+```bash
+thrift --gen py b49f4613d70ed3fb.thrift
+```
+
+Для других языков:
+- `--gen java` для Java
+- `--gen cpp` для C++
+- `--gen js` для JavaScript
+
+## Использование
+
+1. Сгенерируйте код из .thrift файла
+2. Замените заглушки в `order_service_impl.py` сгенерированными классами
+3. Запустите сервер
+
+## Методы сервиса
+
+- `createOrder(Order order)` - создание нового заказа
+- `getOrderById(i64 orderId)` - получение заказа по ID
+- `updateOrderStatus(i64 orderId, string status)` - обновление статуса заказа
+- `getOrdersByCustomer(string customerEmail)` - получение всех заказов клиента
+- `getAllOrders()` - получение всех заказов
+- `deleteOrder(i64 orderId)` - удаление заказа
