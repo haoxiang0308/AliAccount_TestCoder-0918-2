@@ -1,1 +1,33 @@
-Nothing to ignore - only a Ruby source file was added.
+```
+# Compiled and build artifacts
+*.css
+*.js
+*.min.css
+*.min.js
+*.map
+
+# Dependencies
+node_modules/
+bower_components/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+```
