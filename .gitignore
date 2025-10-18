@@ -1,27 +1,61 @@
 ```
-# Temporary files
-*.tmp
-*.swp
-*.swo
+# Dependencies
+node_modules/
+
+# Build artifacts
+dist/
+build/
+target/
 
 # Logs
 *.log
 
-# Environment files
+# Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# Editor/IDE files
+# Editor/IDE
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# Perl-specific
-*.pl~
-*.bak
+# Package lock
+package-lock.json
 
-# Generated files
-found_emails.txt
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage*
+.nosetests*
+
+# Testing
+*.test.js
+*.spec.js
+test/
+tests/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
 ```
