@@ -1,26 +1,47 @@
 ```
-# Compiled Python files
-*.pyc
-__pycache__/
+# Julia specific
+*.ji
+*.jl.c
+*.jl.o
+*.jl.so
+*.jlcov
+*.coverage
+.julia/
 
-# Temporary files
-*.tmp
+# Dependencies
+.julia/
+Manifest.toml
+Project.toml.bak
+
+# Build artifacts
+build/
+dist/
+*.so
+*.dylib
+*.dll
+
+# Editor/IDE
+.vscode/
+.idea/
 *.swp
-
-# Environment files
-.env
-.env.local
-*.env.*
+*.swo
 
 # Logs
 *.log
 
-# Coverage reports
-.coverage
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
 coverage/
 htmlcov/
+.coverage
 
-# Python cache
-.mypy_cache/
-.pytest_cache/
+# Temp files
+*.tmp
+*~
+.DS_Store
+Thumbs.db
 ```
