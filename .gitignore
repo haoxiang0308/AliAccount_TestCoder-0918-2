@@ -1,8 +1,27 @@
 ```
-# Temporary files
-*.tmp
-temp_*
+# Compiled and build artifacts
+*.beam
+*.app
+ebin/
+_build/
 
-# Logs
+# Dependencies
+deps/
+_rebar/
+_rebuild/
+
+# Logs and temp files
 *.log
+erl_crash.dump
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
