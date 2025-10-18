@@ -1,13 +1,19 @@
 ```
+# Zig build artifacts
+zig-linux-x86_64-0.13.0/
+zig.tar.xz
+
+# Dependencies
+zig*/
+
 # Compiled and build artifacts
 *.o
 *.obj
-*.hi
-
-# Dependencies
-dist/
-build/
-.haskell/
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
 # Logs and temp files
 *.log
@@ -21,5 +27,79 @@ build/
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage*
+.nosetests.xml
+.pytest_cache/
+.mypy_cache/
+
+# Node
+node_modules/
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+target/
+.gradle/
+build/
+
+# C/C++
+*.i
+*.ii
+*.s
+*.su
+*.lo
+*.la
+.libs
+.libs/
+*.so
+*.so.*
+*.dylib
+*.dll
+*.def
+*.exp
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
