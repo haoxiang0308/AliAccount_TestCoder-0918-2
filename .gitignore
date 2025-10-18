@@ -1,1 +1,21 @@
-Nothing needs to be ignored in this case. The change list contains only a source code file (.cs) without any build artifacts, dependencies, or temporary files.
+```
+# VBA/Excel related files
+*.vba
+*.bas
+*.frm
+*.cls
+*.vbs
+*.wsf
+*.xlsm
+*.xlsb
+*.xlam
+*.xla
+
+# Excel backup and temp files
+*.tmp
+*~.tmp
+*.bak
+*.~*
+~$*
+Thumbs.db
+```
