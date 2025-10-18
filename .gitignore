@@ -1,15 +1,14 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
+*.class
 *.o
 *.obj
-*.out
 
 # Dependencies
-.venv/
-venv/
-node_modules/
+*.jar
+*.war
+*.ear
+target/
 
 # Logs and temp files
 *.log
@@ -24,28 +23,70 @@ node_modules/
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Python specific
-*.pyc
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python specific (if present)
 __pycache__/
+*.pyc
 *.pyo
 *.pyd
 .Python
 *.so
 
-# Coverage reports
-.coverage
-coverage/
-htmlcov/
-
-# Testing
-.pytest_cache/
-.mypy_cache/
-
-# Distribution / packaging
-dist/
+# Java specific
+*.class
+*.jar
+*.war
+*.ear
+target/
 build/
-*.egg
-*.egg-info/
-*.whl
+out/
+
+# Gradle
+.gradle/
+build/
+
+# Maven
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+
+# IDEs
+.classpath
+.project
+.settings/
+nbproject/
+*.iws
+*.ipr
+*.iml
+
+# Temp files
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
 ```
