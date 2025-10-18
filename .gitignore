@@ -1,64 +1,13 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
+# R-specific ignores
+*.RData
+*.Rhistory
+.Rproj.user/
+.Rprofile
+```
 
-# Dependencies
-.venv/
-venv/
-node_modules/
+Wait, let me reconsider. The only file added is `load_and_summarize.r` which appears to be a source code file. There are no build artifacts, dependencies, or temporary files in the changes. According to rule #6, if the change list contains ONLY source files and NO build artifacts, dependencies, or temp files, I should output an empty .gitignore.
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+```
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python specific
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
-*.egg-info/
-.eggs/
-
-# Web specific
-*.min.js
-*.min.css
-.sass-cache/
-
-# Backup files
-*~
-*.bak
-*.swp
-*.swo
-
-# OS generated files
-.DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Thumbs.db
 ```
