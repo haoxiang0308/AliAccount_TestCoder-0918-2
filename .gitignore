@@ -1,25 +1,45 @@
 ```
-# Logs and temporary files
-*.log
-*.tmp
+# Compiled and build artifacts
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Python
+# Dependencies
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
 
-# Backup files
-*~
-*.bak
+# Logs and temp files
+*.log
+*.tmp
 *.swp
 
-# OS generated files
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Distribution
+dist/
+build/
+*.tar.gz
+*.zip
+
+# System
 .DS_Store
 Thumbs.db
 ```
