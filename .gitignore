@@ -1,5 +1,4 @@
 ```
-*.tf
-*.tmp
-temp_*
+# XML files
+*.xml
 ```
