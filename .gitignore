@@ -1,1 +1,24 @@
-Nothing to ignore - the change list contains only a source code file (.asm) which should not be ignored.
+```
+# Temporary files
+tmp.*.erl
+
+# Compiled and build artifacts
+*.beam
+*.app
+*.ez
+
+# Dependencies
+ebin/
+deps/
+_build/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
+```
