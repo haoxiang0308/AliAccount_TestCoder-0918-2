@@ -1,32 +1,23 @@
 ```
-# Dependencies
-node_modules/
+# Compiled files
+*.groovy~
 
-# Build artifacts
-dist/
-build/
-*.js
-*.css
-*.map
+# Logs and temp files
+*.tmp
+*.log
 
-# Environment
-.env
-.env.local
-.env.
-
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# Logs
-*.log
+# Environment
+.env
+.env.local
+*.env.*
 
-# OS
+# System files
 .DS_Store
 Thumbs.db
-
-# Temp files
-*.tmp
 ```
