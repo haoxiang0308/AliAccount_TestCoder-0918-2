@@ -1,0 +1,21 @@
+Memory Usage Report - Sat Oct 18 16:18:51 UTC 2025
+==================================
+               total        used        free      shared  buff/cache   available
+Mem:           534Mi       285Mi        43Mi        36Ki       215Mi       248Mi
+Swap:             0B          0B          0B
+
+Detailed Memory Information:
+MemTotal:         546884 kB
+MemFree:           44564 kB
+MemAvailable:     254444 kB
+Buffers:            1160 kB
+Cached:           197384 kB
+SwapCached:            0 kB
+
+Top 5 processes using most memory:
+USER       PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root         3 17.6 58.1 748764 318272 pts/0   Sl+  16:18   0:05 python openhands/action_execution_server.py --no-enable-browser --working-dir /workspace 35123
+root       225  0.0  0.7   8532  4248 pts/2    R+   16:18   0:00 ps aux --sort=-%mem
+root        28  0.2  0.7   6172  4072 ?        Ss   16:18   0:00 /usr/bin/tmux new-session -P -F#{session_id} -sopenhands-qwencoder-c112b2dc-cebf-4e9d-bab2-0e639b7765f6 -d -c /workspace -x 1000 -y 1000
+root        37  0.0  0.6   4612  3760 pts/2    Ss   16:18   0:00 /bin/bash
+root         1  0.0  0.6   6016  3688 ?        Ss+  16:18   0:00 sudo python openhands/action_execution_server.py --no-enable-browser --working-dir /workspace 35123
