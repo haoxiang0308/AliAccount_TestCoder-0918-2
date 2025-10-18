@@ -1,20 +1,27 @@
 ```
-# Compiled and build artifacts
-*.cmi
-*.cmo
-*.cma
-*.cmx
-*.cmxa
-*.o
-*.a
-*.so
-*.exe
-*.out
+# Ruby specific ignores
+*.gem
+*.rbc
+coverage/
+*.reek
+*.rake
+tmp/
+pkg/
+.rspec
+spec/reports/
+*.lock
+.bundle/
 
 # Dependencies
-_dune/
-.opam/
-esy.lock/
+vendor/bundle/
+vendor/cache/
+vendor/gems/
+vendor/ruby/
+
+# Environment
+.env
+.env.local
+.env.
 
 # Logs and temp files
 *.log
@@ -24,10 +31,25 @@ esy.lock/
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# OCaml specific
-*.annot
-*.cmt
-*.cmti
-*.merlin
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+*.gcov
+*.lcov
+*.rcov
+
+# Build artifacts
+build/
+dist/
+*.so
+*.o
+*.a
+*.obj
+*.out
 ```
