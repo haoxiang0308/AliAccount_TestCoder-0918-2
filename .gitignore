@@ -1,18 +1,4 @@
 ```
-# Compiled files
-*.class
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-.env.*
+# Temporary shell scripts
+*.sh
 ```
