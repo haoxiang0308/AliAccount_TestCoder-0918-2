@@ -1,23 +1,7 @@
 ```
-# Shell script backups/temps
-*.sh~
-*~
-
-# Logs and temp files
-*.log
+# Temp files and scripts
 *.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# OS generated files
-.DS_Store
-Thumbs.db
+*.sh
+"list_files_$(openssl*
+list_files_*.sh
 ```
