@@ -1,20 +1,41 @@
 ```
+# Compiled files
+*.class
+
 # Dependencies
-node_modules/
+__pycache__/
+*.pyc
+*.pyo
 
-# Build artifacts
-build/
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
 
-# Environment files
+# Environment
 .env
 .env.local
 *.env.*
 
-# Package lock files
-package-lock.json
+# Logs
+*.log
 
-# OpenZeppelin contracts build directory
-node_modules/@openzeppelin/contracts/build/
+# System
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+build/
+dist/
+target/
+*.o
+*.obj
+*.out
+*.exe
+*.dll
+*.so
+*.a
 
 # Compressed files
 *.zip
