@@ -1,4 +1,1 @@
-```
-# Compiled and build artifacts
-*.cr
-```
+Nothing needs to be ignored in this case. The change list contains only a source code file (.cs) without any build artifacts, dependencies, or temporary files.
