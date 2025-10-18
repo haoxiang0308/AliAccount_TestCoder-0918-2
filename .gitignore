@@ -1,20 +1,32 @@
 ```
-# PowerShell session files
-*.ps1
-*.psm1
-*.psd1
+# Erlang/OTP build artifacts
+*.beam
+*.app
+ebin/
+logs/
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# Dependencies
+rebar3
+rebar.lock
+.erlang.cookie
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
 # Environment
 .env
 .env.local
 *.env.*
+
+# Logs
+*.log
+log/
+
+# Temporary files
+*.tmp
+.DS_Store
+Thumbs.db
 ```
