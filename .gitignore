@@ -1,9 +1,1 @@
-```
-# Terraform files
-*.tfstate
-*.tfstate.*
-*.tfvars
-.terraform/
-terraform.tfstate
-terraform.tfstate.backup
-```
+Nothing to output - the added file 'mysql_query_95jgfssz.py' is a source code file and should not be ignored.
