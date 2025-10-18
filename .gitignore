@@ -1,1 +1,4 @@
-Nothing should be ignored based on the provided file changes. The added file `disk_check_c3b7967371fd.sh` is a shell script source file, which should be tracked in version control.
+```
+# SQL query files (build artifacts)
+*.sql
+```
