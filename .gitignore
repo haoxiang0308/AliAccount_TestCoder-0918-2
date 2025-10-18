@@ -1,1 +1,43 @@
-Nothing should be ignored since only a source code file (.scala) was added.
+```
+# Kotlin compiler distribution
+kotlinc/
+kotlin-compiler-*.zip
+
+# Gradle
+.gradle/
+build/
+dist/
+target/
+
+# Compiled files
+*.class
+*.jar
+*.war
+*.aar
+
+# Dependencies
+.libs/
+lib/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# IDE
+.idea/
+*.iml
+*.iws
+.vscode/
+
+# System
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+*.env.*
+```
