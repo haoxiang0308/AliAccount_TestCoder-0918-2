@@ -1,35 +1,25 @@
-```fsharp
-# Build output
-*.exe
-*.dll
-*.so
-*.dylib
+```
+# Compiled and build artifacts
 *.o
 *.obj
-
-# F# specific
-*.fsproj.user
-*.userprefs
-*.suo
-*.user
+*.hi
 
 # Dependencies
-packages/
-paket-files/
-.mono/
+dist/
+build/
+.haskell/
 
-# Logs
+# Logs and temp files
 *.log
-
-# Temp files
 *.tmp
-*.temp
-*~
-.DS_Store
-Thumbs.db
+*.swp
 
-# IDE
-.vs/
+# Editors
 .vscode/
 .idea/
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
