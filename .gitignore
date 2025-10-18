@@ -24,21 +24,14 @@ node_modules/
 .vscode/
 .idea/
 
-# Coverage reports
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
 coverage/
 htmlcov/
 .coverage
-
-# MyPy cache
-.mypy_cache/
-
-# Pytest cache
-.pytest_cache/
-
-# Distribution artifacts
-dist/
-build/
-*.egg-info/
 
 # Compressed files
 *.zip
