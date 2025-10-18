@@ -1,61 +1,7 @@
 ```
-# Dependencies
-node_modules/
+# Swap output files
+swap_output_*.txt
 
-# Build artifacts
-dist/
-build/
-target/
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editor/IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Package lock
-package-lock.json
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage*
-.nosetests*
-
-# Testing
-*.test.js
-*.spec.js
-test/
-tests/
-
-# OS generated files
-.DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Thumbs.db
+# Swap template files
+swap_template
 ```
