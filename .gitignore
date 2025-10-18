@@ -1,45 +1,35 @@
 ```
 # Compiled and build artifacts
+*.pyc
+__pycache__/
 *.o
 *.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
 
 # Dependencies
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Editors
-.vscode/
-.idea/
-
 # Environment
 .env
 .env.local
 *.env.*
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
+# Editors
+.vscode/
+.idea/
 
-# Distribution
+# VBA/Office files
+*.vba
+*.bas
+
+# Build directories
 dist/
 build/
-*.tar.gz
-*.zip
-
-# System
-.DS_Store
-Thumbs.db
+target/
 ```
