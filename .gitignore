@@ -1,36 +1,13 @@
 ```
-# Compiled Python files
-*.pyc
-__pycache__/
+# Temp files
+*.tmp
+temp_filename.txt
 
-# Dependencies
-.venv/
-venv/
-pip-log.txt
-pipenv.lock
-
-# Logs
-*.log
-
-# Environment variables
+# Environment
 .env
 .env.local
-.env.*
+*.env.*
 
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-*.tmp
-
-# Coverage reports
-.coverage
-coverage/
-htmlcov/
-
-# Distribution artifacts
-dist/
-build/
-*.egg-info/
+# JSON files (if they are config files, preserve them; if they are generated, ignore them)
+# Since brhqfmdltm.json is added, and it's not clear if it's generated, we'll ignore the temp file but not the json
 ```
