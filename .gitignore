@@ -1,1 +1,20 @@
-Nothing to ignore - only a Ruby source file was added.
+```
+# Temporary files
+*.tmp
+*.temp
+
+# Shell scripts and executables
+*.sh
+*.exe
+*.bat
+*.cmd
+
+# Memory reports and logs
+*.txt
+memory_report_*.txt
+
+# Backup files
+*~
+*.bak
+*.backup
+```
