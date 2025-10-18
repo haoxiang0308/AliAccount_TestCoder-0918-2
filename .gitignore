@@ -1,1 +1,49 @@
-Nothing to output - the change list contains only a source code file (.groovy) which should not be ignored.
+```
+# Compiled files
+*.csproj.user
+*.userprefs
+*.suo
+*.user
+*.aps
+*.ncb
+*.obj
+*.exe
+*.dll
+*.pdb
+*.userosscache
+*userocs
+*.vfs-cache
+
+# Unity specific
+Library/
+Temp/
+Obj/
+Logs/
+.vs/
+*.unityproj
+*.booproj
+*.svd
+*.userprefs
+*.pidb
+*.sln
+*.csproj
+*.user
+*.userprefs
+*.unity
+*.prefab
+*.a
+*.lib
+*.so
+
+# Visual Studio Code
+.vscode/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+```
