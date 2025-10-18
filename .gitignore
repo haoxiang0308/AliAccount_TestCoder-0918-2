@@ -1,31 +1,5 @@
-```fsharp
-# Compiled and build artifacts
-*.fsi
-*.fsx
-*.dll
-*.exe
-*.pdb
-*.optdata
-*.obj
+(button-style-2025.css is a source file, no build artifacts, dependencies, or temp files in the changes)
 
-# Dependencies
-.paket/
-packages/
-bin/
-obj/
+```css
 
-# Editors
-.vs/
-.vim/
-*.swp
-*.swo
-
-# Logs and temp files
-*.log
-*.tmp
-
-# Environment
-.env
-.env.local
-*.env.*
 ```
