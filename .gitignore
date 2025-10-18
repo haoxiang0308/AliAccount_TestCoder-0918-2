@@ -1,35 +1,8 @@
-```fsharp
-# Build output
-*.exe
-*.dll
-*.so
-*.dylib
-*.o
-*.obj
+```
+# CI/CD
+.gitlab-ci.yml
 
-# F# specific
-*.fsproj.user
-*.userprefs
-*.suo
-*.user
-
-# Dependencies
-packages/
-paket-files/
-.mono/
-
-# Logs
-*.log
-
-# Temp files
-*.tmp
-*.temp
-*~
-.DS_Store
-Thumbs.db
-
-# IDE
-.vs/
-.vscode/
-.idea/
+# YAML files
+*.yml
+*.yaml
 ```
