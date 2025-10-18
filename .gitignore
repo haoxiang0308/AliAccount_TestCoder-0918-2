@@ -1,59 +1,107 @@
 ```
-# Compiled and build artifacts
-*.o
+# Compiled files
+*.csproj.user
+*.useros
+*.userprefs
+*.suo
+*.user
+*.aps
+*.ncb
 *.obj
+*.exe
+*.dll
+*.pdb
+*.ilk
+*.o
+*.a
+*.so
+*.dylib
+*.class
+*.jar
+*.war
+*.ear
+*.swf
+*.lib
 *.out
 
 # Dependencies
+packages/
+bin/
+obj/
+out/
+target/
+build/
+dist/
+node_modules/
 vendor/
-*.mod
-*.sum
+libs/
+dependencies/
 
-# Logs and temp files
+# Logs
 *.log
-*.tmp
-*.swp
+*.out
+*.pid
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
+.envrc
+.env.local.*
 
-# Editors
+# Editor/IDE
+.vs/
 .vscode/
 .idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# OS generated
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*:*
+*.tmp
+*.temp
+*.bak
+*.backup
+*.cache
+*.metadata
+*~
 
 # Coverage
 coverage/
 htmlcov/
 .coverage
+.coverage.*
+.nyc_output
+istanbul/
+.nyc_output/
 
-# Distribution
-dist/
-build/
-target/
+# Testing
+*.test.js
+*.test.ts
+*.spec.js
+*.spec.ts
+test-report.xml
+test-results/
 
-# Python specific
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
+# Build outputs
+*.min.js
+*.min.css
+bundle.js
+bundle.css
+*.bundle.js
+*.bundle.css
+*.map
 
-# Node.js specific
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-
-# Go specific
-*.exe
-*.dll
-*.so
-*.dylib
-
-# Archives
+# Compressed files
 *.zip
 *.gz
 *.tar
@@ -77,7 +125,54 @@ yarn-error.log*
 *.tar.xz
 *.tar.zst
 
-# System files
+# Other common ignores
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+.eggs/
+build/
+develop-eggs/
+.installed.cfg
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.manifest
+*.spec
+*.d
+*.cache
+*.cachegrind
+*.gcda
+*.gcno
+*.gcov
+*.profdata
+*.profraw
+*.dynlib
+*.dll.a
+*.so.*
+*.dylib.*
+*.bundle
+*.jnilib
+*.objdump
+*.orig
+*.rej
+*~
+\#*\#
+.\#*
+%*%
+._*
 .DS_Store
+.DS_Store?
+.Spotlight-V100
+.Trashes
+ehthumbs.db
 Thumbs.db
 ```
