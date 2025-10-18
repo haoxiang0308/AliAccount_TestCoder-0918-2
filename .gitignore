@@ -1,69 +1,57 @@
-(service-config.yaml is a config file, so it should not be ignored)
+```
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 
-(service-config.yaml is a config file, so it should not be ignored)
+# Dependencies
+.venv/
+venv/
+pip-tools/
 
-(service-config.yaml is a config file, so it should not be ignored)
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
-(service-config.yaml is a config file, so it should not be ignored)
+# Environment
+.env
+.env.local
+*.env.*
 
-(service-config.yaml is a config file, so it should not be ignored)
+# Editors
+.vscode/
+.idea/
 
-(service-config.yaml is a config file, so it should not be ignored)
+# Coverage
+.coverage
+coverage/
+htmlcov/
 
-(service-config.yaml is a config file, so it should not be ignored)
+# Python specific
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg-info/
 
-(service-config.yaml is a config file, so it should not be ignored)
+# Distribution / packaging
+*.egg
+*.tar.gz
+*.whl
+dist/
+build/
+*.dist-info/
 
-(service-config.yaml is a config file, so it should not be ignored)
+# Pytest
+.pytest_cache/
 
-(service-config.yaml is a config file, so it should not be ignored)
+# Mypy
+.mypy_cache/
 
-(service-config.yaml is a config file, so it should not be ignored)
+# Jupyter
+.ipynb_checkpoints/
 
-(service-config.yaml is a config file, so it should not be ignored)
-
-(service-config.yaml is a config file, so it should not be ignored)
-
-(service-config.yaml is a config file, so it should not be ignored)
-
-(service-config.yaml is a config file, so it should not be ignored)
-
-(service-config.yaml is a config file, so it should not be ignored)
-
-(service-config.yaml is a config file, so it should not be ignored)
-
-(service-config.yaml is a config file, so it should not be ignored)
-
-(service-config.yaml is a config file, so it should not be ignored)
-
-(service-config.yaml is a config file, so it should not be ignored)
-
-(service-config.yaml is a config file, so it should not be ignored)
-
-(service-config.yaml is a config file, so it should not be ignored)
-
-(service-config.yaml is a config file, so it should not be ignored)
-
-(service-config.yaml is a config file, so it should not be ignored)
-
-(service-config.yaml is a config file, so it should not be ignored)
-
-(service-config.yaml is a config file, so it should not be ignored)
-
-(service-config.yaml is a config file, so it should not be ignored)
-
-(service-config.yaml is a config file, so it should not be ignored)
-
-(service-config.yaml is a config file, so it should not be ignored)
-
-(service-config.yaml is a config file, so it should not be ignored)
-
-(service-config.yaml is a config file, so it should not be ignored)
-
-(service-config.yaml is a config file, so it should not be ignored)
-
-(service-config.yaml is a config file, so it should not be ignored)
-
-(service-config.yaml is a config file, so it should not be ignored)
-
-(service-config.yaml is a config file, so it should not......)
+# OS generated files
+.DS_Store
+Thumbs.db
+```
