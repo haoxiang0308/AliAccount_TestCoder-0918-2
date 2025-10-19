@@ -1,4 +1,1 @@
-```
-# Assembly files (build artifacts)
-*.s
-```
+(binary_classifier_8f3n9k2q.py is a source file, not a build artifact or dependency, so no .gitignore rules needed)
