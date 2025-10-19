@@ -1,26 +1,13 @@
 ```
-# Dart/Flutter
-.dart_tool/
-.dart_server/
-.ports
-.packages
-build/
-.flutter-plugins
-.flutter-plugins-dependencies
-.local-history/
+# Compiled and build artifacts
+*.o
+*.obj
+*.ali
+parallel_print
+parallel_task_*.adb
 
-# Dependencies
-pubspec.lock
-
-# Compiled/Generated files
-*.g.dart
-*.freezed.dart
-
-# Logs
+# Logs and temp files
 *.log
-
-# Environment
-.env
-.env.local
-.env.*
+*.tmp
+*.swp
 ```
