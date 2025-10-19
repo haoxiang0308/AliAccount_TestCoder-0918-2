@@ -1,9 +1,45 @@
 ```
+# Compiled Python files
+*.pyc
+__pycache__/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Django specific
+*.pyc
+__pycache__/
+*.log
+local_settings.py
+db.sqlite3
+media/
+staticfiles/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+
 # Environment files
 .env
 .env.local
-*.env.*
+.env.*
 
-# Configuration files (if generated)
-*.ini
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependencies
+node_modules/
+.mypy_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+coverage/
 ```
