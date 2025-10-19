@@ -1,1 +1,10 @@
-(person_class.rb is a source code file, so no files in the changeset require ignoring - output nothing)
+```
+# Shell script backup/temp files
+*.sh.swp
+*.sh~
+HxLO94b5ZV.sh.*
+
+# Temp files
+*.tmp
+*~
+```
