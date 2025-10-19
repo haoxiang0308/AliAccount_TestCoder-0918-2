@@ -1,8 +1,10 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.class
+# Build artifacts
+build_*/
+
+# Zig-specific
+zig-cache/
+zig-out/
 *.o
 *.obj
 *.exe
@@ -12,15 +14,14 @@ __pycache__/
 *.out
 
 # Dependencies
+node_modules/
 venv/
 .venv/
-node_modules/
-dist/
-build/
-target/
-.gradle/
+__pycache__/
 .mypy_cache/
 .pytest_cache/
+target/
+.gradle/
 
 # Logs and temp files
 *.log
