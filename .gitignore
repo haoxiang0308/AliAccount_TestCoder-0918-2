@@ -2,11 +2,14 @@
 # Compiled and build artifacts
 *.pyc
 __pycache__/
+*.o
+*.obj
+*.out
 
 # Dependencies
 .venv/
 venv/
-pip-tools/
+node_modules/
 
 # Logs and temp files
 *.log
@@ -27,31 +30,8 @@ pip-tools/
 coverage/
 htmlcov/
 
-# Python specific
-*.pyo
-*.pyd
-.Python
-*.so
-*.egg-info/
-
-# Distribution / packaging
-*.egg
-*.tar.gz
-*.whl
+# Distribution
 dist/
 build/
-*.dist-info/
-
-# Pytest
-.pytest_cache/
-
-# Mypy
-.mypy_cache/
-
-# Jupyter
-.ipynb_checkpoints/
-
-# OS generated files
-.DS_Store
-Thumbs.db
+*.egg-info/
 ```
