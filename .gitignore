@@ -1,34 +1,11 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+# Swap result files
+swap_result_*.txt
 
-# Dependencies
-.m/
-__pycache__/
-*.pyc
-
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
-*.swp
+*.temp
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# OS generated files
-.DS_Store
-Thumbs.db
+# Logs
+*.log
 ```
