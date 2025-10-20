@@ -1,20 +1,12 @@
 ```
-# Docker-related
-*.dockerfile
-Dockerfile.*
+# Compiled and build artifacts
+*.css.map
+*.min.css
 
-# Temporary and build files
+# Temp files
 *.tmp
 *.temp
-build/
-dist/
-target/
 
 # Logs
 *.log
-
-# Environment files
-.env
-.env.local
-.env.*
 ```
