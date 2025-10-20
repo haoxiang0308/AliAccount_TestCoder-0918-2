@@ -1,1 +1,4 @@
-(person_class.rb is a source code file, so no files in the changeset require ignoring - output nothing)
+```
+# Compiled files
+*.ml
+```
