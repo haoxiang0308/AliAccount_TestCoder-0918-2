@@ -1,1 +1,43 @@
-(lambda_ay9936c8.py is a source file, not a build artifact, dependency, or temp file, so no ignores are needed)
+```
+# Compiled and build artifacts
+*.fsx
+*.fsi
+*.dll
+*.exe
+*.pdb
+*.cache
+*.build
+bin/
+obj/
+
+# Dependencies
+.paket/
+packages/
+node_modules/
+venv/
+.venv/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# OS
+.DS_Store
+Thumbs.db
+```
