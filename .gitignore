@@ -1,29 +1,25 @@
-```
-# Compiled and build artifacts
-*.class
-*.jar
-*.war
-*.ear
-target/
+#Vue.js/JavaScript build artifacts
+dist/
+build/
+*.vue.*
 
-# Dependencies
-lib/
-project/target/
-*.iml
+#Dependencies
+node_modules/
 
-# Editors
-.idea/
+#Editor files
 .vscode/
+.idea/
+*.swp
+*.swo
 
-# System
+#System files
 .DS_Store
 Thumbs.db
 
-# Logs
+#Logs
 *.log
 
-# Environment
+#Environment
 .env
 .env.local
 *.env.*
-```
