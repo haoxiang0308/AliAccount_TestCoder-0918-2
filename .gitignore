@@ -1,24 +1,24 @@
 ```
 # Compiled and build artifacts
-*.class
-*.o
-*.obj
+*.swiftmodule
+*.swiftdoc
+*.swo
+*.swp
 
 # Dependencies
-*.jar
-*.war
-*.ear
-target/
+Pods/
+Carthage/
+.build/
+DerivedData/
 
 # Logs and temp files
 *.log
 *.tmp
-*.swp
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.
 
 # Editors
 .vscode/
@@ -28,65 +28,5 @@ target/
 
 # System files
 .DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python specific (if present)
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
-
-# Java specific
-*.class
-*.jar
-*.war
-*.ear
-target/
-build/
-out/
-
-# Gradle
-.gradle/
-build/
-
-# Maven
-pom.xml.tag
-pom.xml.releaseBackup
-pom.xml.versionsBackup
-pom.xml.next
-release.properties
-dependency-reduced-pom.xml
-buildNumber.properties
-.mvn/timing.properties
-
-# IDEs
-.classpath
-.project
-.settings/
-nbproject/
-*.iws
-*.ipr
-*.iml
-
-# Temp files
-*.tmp
-*.temp
-*.bak
-*.backup
-
-# OS generated files
-.DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
 Thumbs.db
 ```
