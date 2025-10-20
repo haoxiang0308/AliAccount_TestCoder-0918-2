@@ -1,21 +1,23 @@
 ```
-# VBA/Excel related files
-*.vba
-*.bas
-*.frm
-*.cls
-*.vbs
-*.wsf
-*.xlsm
-*.xlsb
-*.xlam
-*.xla
-
-# Excel backup and temp files
+# PowerShell session files and temporary files
+*.ps1
 *.tmp
-*~.tmp
-*.bak
-*.~*
-~$*
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
 Thumbs.db
 ```
