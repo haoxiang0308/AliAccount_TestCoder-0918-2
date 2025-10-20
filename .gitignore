@@ -1,27 +1,36 @@
 ```
-# Database files
-*.db
+# Compiled files
+*.fsproj
+*.fsi
+*.fsx
+*.dll
+*.exe
+*.pdb
+*.optdata
+*.obj
+*.lib
+*.so
+*.dylib
 
-# Python
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
+# Build outputs
+bin/
+obj/
+out/
+_build/
+*.builds
+
+# Dependencies
+.paket/
+packages/
+node_modules/
+
+# Logs
+*.log
 
 # Environment
-.venv/
-venv/
-env/
-.ENV
 .env
-.env.*
 .env.local
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
+*.env.*
 
 # Editors
 .vscode/
@@ -29,25 +38,7 @@ env/
 *.swp
 *.swo
 
-# OS
+# OS generated files
 .DS_Store
 Thumbs.db
-
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# Build artifacts
-dist/
-build/
-*.so
-*.dylib
-*.dll
-*.exe
-*.out
-
-# Testing
-.pytest_cache/
-.mypy_cache/
 ```
