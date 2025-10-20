@@ -1,21 +1,4 @@
 ```
-# VBA/Excel related files
-*.vba
-*.bas
-*.frm
-*.cls
-*.vbs
-*.wsf
-*.xlsm
-*.xlsb
-*.xlam
-*.xla
-
-# Excel backup and temp files
-*.tmp
-*~.tmp
-*.bak
-*.~*
-~$*
-Thumbs.db
+# Compiled and build artifacts
+*.cr
 ```
