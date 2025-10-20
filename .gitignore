@@ -1,60 +1,50 @@
 ```
 # Compiled and build artifacts
-*.o
-*.obj
-*.out
-target/
+*.js.map
+*.min.js
+dist/
+build/
 
 # Dependencies
-Cargo.lock
-vendor/
-.cargo/
+node_modules/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Editors
+.vscode/
+.idea/
+
 # Environment
 .env
 .env.local
 *.env.*
 
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python specific
+# Python
 __pycache__/
 *.pyc
 *.pyo
+*.pyd
 .Python
-*.so
-*.egg-info/
-.eggs/
-
-# MyPy
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.git/
 .mypy_cache/
-
-# Pytest
 .pytest_cache/
-
-# Julia
-*.ji
-*.jl.cov
-*.jl.log
-.julia/
+.hypothesis/
 
 # Compressed files
 *.zip
@@ -79,4 +69,8 @@ __pycache__/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+
+# System files
+.DS_Store
+Thumbs.db
 ```
