@@ -1,19 +1,4 @@
 ```
-#Temp files
-*.tmp
-*.temp
-tmp.*
-
-#Lua specific
-*.lua~
-
-#Editor/IDE files
-*.swp
-*.swo
-.vscode/
-.idea/
-
-#System files
-.DS_Store
-Thumbs.db
+# CI/CD
+.github/workflows/
 ```
