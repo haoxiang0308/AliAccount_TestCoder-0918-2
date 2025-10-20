@@ -1,3 +1,36 @@
-multiplication_table_1234.nim is a source code file and should not be ignored. Since there are no build artifacts, dependency directories, or temporary files in the changes, the .gitignore should remain empty.
+```matlab
+# Compiled and build artifacts
+*.mex*
+*.o
+*.obj
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
 
-(empty — output nothing)
+# Dependencies
++*
+@*
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+```
