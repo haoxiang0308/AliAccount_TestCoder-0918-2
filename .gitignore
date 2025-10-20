@@ -5,30 +5,28 @@
 *.out
 
 # Dependencies
-venv/
-.venv/
-__pycache__/
-*.pyc
+vendor/
 
 # Logs and temp files
 *.log
 *.tmp
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
+*.swp
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Build directories
-build/
-dist/
-target/
+# Editors
+.vscode/
+.idea/
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
