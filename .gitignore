@@ -1,92 +1,32 @@
 ```
 # Compiled and build artifacts
-*.class
-*.jar
-*.war
-*.ear
-*.zip
-*.tar
-*.gz
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+*.o
+*.obj
+*.out
 
 # Dependencies
-.gradle/
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.egg-info/
-build/
-dist/
-target/
+vendor/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# OS
-.DS_Store
-Thumbs.db
 
 # Coverage
 coverage/
 htmlcov/
 .coverage
 
-# Python specific
-*.pyc
-*.pyo
-*.pyd
-*.so
-*.egg
-*.egg-info/
-.Python
-*.sqlite3
-*.sqlite3-journal
-
-# Gradle
-.gradle/
-build/
-!gradle-wrapper.properties
-
-# Kotlin/Java
-*.class
-*.jar
-*.war
-*.ear
-*.iml
-*.iws
-*.ipr
-out/
+# Distribution / packaging
+.DS_Store
+Thumbs.db
 ```
