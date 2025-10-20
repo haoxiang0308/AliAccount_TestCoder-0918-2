@@ -1,12 +1,6 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-
-# Dependencies
-.venv/
-venv/
-node_modules/
+# CI/CD
+.github/
 
 # Logs and temp files
 *.log
@@ -16,14 +10,9 @@ node_modules/
 # Environment
 .env
 .env.local
-.env.*
+.env.
 
 # Editors
 .vscode/
 .idea/
-
-# Build directories
-dist/
-build/
-target/
 ```
