@@ -1,1 +1,33 @@
-Nothing should be ignored based on the provided file changes. The added file `disk_check_c3b7967371fd.sh` is a shell script source file, which should be tracked in version control.
+```
+# System and package files
+*.deb
+*.pkg
+*.msi
+
+# Temporary and generated files
+*.tmp
+*.temp
+*.log
+
+# PowerShell specific
+*.ps1~
+*.psm1~
+*.psd1~
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Generated user info files
+user_info_*.ps1
+```
