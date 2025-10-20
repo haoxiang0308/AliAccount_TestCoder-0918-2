@@ -1,44 +1,4 @@
 ```
-# Compiled files
-*.fsproj
-*.fsi
-*.fsx
-*.dll
-*.exe
-*.pdb
-*.optdata
-*.obj
-*.lib
-*.so
-*.dylib
-
-# Build outputs
-bin/
-obj/
-out/
-_build/
-*.builds
-
-# Dependencies
-.paket/
-packages/
-node_modules/
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# OS generated files
-.DS_Store
-Thumbs.db
+# CI/CD
+.github/workflows/
 ```
