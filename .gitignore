@@ -1,3 +1,73 @@
-(obazvsuod4.md is just a regular markdown file, no build artifacts, dependencies, or temp files in the changes)
+```
+# Compiled files
+*.csproj.user
+*.useros
+*.userprefs
+*.suo
+*.user
+*.aps
+*.ncb
+*.obj
+*.log
+*.pch
+*.pdb
+*.ilk
+*.o
+*.a
+*.lib
+*.so
+*.dll
+*.exe
+*.tmp
 
-(empty — output nothing)
+# Dependencies
+packages/
+bin/
+obj/
+out/
+dist/
+build/
+node_modules/
+vendor/
+
+# Environment
+.env
+.env.local
+.env.*
+.env~*
+.env.tmp
+
+# Editors
+.vs/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+*.coverage
+
+# MyPy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pytest
+.pytest_cache/
+
+# Gradle
+.gradle/
+build/
+
+# Target
+target/
+```
