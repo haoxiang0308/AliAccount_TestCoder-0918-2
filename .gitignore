@@ -1,25 +1,13 @@
 ```
-# Compiled and build artifacts
-*.class
-*.o
-*.obj
-*.out
-*.jar
-*.war
-*.ear
-*.so
-*.dll
-*.exe
-
-# Dependencies
-lib_managed/
-project/
-target/
-
-# Logs and temp files
-*.log
+# PowerShell/Windows specific
 *.tmp
-*.swp
+*.log
+Thumbs.db
+
+# Environment
+.env
+.env.local
+*.env.*
 
 # Editors
 .vscode/
@@ -27,23 +15,6 @@ target/
 *.swp
 *.swo
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# Coverage
-coverage/
-htmlcov/
-*.coverage
-
-# Scala specific
-*.tasty
-*.jnilib
-*.dylib
-*.so
-
-# Build tools
+# System files
 .DS_Store
-Thumbs.db
 ```
