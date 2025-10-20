@@ -1,48 +1,61 @@
 ```
-# Compiled files
+# Compiled and build artifacts
 *.pyc
-*.class
+__pycache__/
 *.o
-*.exe
-*.dll
-*.so
-*.a
 *.obj
-*.out
+*.so
+*.dll
+*.exe
+*.class
 
 # Dependencies
-node_modules/
-venv/
 .venv/
-__pycache__/
-dist/
-build/
-.mypy_cache/
-.pytest_cache/
+venv/
+node_modules/
 target/
-.gradle/
+.cargo/
+Cargo.lock
 
-# Editor/IDE files
-.vscode/
-.idea/
+# Logs and temp files
+*.log
+*.tmp
 *.swp
 *.swo
-*.tmp
 
-# System files
-.DS_Store
-Thumbs.db
+# Environment
 .env
 .env.local
 *.env.*
 
-# Logs
-*.log
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
 
 # Coverage
+.coverage
 coverage/
 htmlcov/
-.coverage
+
+# Python specific
+*.pyc
+*.pyo
+*.pyd
+*.py~
+*.pyc
+*.pyo
+.Python
+*.so
+.Pytest_cache/
+
+# Rust specific
+*.rs.bk
+*.lock
+target/
 
 # Compressed files
 *.zip
