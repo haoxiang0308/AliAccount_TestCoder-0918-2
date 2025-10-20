@@ -1,4 +1,18 @@
 ```
-# Groovy closure files
-filter_closure_*.groovy
+# Output files
+*.txt
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
