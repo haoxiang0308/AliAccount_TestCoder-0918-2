@@ -1,0 +1,43 @@
+# Makefile for C++ project
+
+# Compiler
+CXX = g++
+
+# Compiler flags
+CXXFLAGS = -Wall -Wextra -std=c++17
+
+# Target name
+TARGET = main
+
+# Source files
+SOURCES = $(wildcard *.cpp)
+
+# Object files
+OBJECTS = $(SOURCES:.cpp=.o)
+
+# Build target
+build: $(TARGET)
+
+# Link object files to create executable
+$(TARGET): $(OBJECTS)
+	$(CXX) $(OBJECTS) -o $(TARGET)
+
+# Compile source files to object files
+%.o: %.cpp
+	$(CXX) $(CXXFLAGS) -c $< -o $@
+
+# Test target (placeholder - you would add your actual tests here)
+test:
+	@echo "Running tests..."
+	# Add your test commands here, for example:
+	# ./test_runner
+	# Or run specific test executables
+	@echo "Tests completed."
+
+# Clean target
+clean:
+	rm -f $(OBJECTS) $(TARGET)
+	@echo "Cleaned build artifacts."
+
+# Phony targets
+.PHONY: build test clean
