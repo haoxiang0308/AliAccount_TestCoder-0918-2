@@ -46,14 +46,10 @@ build/
 .pytest_cache/
 target/
 .gradle/
-julia-*/
-zig*/
 
 #Editors and IDEs
 .vscode/
 .idea/
-*.log
-*.tmp
 
 #Environment files
 .env
@@ -64,7 +60,7 @@ zig*/
 .DS_Store
 Thumbs.db
 
-#Coverage and test reports
+#Coverage and test output
 coverage/
 htmlcov/
 .coverage
