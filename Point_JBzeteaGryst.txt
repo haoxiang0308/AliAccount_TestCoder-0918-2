@@ -1,0 +1,5 @@
+Original Point: Point(3.5, 4.2)
+Copied Point: Point(3.5, 5.0)
+Comparison results:
+point1 == point2: True
+point1 == point3: False
