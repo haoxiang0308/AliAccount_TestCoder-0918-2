@@ -1,49 +1,68 @@
-```
 # Compiled and build artifacts
-*.class
+*.pyc
 *.o
 *.obj
-*.out
-*.jar
-*.war
-*.ear
-*.so
-*.dll
 *.exe
+*.dll
+*.so
+*.a
+*.out
+*.class
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 
 # Dependencies
-lib_managed/
-project/
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
 target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-
-# Editors
-.vscode/
-.idea/
-*.swp
 *.swo
 
-# Environment
+# Environment files
 .env
 .env.local
-*.env.*
+.env.*
 
-# Coverage
-coverage/
-htmlcov/
-*.coverage
+# Editors and IDEs
+.vscode/
+.idea/
 
-# Scala specific
-*.tasty
-*.jnilib
-*.dylib
-*.so
-
-# Build tools
+# System files
 .DS_Store
 Thumbs.db
-```
+
+# Coverage and test output
+coverage/
+htmlcov/
+.coverage
