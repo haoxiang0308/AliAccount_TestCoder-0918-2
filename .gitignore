@@ -1,53 +1,66 @@
-```
-# Generated .gitignore for Scala project
-
-# Compiled files
+# Compiled and build artifacts
+*.pyc
 *.class
-*.jar
-*.war
-*.ear
-*.scala_bak
-
-# Build directories
-target/
-dist/
-build/
-
-# Dependencies
-lib_managed/
-project/project/
-*.lock
-
-# Editor files
-.idea/
-.vscode/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+*.log
+*.tmp
 *.swp
 *.swo
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+
+# Editors and IDEs
+.vscode/
+.idea/
+
+# Environment files
+.env
+.env.local
+.env.*
 
 # System files
 .DS_Store
 Thumbs.db
 
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*~
-```
-
-Wait, let me reconsider the input files. The added files are `Point.scala`, `create_point_file.sh`, and `point_1760780989936.txt`. These are all source/config files and a generated text file, but there are no build artifacts, dependency directories, or temporary files in the changes that would warrant adding ignore rules.
-
-```
-# Scala build artifacts
-target/
-lib_managed/
-project/project/
-
-# Compiled class files
-*.class
-
-# SBT files
-*.lock
-.DS_Store
-```
+# Coverage and test output
+coverage/
+htmlcov/
+.coverage
