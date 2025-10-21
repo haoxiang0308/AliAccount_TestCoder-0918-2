@@ -54,9 +54,9 @@ target/
 # Environment files
 .env
 .env.local
-.env.*
+*.env.*
 
-# Coverage and test artifacts
+# Coverage and test reports
 coverage/
 htmlcov/
 .coverage
