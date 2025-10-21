@@ -1,49 +1,66 @@
-```
-# Compiled files
-*.csproj.user
-*.userprefs
-*.suo
-*.user
-*.aps
-*.ncb
+#Compiled and build artifacts
+*.pyc
+*.class
+*.o
 *.obj
 *.exe
 *.dll
-*.pdb
-*.userosscache
-*userocs
-*.vfs-cache
-
-# Unity specific
-Library/
-Temp/
-Obj/
-Logs/
-.vs/
-*.unityproj
-*.booproj
-*.svd
-*.userprefs
-*.pidb
-*.sln
-*.csproj
-*.user
-*.userprefs
-*.unity
-*.prefab
-*.a
-*.lib
 *.so
+*.a
+*.out
+*.log
+*.tmp
+*.swp
+*.swo
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 
-# Visual Studio Code
+#Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+
+#Editors and IDEs
 .vscode/
+.idea/
 
-# OS generated files
+#Environment files
+.env
+.env.local
+.env.*
+
+#System files
 .DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
 Thumbs.db
-```
+
+#Coverage and test output
+coverage/
+htmlcov/
+.coverage
