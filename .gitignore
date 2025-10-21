@@ -1,79 +1,13 @@
-```
 # Compiled and build artifacts
-*.vcd
-*.fst
-*.log
-*.tmp
-*.out
-*.bin
-*.obj
+*.pyc
+*.class
 *.o
-
-# Simulation and synthesis outputs
-sim/
-syn/
-work/
-*.sdf
-*.sdc
-*.vdb
-*.pb
-
-# Common temp files
-*.tmp
-*.bak
-*.backup
-*~
-
-# Logs
-*.log
-*.lst
-*.wlf
-
-# IDE/Editor files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Coverage and test results
-coverage/
-htmlcov/
-*.gcda
-*.gcno
-*.info
-
-# Distribution artifacts
-dist/
-build/
-target/
-release/
-debug/
-
-# Virtual environments
-venv/
-.venv/
-env/
-.conda/
-
-# Dependency directories
-node_modules/
-vendor/
-deps/
-.Python
-*.egg-info/
-
-# System files
-.DS_Store
-Thumbs.db
-*.DS_Store
-ehthumbs.db
-
-# Compressed files
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 *.zip
 *.gz
 *.tar
@@ -96,4 +30,33 @@ ehthumbs.db
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-```
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*.log
+*.tmp
+
+# Environment files
+.env
+.env.local
+.env.*
+
+# Coverage and test output
+coverage/
+htmlcov/
+.coverage
