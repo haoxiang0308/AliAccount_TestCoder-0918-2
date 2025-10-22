@@ -1,31 +1,23 @@
-```yaml
-# YAML files that might be generated or temporary
-*.yaml.swp
-*.yml.swp
-
-# Kubernetes related
-*.kube/
-.kube/
-
-# Temporary files
-*.tmp
-*~
-
-# Log files
-*.log
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editor files
+# Haskell source files
+*.hs
+*.lhs
+# Compiled binaries
+*.o
+*.hi
+*.dyn_o
+*.dyn_hi
+# Build directories
+dist/
+dist-newstyle/
+# IDE/editor files
 .vscode/
 .idea/
 *.swp
 *.swo
-
-# Backup files
-*.bak
-*.backup
-```
+# Logs and temp files
+*.log
+*.tmp
+# Environment files
+.env
+.env.local
+.env.*
