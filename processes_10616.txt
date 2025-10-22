@@ -1,0 +1,9 @@
+Process List:
+Name                 PID        Status                        
+------------------------------------------------------------
+sudo                 1          sleeping                      
+sudo                 2          sleeping                      
+python               3          sleeping                      
+tmux: server         28         sleeping                      
+bash                 37         sleeping                      
+python3              247        running                       
