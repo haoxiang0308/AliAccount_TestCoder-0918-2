@@ -1,23 +1,2 @@
-# Haskell source files
-*.hs
-*.lhs
-# Compiled binaries
-*.o
-*.hi
-*.dyn_o
-*.dyn_hi
-# Build directories
-dist/
-dist-newstyle/
-# IDE/editor files
-.vscode/
-.idea/
-*.swp
-*.swo
-# Logs and temp files
-*.log
-*.tmp
-# Environment files
-.env
-.env.local
-.env.*
+```
+```
