@@ -1,1 +1,12 @@
-.github/workflows/*
+```
+#Compiled and build artifacts
+*.class
+*.o
+*.obj
+#Dependencies
+.venv/
+venv/
+#Editors
+.vscode/
+.idea/
+```
