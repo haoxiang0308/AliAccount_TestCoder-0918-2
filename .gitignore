@@ -1,24 +1,5 @@
-```powershell
-# PowerShell session files
-*.ps1
-*.psm1
-*.psd1
-
-# Logs and temp files
-*.log
-*.tmp
+.tmp
 *.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
+*.swo
 .vscode/
 .idea/
-
-# System files
-.DS_Store
-Thumbs.db
-```
