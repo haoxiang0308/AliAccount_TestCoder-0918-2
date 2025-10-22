@@ -1,6 +1,6 @@
 # Compiled and build artifacts
 *.pyc
-__pycache__/
+*.class
 *.o
 *.obj
 *.exe
@@ -8,8 +8,6 @@ __pycache__/
 *.so
 *.a
 *.out
-*.class
-*.jar
 *.zip
 *.gz
 *.tar
@@ -32,21 +30,29 @@ __pycache__/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+*.log
+*.tmp
+*.swp
+*.swo
+*.env.*
+*.env
 
 # Dependencies
 node_modules/
 venv/
 .venv/
+__pycache__/
+dist/
+build/
+target/
+.gradle/
 .julia/
 .julia-*/
-.julia/.*
-.julia/packages/
+.julia/manifest/
 .julia/artifacts/
+.julia/packages/
 .julia/registries/
-.julia/logs/
-.julia/build/
-.julia/tmp/
-.julia/cache/
+.julia/environments/
 .julia/scratch/
 .julia/scratch/
 .julia/scratch/
