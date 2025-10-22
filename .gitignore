@@ -1,61 +1,13 @@
-```
-# GraphQL files
-*.graphql
-
-# Dependencies
-node_modules/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Coverage reports
-coverage/
-htmlcov/
-*.coverage
-
-# Python
-__pycache__/
+#Compiled and build artifacts
 *.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage
-.coverage.*
-.cache
-nosetests.xml
-coverage.xml
-*.cover
-*.log
-.DS_Store
-Thumbs.db
-
-# Build results
-dist/
-build/
-*.so
+*.class
 *.o
-*.a
 *.obj
+*.exe
+*.dll
+*.so
+*.a
 *.out
-
-# Compressed files
 *.zip
 *.gz
 *.tar
@@ -78,4 +30,33 @@ build/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-```
+
+#Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+
+#Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*.log
+*.tmp
+
+#Environment files
+.env
+.env.local
+*.env.*
+
+#Coverage and test reports
+coverage/
+htmlcov/
+.coverage
