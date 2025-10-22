@@ -1,26 +1,18 @@
-```
-# Compiled Python files
-*.pyc
-__pycache__/
-
 # Temporary files
-*.tmp
+temp_filename
+
+# Rust build artifacts
+target/
+
+# IDE and editor
+.vscode/
+.idea/
 *.swp
+*.swo
+*.log
+*.tmp
 
 # Environment files
 .env
 .env.local
-*.env.*
-
-# Logs
-*.log
-
-# Coverage reports
-.coverage
-coverage/
-htmlcov/
-
-# Python cache
-.mypy_cache/
-.pytest_cache/
-```
+.env.*
