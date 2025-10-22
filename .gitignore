@@ -1,1 +1,19 @@
-(empty)
+# System files
+.DS_Store
+Thumbs.db
+
+# Package files
+*.deb
+
+# PowerShell scripts
+*.ps1
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Editors
+.vscode/
+.idea/
