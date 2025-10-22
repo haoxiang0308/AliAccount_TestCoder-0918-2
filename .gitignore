@@ -1,55 +1,22 @@
 ```
-# Ruby specific ignores
-*.gem
-*.rbc
-coverage/
-*.reek
-*.rake
-tmp/
-pkg/
-.rspec
-spec/reports/
-*.lock
-.bundle/
-
-# Dependencies
-vendor/bundle/
-vendor/cache/
-vendor/gems/
-vendor/ruby/
-
-# Environment
-.env
-.env.local
-.env.
-
-# Logs and temp files
+#Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+#Dependencies
+.venv/
+venv/
+node_modules/
+#Logs and temp files
 *.log
 *.tmp
 *.swp
-
-# Editors
+#Environment
+.env
+.env.local
+.env.
+#Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-*.gcov
-*.lcov
-*.rcov
-
-# Build artifacts
-build/
-dist/
-*.so
-*.o
-*.a
-*.obj
-*.out
 ```
