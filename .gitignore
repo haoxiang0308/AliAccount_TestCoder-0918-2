@@ -1,1 +1,10 @@
-```
+# Assembly files
+*.asm
+
+# Logs and temp files
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
