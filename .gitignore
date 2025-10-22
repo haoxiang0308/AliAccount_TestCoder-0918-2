@@ -1,15 +1,19 @@
-```
-# Zig build artifacts and tools
-zig-*/
-zig-*.tar.xz
+# VHDL files
+*.v
+*.vhdl
+*.vhd
 
-# Build directories
-build/
-dist/
+# System files
+.DS_Store
+Thumbs.db
 
-# Dependencies
-node_modules/
-vendor/
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+*.log
 
 # Logs and temp files
 *.log
@@ -22,15 +26,29 @@ vendor/
 .env.local
 .env.*
 
-# Editors
-.vscode/
-.idea/
+# Build artifacts
+*.o
+*.obj
+*.out
+*.exe
+*.dll
+*.so
+*.a
+*.dylib
 
-# OS specific
-.DS_Store
-Thumbs.db
-
-# Compressed files
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+.target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
+coverage/
+htmlcov/
 *.zip
 *.gz
 *.tar
@@ -53,5 +71,3 @@ Thumbs.db
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
-```
