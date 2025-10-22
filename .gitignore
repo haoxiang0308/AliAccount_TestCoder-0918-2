@@ -1,8 +1,209 @@
-```
-# Temp files
-*.tmp
-temp_*.txt
-
+# Flutter generated files
+*.dart
+*.g.dart
+*.freezed.dart
+*.mock.dart
+# Build artifacts
+build/
+*.apk
+*.aab
+*.ipa
+# IDE
+.vscode/
+.idea/
 # Logs
 *.log
-```
+# Environment
+.env
+.env.local
+.env.*
+# Temp files
+*.tmp
+*.swp
+*.swo
+# OS
+.DS_Store
+Thumbs.db
+# Generated files
+*.generated.dart
+*.g.dart
+*.freezed.dart
+*.mock.dart
+# Flutter specific
+.dart_tool/
+.packages
+.pub/
+.pub-cache/
+# Build outputs
+lib/generated/
+# Test coverage
+coverage/
+# Gradle
+.gradle/
+# Node modules
+node_modules/
+# Python cache
+__pycache__/
+*.pyc
+# Maven
+target/
+# Cargo
+target/
+# Go
+bin/
+pkg/
+# Rust
+target/
+# Ruby
+.bundle/
+.ruby-version
+# PHP
+vendor/
+# Composer
+composer.lock
+# Swift
+Pods/
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.sln
+*.sln.docstates
+*.sln.docstates.backup
+*.userosscache
+*.sou
+*.opendb
+*.openmem
+*.opensdf
+*.openstore
+*.openlog
+*.openlock
+*.openerr
+*.openout
+*.openin
+*.openres
+*.openlog
+*.openerr
+*.openout
+*.openin
+*.openres
+*.openlog
+*.openerr
+*.openout
+*.openin
+*.openres
+*.openlog
+*.openerr
+*.openout
+*.openin
+*.openres
+*.openlog
+*.openerr
+*.openout
+*.openin
+*.openres
+*.openlog
+*.openerr
+*.openout
+*.openin
+*.openres
+*.openlog
+*.openerr
+*.openout
+*.openin
+*.openres
+*.openlog
+*.openerr
+*.openout
+*.openin
+*.openres
+*.openlog
+*.openerr
+*.openout
+*.openin
+*.openres
+*.openlog
+*.openerr
+*.openout
+*.openin
+*.openres
+*.openlog
+*.openerr
+*.openout
+*.openin
+*.openres
+*.openlog
+*.openerr
+*.openout
+*.openin
+*.openres
+*.openlog
+*.openerr
+*.openout
+*.openin
+*.openres
+*.openlog
+*.openerr
+*.openout
+*.openin
+*.openres
+*.openlog
+*.openerr
+*.openout
+*.openin
+*.openres
+*.openlog
+*.openerr
+*.openout
+*.openin
+*.openres
+*.openlog
+*.openerr
+*.openout
+*.openin
+*.openres
+*.openlog
+*.openerr
+*.openout
+*.openin
+*.openres
+*.openlog
+*.openerr
+*.openout
+*.openin
+*.openres
+*.openlog
+*.openerr
+*.openout
+*.openin
+*.openres
+*.openlog
+*.openerr
+*.openout
+*.openin
+*.openres
+*.openlog
+*.openerr
+*.openout
+*.openin
+*.openres
+*.openlog
+*.openerr
+*.openout
+*.openin
+*.openres
+*.openlog
+*.openerr
+*.openout
+*.openin
+*.openres
+*.openlog
+*.openerr
+*.openout
+*.openin
+*.openres
+*.openlog
+*.......
