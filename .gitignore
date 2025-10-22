@@ -1,55 +1,56 @@
-```
-# Ruby specific ignores
-*.gem
-*.rbc
-coverage/
-*.reek
-*.rake
-tmp/
-pkg/
-.rspec
-spec/reports/
-*.lock
-.bundle/
+# Solidity contract files
+*.sol
 
-# Dependencies
-vendor/bundle/
-vendor/cache/
-vendor/gems/
-vendor/ruby/
-
-# Environment
-.env
-.env.local
-.env.
+# IDE and editor
+.vscode/
+.idea/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-
-# Editors
-.vscode/
-.idea/
-*.swp
 *.swo
+
+# Environment files
+.env
+.env.local
+.env.*
+
+# Build artifacts
+build/
+dist/
+target/
+node_modules/
+
+# Cache directories
+__pycache__/
+.mypy_cache/
+.pytest_cache/
 
 # System files
 .DS_Store
 Thumbs.db
 
-# Coverage
-coverage/
-*.gcov
-*.lcov
-*.rcov
-
-# Build artifacts
-build/
-dist/
-*.so
-*.o
-*.a
-*.obj
-*.out
-```
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
