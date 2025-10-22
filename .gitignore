@@ -1,18 +1,68 @@
-```
-# SQL build artifacts and temp files
-*.tmp
-*.log
+# Compiled and build artifacts
+*.pyc
+*.class
+*.o
+*.obj
+*.out
+*.exe
+*.dll
+*.so
+*.a
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 
-# Environment files
-.env
-.env.local
-*.env.*
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+target/
+.gradle/
+.julia/
+.julia-*/
+.zig/
+.zig-*/
 
-# Editors
+# IDE and editor files
 .vscode/
 .idea/
+*.swp
+*.swo
+*.log
+*.tmp
 
-# System files
-.DS_Store
-Thumbs.db
-```
+# Environment and config files
+.env
+.env.local
+.env.*
+
+# Coverage and test artifacts
+coverage/
+htmlcov/
+.coverage
+.pytest_cache/
+
+# Build output from OpenZeppelin contracts
+node_modules/@openzeppelin/contracts/build/contracts/
