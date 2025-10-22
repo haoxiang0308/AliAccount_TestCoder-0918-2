@@ -1,64 +1,181 @@
-```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-*.class
-*.exe
-*.dll
-*.so
-*.a
-*.out
+# Swift files
+*.swiftdoc
+*.swiftmodule
 
-# Dependencies
-node_modules/
-venv/
-.venv/
+# Xcode
+.DS_Store
+*.xcodeproj
+*.xcworkspace
+build/
+DerivedData/
+
+# Logs
+*.log
+
+# Environment
 .env
 .env.local
 .env.*
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
+*.tmp
+*.log
 
-# System files
+# Build artifacts
+*.o
+*.a
+*.dylib
+*.framework
+*.app
+*.ipa
+*.dSYM.zip
+*.dSYM
+*.xcframework
+
+# Dependencies
+Pods/
+Carthage/
+.swift-version
+Package.resolved
+.swiftpm/
+.build/
+.plug/
+.plug.lock
+
+# Testing
+.coverage/
+htmlcov/
+coverage.xml
+*.gcda
+*.gcno
+*.gcov
+
+# System
 .DS_Store
 Thumbs.db
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Icon
+._*
+.AppleDouble
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+*.tmp
+*.temp
+*.bak
+*.backup
+*.orig
+*.rej
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
-```
+# IDE Specific
+*.sublime-project
+*.sublime-workspace
+*.vscode-test/
+*.vscode-insiders/
+*.vscode-insiders-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode-test/
+*.vscode......
