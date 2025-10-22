@@ -1,1 +1,28 @@
-Nothing should be ignored since only a source code file (.bas) was added.
+# Compiled and build artifacts
+*.ml
+*.cmi
+*.cmo
+*.cmx
+*.o
+*.a
+*.so
+*.exe
+*.dll
+*.out
+#Dependencies
+venv/
+.venv/
+node_modules/
+target/
+#Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+#Environment
+.env
+.env.local
+.env.
+#Editors
+.vscode/
+.idea/
