@@ -1,75 +1,18 @@
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-*.class
+# Gradle/Kotlin project ignores
+build/
 *.jar
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-.julia/
-.julia-*/
-.julia-*/
-julia-*/
-zig*/
-target/
+*.war
+*.ear
 .gradle/
-
-# Logs and temp files
+# IDE
+.idea/
+.vscode/
+# Logs
 *.log
-*.tmp
-*.swp
-*.swo
-*.log
-
-# Environment files
+# OS
+.DS_Store
+Thumbs.db
+# Environment
 .env
 .env.local
 .env.*
-
-# Editors and IDEs
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Build output directories
-dist/
-build/
-coverage/
-htmlcov/
-.coverage
-
-# System files
-.DS_Store
-Thumbs.db
