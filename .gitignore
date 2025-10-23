@@ -1,33 +1,71 @@
-```
-# System and package files
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+*.class
+*.jar
+*.war
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
 *.deb
-*.pkg
-*.msi
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 
-# Temporary and generated files
-*.tmp
-*.temp
-*.log
+# Dependencies
+node_modules/
+venv/
+.venv/
+.env/
+.julia/
+.julia/
+julia-*/
+zig*/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
 
-# PowerShell specific
-*.ps1~
-*.psm1~
-*.psd1~
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editor/IDE files
+# Editors and IDEs
 .vscode/
 .idea/
 *.swp
 *.swo
-
-# Logs
 *.log
+*.tmp
 
-# Generated user info files
-user_info_*.ps1
-```
+# Environment files
+.env
+.env.local
+.env.*
+
+# Coverage and test output
+coverage/
+htmlcov/
+.coverage
+
+# System files
+.DS_Store
+Thumbs.db
