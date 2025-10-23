@@ -1,4 +1,4 @@
-# Compiled and build artifacts
+#Compiled and build artifacts
 *.pyc
 *.class
 *.o
@@ -34,8 +34,13 @@
 *.tmp
 *.swp
 *.swo
+*.env.*
+*.env
+.env.local
+.DS_Store
+Thumbs.db
 
-# Dependencies
+#Dependencies
 node_modules/
 venv/
 .venv/
@@ -47,20 +52,11 @@ build/
 target/
 .gradle/
 
-# Editors and IDEs
+#Editors and IDEs
 .vscode/
 .idea/
 
-# Environment files
-.env
-.env.local
-.env.*
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage and test output
+#Coverage and test artifacts
 coverage/
 htmlcov/
 .coverage
