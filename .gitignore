@@ -1,75 +1,13 @@
-```
-# TypeScript/JavaScript build artifacts
-*.js
-*.tsbuildinfo
-dist/
-build/
-coverage/
-
-# Dependencies
-node_modules/
-
-# Environment
-.env
-.env.local
-.env.
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Logs and temp files
-*.log
-*.tmp
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Python (if present)
-__pycache__/
+# Compiled and build artifacts
 *.pyc
-*.pyo
-*.pyd
-venv/
-.venv/
-.pytest_cache/
-.mypy_cache/
-
-# Java (if present)
 *.class
-*.jar
-*.war
-*.ear
-target/
-.gradle/
-build/
-
-# C/C++ (if present)
 *.o
 *.obj
+*.exe
+*.dll
+*.so
 *.a
-*.lib
-*.so
-*.dll
-*.exe
 *.out
-
-# Go (if present)
-*.exe
-*.dll
-*.so
-*.dylib
-
-# Rust (if present)
-target/
-*.so
-*.dylib
-*.dll
-
-# Compression files
 *.zip
 *.gz
 *.tar
@@ -92,4 +30,37 @@ target/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-```
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+
+# Editors and IDEs
+.vscode/
+.idea/
+
+# Environment files
+.env
+.env.local
+.env.*
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage and test output
+coverage/
+htmlcov/
+.coverage
