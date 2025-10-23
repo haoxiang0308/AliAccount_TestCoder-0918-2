@@ -1,38 +1,62 @@
-```
-# Dart tooling
-.dart_tool/
-
-# Dependencies
-.dart_tool/package_config.json
-.dart_tool/package_graph.json
-
-# Build artifacts
-build/
-dist/
-*.dart.js
-*.dart.js.map
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Logs
+#Compiled and build artifacts
+*.pyc
+*.class
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 *.log
-
-# Temporary files
 *.tmp
 *.swp
 *.swo
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 
-# IDE
+#Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+
+#Editors and IDEs
 .vscode/
 .idea/
-*.iml
-*.ipr
-*.iws
 
-# OS generated
-.DS_Store
-Thumbs.db
-```
+#Environment files
+.env
+.env.local
+.env.*
+
+#Coverage and test artifacts
+coverage/
+htmlcov/
+.coverage
