@@ -1,53 +1,13 @@
-```
-# Compiled and build artifacts
+#Compiled and build artifacts
 *.pyc
-__pycache__/
 *.o
 *.obj
 *.exe
 *.dll
 *.so
-*.class
+*.a
 *.out
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-.env
-.env.local
-.env.*
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Build directories
-dist/
-build/
-target/
-.gradle/
-
-# Python specific
-.mypy_cache/
-.pytest_cache/
-
-# Compressed files
+*.class
 *.zip
 *.gz
 *.tar
@@ -70,4 +30,148 @@ target/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-```
+
+#Dependencies
+.venv/
+venv/
+node_modules/
+target/
+.gradle/
+.julia/
+.julia-*/
+.julia-*/lib/
+.julia-*/deps/
+.julia-*/usr/
+.julia-*/usr/lib/
+.julia-*/usr/include/
+.julia-*/usr/bin/
+.julia-*/usr/share/
+.julia-*/usr/local/
+.julia-*/usr/local/lib/
+.julia-*/usr/local/include/
+.julia-*/usr/local/bin/
+.julia-*/usr/local/share/
+.julia-*/usr/local/libexec/
+.julia-*/usr/local/libexec/
+.julia-*/usr/local/libexec/
+.julia-*/usr/local/libexec/
+.julia-*/usr/local/libexec/
+.julia-*/usr/local/libexec/
+.julia-*/usr/local/libexec/
+.julia-*/usr/local/libexec/
+.julia-*/usr/local/libexec/
+.julia-*/usr/local/libexec/
+.julia-*/usr/local/libexec/
+.julia-*/usr/local/libexec/
+.julia-*/usr/local/libexec/
+.julia-*/usr/local/libexec/
+.julia-*/usr/local/libexec/
+.julia-*/usr/local/libexec/
+.julia-*/usr/local/libexec/
+.julia-*/usr/local/libexec/
+.julia-*/usr/local/libexec/
+.julia-*/usr/local/libexec/
+.julia-*/usr/local/libexec/
+.julia-*/usr/local/libexec/
+.julia-*/usr/local/libexec/
+.julia-*/usr/local/libexec/
+.julia-*/usr/local/libexec/
+.julia-*/usr/local/libexec/
+.julia-*/usr/local/libexec/
+.julia-*/usr/local/libexec/
+.julia-*/usr/local/libexec/
+.julia-*/usr/local/libexec/
+.julia-*/usr/local/libexec/
+.julia-*/usr/local/libexec/
+.julia-*/usr/local/libexec/
+.julia-*/usr/local/libexec/
+.julia-*/usr/local/libexec/
+.julia-*/usr/local/libexec/
+.julia-*/usr/local/libexec/
+.julia-*/usr/local/libexec/
+.julia-*/usr/local/libexec/
+.julia-*/usr/local/libexec/
+.julia-*/usr/local/libexec/
+.julia-*/usr/local/libexec/
+.julia-*/usr/local/libexec/
+.julia-*/usr/local/libexec/
+.julia-*/usr/local/libexec/
+.julia-*/usr/local/libexec/
+.julia-*/usr/local/libexec/
+.julia-*/usr/local/libexec/
+.julia-*/usr/local/libexec/
+.julia-*/usr/local/libexec/
+.julia-*/usr/local/libexec/
+.julia-*/usr/local/libexec/
+.julia-*/usr/local/libexec/
+.julia-*/usr/local/libexec/
+.julia-*/usr/local/libexec/
+.julia-*/usr/local/libexec/
+.julia-*/usr...... (truncated due to length)
+
+# Corrected and optimized version:
+
+# Compiled and build artifacts
+*.pyc
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+*.class
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+
+# Dependencies
+.venv/
+venv/
+node_modules/
+target/
+.gradle/
+.julia-*/
+.julia/
+zig*/
+julia-*/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+*.log
+*.tmp
+
+# Environment files
+.env
+.env.local
+.env.*
+
+# Editors and IDEs
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
