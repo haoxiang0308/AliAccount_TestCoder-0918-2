@@ -1,17 +1,58 @@
-#Compiled and build artifacts
-*.pyc
-*.class
+```
+# Compiled and build artifacts
+*.swiftmodule
+*.swiftdoc
+*.sib
+*.sib~
+*.dSYM/
 *.o
-*.obj
-*.exe
-*.dll
-*.so
 *.a
+*.dylib
+*.so
+*.dll
+*.exe
 *.out
+*.obj
+
+# Dependencies
+Pods/
+Carthage/
+.swiftPM/
+.xcodeproj/
+.xcworkspace/
+xcuserdata/
+DerivedData/
+
+# Logs and temp files
 *.log
 *.tmp
 *.swp
 *.swo
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build outputs
+build/
+dist/
+target/
+release/
+debug/
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Compressed files
 *.zip
 *.gz
 *.tar
@@ -34,28 +75,4 @@
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-#Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-dist/
-build/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
-#Editors and IDEs
-.vscode/
-.idea/
-#Environment files
-.env
-.env.local
-.env.*
-#System files
-.DS_Store
-Thumbs.db
-#Coverage and test artifacts
-coverage/
-htmlcov/
-.coverage
+```
