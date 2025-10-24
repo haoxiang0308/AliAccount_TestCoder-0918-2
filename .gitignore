@@ -1,4 +1,44 @@
 ```
-# Generated from file changes
-*.json
+# Compiled and build artifacts
+*.vcd
+*.fst
+*.log
+*.tmp
+*.out
+*.bin
+*.obj
+*.o
+
+# Simulation and synthesis tools
+sim/
+syn/
+work/
+*.db
+*.pb
+
+# Common temp files
+*.tmp
+*.swp
+*.swo
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Coverage and test results
+coverage/
+htmlcov/
+.coverage
+*.gcda
+*.gcno
 ```
