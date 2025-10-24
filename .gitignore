@@ -1,66 +1,46 @@
-#Compiled and build artifacts
-*.pyc
-*.class
+```
+# Compiled files
+*.hi
 *.o
-*.obj
-*.exe
-*.dll
 *.so
-*.a
-*.out
+*.dyn_o
+*.dyn_hi
+
+# Build artifacts
+dist/
+build/
+.sdist/
+.cabal-sandbox/
+cabal-dev/
+
+# Dependencies
+.stack-work/
+.cabal/
+cabal/
+.hie/
+
+# Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
 
-#Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-dist/
-build/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
-
-#Editors and IDEs
-.vscode/
-.idea/
-
-#Environment files
+# Environment
 .env
 .env.local
-.env.*
+*.env.*
 
-#System files
-.DS_Store
-Thumbs.db
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
 
-#Coverage and test output
+# Coverage
 coverage/
 htmlcov/
 .coverage
+
+# OS
+.DS_Store
+Thumbs.db
+```
