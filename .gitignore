@@ -1,27 +1,18 @@
 ```
-# Compiled and binary files
-*.ex
+# VBA/Excel related
+*.bas
+*.vba
+
+# Compiled and build artifacts
 *.pyc
-*.class
+__pycache__/
 *.o
 *.obj
-*.out
-*.dll
-*.so
-*.a
-*.exe
 
 # Dependencies
-node_modules/
-venv/
 .venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-dist/
-build/
-target/
-.gradle/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
@@ -36,6 +27,11 @@ target/
 # Editors
 .vscode/
 .idea/
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
 # System files
 .DS_Store
