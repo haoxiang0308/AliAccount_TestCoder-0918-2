@@ -1,21 +1,26 @@
 ```
-#Temp files
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+
+# Dependencies
+.venv/
+venv/
+node_modules/
+
+# Logs and temp files
+*.log
 *.tmp
 *.swp
-*.swo
 
-#PowerShell temp files
-*.ps1~
+# Environment
+.env
+.env.local
+*.env.*
 
-#Logs
-*.log
-
-#OS generated files
-.DS_Store
-Thumbs.db
-
-#Editor/IDE files
+# Editors
 .vscode/
 .idea/
 ```
-packages-microsoft-prod.deb
