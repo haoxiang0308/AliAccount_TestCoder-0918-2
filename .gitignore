@@ -1,5 +1,9 @@
 ```
-# Temporary docker compose files
-docker-compose-*.yml
-"docker-compose-*"
+# Compiled files
+*.class
+# Temp files
+*.tmp
+*.swp
+# Logs
+*.log
 ```
