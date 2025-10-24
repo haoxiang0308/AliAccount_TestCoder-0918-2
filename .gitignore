@@ -1,69 +1,71 @@
-(service-config.yaml is a config file, so it should not be ignored)
+```
+# Compiled and build artifacts
+*.m
+*.o
+*.obj
+*.out
+*.exe
+*.dll
+*.so
+*.a
 
-(service-config.yaml is a config file, so it should not be ignored)
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+target/
+.gradle/
 
-(service-config.yaml is a config file, so it should not be ignored)
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
 
-(service-config.yaml is a config file, so it should not be ignored)
+# Environment
+.env
+.env.local
+.env.*
 
-(service-config.yaml is a config file, so it should not be ignored)
+# Editors
+.vscode/
+.idea/
 
-(service-config.yaml is a config file, so it should not be ignored)
+# System files
+.DS_Store
+Thumbs.db
 
-(service-config.yaml is a config file, so it should not be ignored)
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
-(service-config.yaml is a config file, so it should not be ignored)
-
-(service-config.yaml is a config file, so it should not be ignored)
-
-(service-config.yaml is a config file, so it should not be ignored)
-
-(service-config.yaml is a config file, so it should not be ignored)
-
-(service-config.yaml is a config file, so it should not be ignored)
-
-(service-config.yaml is a config file, so it should not be ignored)
-
-(service-config.yaml is a config file, so it should not be ignored)
-
-(service-config.yaml is a config file, so it should not be ignored)
-
-(service-config.yaml is a config file, so it should not be ignored)
-
-(service-config.yaml is a config file, so it should not be ignored)
-
-(service-config.yaml is a config file, so it should not be ignored)
-
-(service-config.yaml is a config file, so it should not be ignored)
-
-(service-config.yaml is a config file, so it should not be ignored)
-
-(service-config.yaml is a config file, so it should not be ignored)
-
-(service-config.yaml is a config file, so it should not be ignored)
-
-(service-config.yaml is a config file, so it should not be ignored)
-
-(service-config.yaml is a config file, so it should not be ignored)
-
-(service-config.yaml is a config file, so it should not be ignored)
-
-(service-config.yaml is a config file, so it should not be ignored)
-
-(service-config.yaml is a config file, so it should not be ignored)
-
-(service-config.yaml is a config file, so it should not be ignored)
-
-(service-config.yaml is a config file, so it should not be ignored)
-
-(service-config.yaml is a config file, so it should not be ignored)
-
-(service-config.yaml is a config file, so it should not be ignored)
-
-(service-config.yaml is a config file, so it should not be ignored)
-
-(service-config.yaml is a config file, so it should not be ignored)
-
-(service-config.yaml is a config file, so it should not be ignored)
-
-(service-config.yaml is a config file, so it should not......)
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+```
