@@ -1,1 +1,1 @@
-Nothing should be ignored since the added files are only Python source files (.py) which are source code files and should be tracked in version control.
+Nothing to output - the change list contains only a markdown file (tasks_list_2025.md) which is a source/config file and should not be ignored.
