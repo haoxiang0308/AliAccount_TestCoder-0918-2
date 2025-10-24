@@ -1,26 +1,29 @@
 ```
-# Go build artifacts
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 *.o
-*.a
-*.so
+*.obj
+*.class
 *.exe
 *.dll
+*.so
+*.a
 *.out
 
-# Go build cache
-build/
-dist/
-
 # Dependencies
-vendor/
-
-# Logs
-*.log
-
-# Environment
+node_modules/
+venv/
+.venv/
 .env
 .env.local
 *.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
 
 # Editors
 .vscode/
@@ -28,7 +31,7 @@ vendor/
 *.swp
 *.swo
 
-# System
+# System files
 .DS_Store
 Thumbs.db
 
@@ -36,6 +39,22 @@ Thumbs.db
 coverage/
 htmlcov/
 .coverage
+
+# Build directories
+dist/
+build/
+target/
+.gradle/
+
+# Python specific
+.mypy_cache/
+.pytest_cache/
+
+# Dart/Flutter specific
+.dart_tool/
+.packages
+*.g.dart
+*.freezed.dart
 
 # Compressed files
 *.zip
