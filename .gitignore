@@ -1,2 +1,25 @@
 ```
+# Java compiled files
+*.class
+
+# Backup/autosave files
+*~
+*.bak
+*.backup
+*.swp
+*.swo
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+.settings/
+.project
+.classpath
+
+# System files
+.DS_Store
+Thumbs.db
 ```
