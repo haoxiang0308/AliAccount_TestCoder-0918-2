@@ -1,17 +1,8 @@
 ```
-#Compiled and build artifacts
-hello
-*.o
-*.obj
-#Dependencies
-.venv/
-venv/
-node_modules/
-#Logs and temp files
-*.log
+# Temporary files
 *.tmp
-*.swp
-#Editors
-.vscode/
-.idea/
+tmp.*.groovy
+
+# Logs
+*.log
 ```
