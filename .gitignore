@@ -1,36 +1,24 @@
 ```
-# SQL query files (if they are generated)
-*.sql
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 
-# If this is a database project with build artifacts
-*.db
-*.sqlite
-*.sqlite3
+# Dependencies
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
 *.tmp
+*.swp
 
-# Environment files
+# Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# Editor/IDE files
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# Backup/compressed files
-*.bak
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
 ```
