@@ -1,33 +1,76 @@
 ```
-# System and package files
-*.deb
-*.pkg
-*.msi
+# Compiled Java classes
+*.class
 
-# Temporary and generated files
-*.tmp
-*.temp
-*.log
+# Maven/Gradle build directories
+target/
+build/
+.gradle/
 
-# PowerShell specific
-*.ps1~
-*.psm1~
-*.psd1~
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editor/IDE files
+# IDE files
 .vscode/
 .idea/
-*.swp
-*.swo
+*.iml
+*.ipr
+*.iws
 
 # Logs
 *.log
 
-# Generated user info files
-user_info_*.ps1
+# Environment
+.env
+.env.local
+*.env.*
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Coverage reports
+coverage/
+htmlcov/
+*.coverage
+
+# Package manager
+node_modules/
+
+# Python (if applicable)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Testing
+.pytest_cache/
+.mypy_cache/
+
+# Distribution / packaging
+.dist/
+*.tar.gz
+*.whl
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
 ```
