@@ -1,28 +1,27 @@
+```
 # Compiled and build artifacts
-*.ml
-*.cmi
-*.cmo
-*.cmx
 *.o
-*.a
-*.so
-*.exe
-*.dll
+*.obj
 *.out
-#Dependencies
-venv/
-.venv/
-node_modules/
-target/
-#Logs and temp files
+
+# Dependencies
+vendor/
+
+# Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
-#Environment
+
+# Environment
 .env
 .env.local
-.env.
-#Editors
+*.env.*
+
+# Editors
 .vscode/
 .idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
