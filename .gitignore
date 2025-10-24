@@ -1,33 +1,7 @@
 ```
-# OCaml build artifacts
-*.cmi
-*.cmo
-*.cmx
-*.cma
-*.cmxa
-*.cmxs
-*.exe
-*.out
-*_flymake.*
-
-# Dune build directory
-_build/
-
-# OPAM local switch
-.opam/
-
-# Merlin configuration
-.merlin
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
+# Temporary files
+*.tmp
+temp-*.ts
 
 # Logs
 *.log
@@ -36,4 +10,36 @@ Thumbs.db
 .env
 .env.local
 *.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+
+# Build artifacts
+dist/
+build/
+target/
+*.pyc
+*.class
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# System files
+.DS_Store
+Thumbs.db
 ```
