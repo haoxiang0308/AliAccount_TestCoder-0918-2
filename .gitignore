@@ -1,44 +1,22 @@
 ```
-# Compiled and build artifacts
-*.pl~
-
-# Logs and temp files
-*.tmp
-*.log
-
-# Environment
+# Environment and temp files
 .env
 .env.local
 *.env.*
 
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
+*.tmp
+
+# Logs
+*.log
 
 # System files
 .DS_Store
 Thumbs.db
-
-# Coverage reports
-coverage/
-htmlcov/
-*.coverage
-
-# Dependency directories
-node_modules/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-.venv/
-venv/
-dist/
-build/
-target/
-.gradle/
-julia-*/
-zig*/
 
 # Compressed files
 *.zip
