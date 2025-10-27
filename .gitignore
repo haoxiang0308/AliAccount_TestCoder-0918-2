@@ -1,18 +1,15 @@
-```julia
+```
 # Compiled and build artifacts
-*.ji
-*.o
+*.nimble
+*.nims
 *.so
-*.dylib
 *.dll
 *.exe
 *.out
 
 # Dependencies
-.julia/
-*.julia/
-deps/
-build/
+.nimble/
+nimcache/
 
 # Logs and temp files
 *.log
@@ -22,21 +19,9 @@ build/
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
 # Environment
 .env
 .env.local
 *.env.*
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Build directories
-dist/
-build/
-target/
 ```
