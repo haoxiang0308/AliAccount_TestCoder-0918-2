@@ -1,3 +1,1 @@
-(todo-list-component.jsx is a source file, so no ignores needed)
-
-(empty)
+Nothing should be ignored based on the provided file changes, as they are only Ruby source files (.rb) which are source code and not build artifacts, dependencies, or temporary files.
