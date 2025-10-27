@@ -1,22 +1,23 @@
 ```
-# Compiled files
-*.class
+# Build artifacts
+zig-cache/
+zig-out/
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
 
 # Dependencies
-venv/
-.venv/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+.zig-cache/
+zig-cache/
+zig-out/
 
-# Build directories
-build/
-dist/
-target/
-
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
 # Environment
 .env
@@ -26,19 +27,8 @@ target/
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# Compression
+# Compressed files
 *.zip
 *.gz
 *.tar
