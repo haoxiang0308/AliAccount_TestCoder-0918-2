@@ -1,37 +1,26 @@
 ```
-# Dart/Flutter
-.dart_tool/
-.packages
-.pub/
-build/
-*.g.dart
-*.freezed.dart
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Logs
-*.log
-**/logs
-
-# Dependencies
-node_modules/
-vendor/
-
-# IDE
+*.csproj.user
+*.userosscache
+*.sln.docstates
+*.user
+.vs/
 .vscode/
-.idea/
+*.log
+*.tmp
 *.swp
-*.swo
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
+bin/
+obj/
+Debug/
+Release/
+*.dll
+*.exe
+*.pdb
+*.builds
+*.pidb
+*.suo
+*.userprefs
+*.cache
+*.nupkg
+packages/
+TestResults/
 ```
