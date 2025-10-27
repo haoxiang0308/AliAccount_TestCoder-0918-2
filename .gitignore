@@ -1,5 +1,5 @@
 ```
-# PowerShell script backup/swap files
-*.ps1~
-*~
+# GraphQL files - preserve source code
+# (No build artifacts, dependencies, or temp files detected in changes)
+# Source files like .graphql should not be ignored
 ```
