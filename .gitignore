@@ -1,1 +1,42 @@
-Nothing to output - the added file 'tdsx7y59su.py' is a Python source file and should not be ignored.
+```julia
+# Compiled and build artifacts
+*.ji
+*.o
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+
+# Dependencies
+.julia/
+*.julia/
+deps/
+build/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Build directories
+dist/
+build/
+target/
+```
