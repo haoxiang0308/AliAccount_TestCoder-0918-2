@@ -1,18 +1,74 @@
 ```
-# Temporary files
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.out
+*.class
+*.dll
+*.so
+*.a
+*.exe
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+.env
+.env.local
+.env.*
+
+# Logs and temp files
+*.log
 *.tmp
-tmp.*
+*.swp
+*.swo
 
-# Random temporary files
-.random_filename
-.random_filename_new
-.md5_random_filename
-.new_random_filename
-.printf_random_filename
-.shuf_random_filename
-.tr_random_filename
-.uuid_random_filename
+# Editors
+.vscode/
+.idea/
 
-# SQL temporary files
-*.sql
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Build directories
+dist/
+build/
+target/
+.gradle/
+
+# Python specific
+.mypy_cache/
+.pytest_cache/
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
