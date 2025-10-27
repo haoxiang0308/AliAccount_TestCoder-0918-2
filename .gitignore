@@ -1,3 +1,7 @@
-(todo-list-component.jsx is a source file, so no ignores needed)
+```
+# SQL query files
+*.sql
 
-(empty)
+# Local query files
+qphy7f5v.sql
+```
