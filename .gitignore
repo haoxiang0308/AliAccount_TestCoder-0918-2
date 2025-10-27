@@ -1,26 +1,20 @@
 ```
-# R-specific ignores
-*.RData
-*.Rhistory
-.Rproj.user/
-.Rprofile.swp
-*.so
-*.o
-
+# Compiled and build artifacts
+*.cmi
+*.cmo
+*.cma
+*.cmx
+*.cmxa
+*.exe
+*.out
 # Dependencies
-library/
-# Note: R typically doesn't use standard dependency directories like other languages
-
+_dbuild/
+.opam/
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-
-# Environment
-.Renviron
-*.Renviron
-
-# Build artifacts
-dist/
-build/
+# Editors
+.vscode/
+.idea/
 ```
