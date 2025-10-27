@@ -1,1 +1,9 @@
-Nothing to output - the added file 'JhlIqZECyE.rb' is a source code file (.rb extension) and should not be ignored according to the rules.
+```
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Configuration files (if they follow common patterns)
+*.ini
+```
