@@ -1,23 +1,7 @@
-```fsharp
-# F# build artifacts
-*.dll
-*.exe
-*.pdb
-*.optdata
-*.sln
-*.fsproj
-*.fsproj.user
-*.userprefs
-*.useros
-*.user
-*.cache
-*.binlog
+```
+*.sh.swp
+*.tmp
 *.log
-
-# F# specific directories
-bin/
-obj/
-out/
-.vs/
-.vscode/
+.DS_Store
+Thumbs.db
 ```
