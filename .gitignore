@@ -1,5 +1,13 @@
 ```
-# Compiled Python files
-*.pyc
-__pycache__/
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+find_max
+max_result_*.txt
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 ```
