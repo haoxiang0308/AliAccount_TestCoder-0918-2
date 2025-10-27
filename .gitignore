@@ -1,15 +1,34 @@
-```
-# LaTeX build artifacts
-*.aux
+```kotlin
+# Kotlin compiled files
+*.class
+*.jar
+*.war
+*.ear
+*.kotlin_metadata
+*.kotlin_built
+*.meta
+*.synthetic
+
+# Build directories
+build/
+dist/
+out/
+
+# Dependencies
+.gradle/
+.libs/
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Temp files
+*.tmp
+*.temp
 *.log
-*.toc
-*.lof
-*.lot
-*.out
-*.bbl
-*.blg
-*.fls
-*.fdb_latexmk
-*.synctex.gz
-*.pdf
+
+# Local configuration
+local.properties
 ```
