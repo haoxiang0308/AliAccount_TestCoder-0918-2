@@ -1,15 +1,68 @@
 ```
-# LaTeX build artifacts
-*.aux
+# VBA/Excel related files
+*.vba
+*.bas
+*.frm
+*.cls
+*.vbp
+*.ds
+*.user
+*.sln
+*.csproj
+*.vbproj
+*.userosscache
+*.suo
+*.userprefs
+
+# Excel files that might be generated/temporary
+*.tmp
+*.temp
+*.cache
+
+# Logs and temp files
 *.log
-*.toc
-*.lof
-*.lot
+*.tmp
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Build artifacts
+*.obj
+*.o
+*.dll
+*.so
+*.exe
 *.out
-*.bbl
-*.blg
-*.fls
-*.fdb_latexmk
-*.synctex.gz
-*.pdf
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
