@@ -1,26 +1,5 @@
 ```
-# R-specific ignores
-*.RData
-*.Rhistory
-.Rproj.user/
-.Rprofile.swp
-*.so
-*.o
-
-# Dependencies
-library/
-# Note: R typically doesn't use standard dependency directories like other languages
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.Renviron
-*.Renviron
-
-# Build artifacts
-dist/
-build/
+# Temporary/query files
+query_*.sql
+"query_*$(date*
 ```
