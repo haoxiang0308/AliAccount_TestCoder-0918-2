@@ -1,24 +1,23 @@
-```
+```php
 # Compiled and build artifacts
 *.pyc
-__pycache__/
 *.o
 *.obj
+*.class
 *.exe
 *.dll
 *.so
 *.a
 *.out
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
 dist/
 build/
 target/
-
-# Dependencies
-.venv/
-venv/
-node_modules/
-.julia/
-.zig/
 .gradle/
 .mypy_cache/
 .pytest_cache/
