@@ -1,4 +1,48 @@
 ```
+# Compiled and build artifacts
+*.vcd
+*.fst
+*.log
 *.tmp
-temp_*.txt
+*.out
+*.bin
+*.obj
+*.o
+
+# Simulation and synthesis outputs
+sim/
+sim_build/
+build/
+target/
+*.pb
+
+# Dependencies and packages
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Logs and coverage
+*.log
+coverage/
+htmlcov/
+*.coverage
+
+# System files
+.DS_Store
+Thumbs.db
 ```
