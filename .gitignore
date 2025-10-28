@@ -1,3 +1,46 @@
-(todo_list_c622eef0.jsx is a source file, no build artifacts, dependencies, or temp files in the changes)
+```
+# Julia-specific ignores
+*.ji
+*.jl.cov
+*.jl.mem
+*.out
+*.so
+*.dylib
+*.dll
 
-(empty — output nothing)
+# Dependencies
+.julia/
+deps/
+test/
+
+# Build artifacts
+build/
+dist/
+lib/
+bin/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# System
+.DS_Store
+Thumbs.db
+```
