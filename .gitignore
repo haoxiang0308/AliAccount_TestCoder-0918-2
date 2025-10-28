@@ -1,1 +1,33 @@
-Nothing needs to be added to .gitignore for this change list, as it only contains a Dart source file (.dart) which is source code that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.hi
+*.dyn_o
+*.p_o
+
+# Dependencies
+.cabal-sandbox/
+cabal-dev/
+dist/
+dist-newstyle/
+.stack-work/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+*.env.*
+```
