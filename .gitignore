@@ -1,42 +1,6 @@
-```julia
-# Compiled and build artifacts
-*.ji
-*.o
-*.so
-*.dylib
-*.dll
-*.exe
-*.out
-
-# Dependencies
-.julia/
-*.julia/
-deps/
-build/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Build directories
-dist/
-build/
-target/
+```
+# GraphQL schema files are source code - don't ignore them
+# The added user_schema.graphql should be tracked in version control
+# No build artifacts, dependencies, or temp files detected in changes
+# Output empty .gitignore as only source/config files are present
 ```
