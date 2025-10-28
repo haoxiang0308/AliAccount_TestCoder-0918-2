@@ -1,42 +1,40 @@
 ```
-# HTML files that might be generated/temporary
-*.html
+# Compiled and build artifacts
+*.pp
 
-# Common temp files
-*.tmp
-*.temp
+# Dependencies
+# (no dependency directories detected in changes)
 
-# Logs
+# Logs and temp files
 *.log
-
-# Editor files
-.vscode/
-.idea/
+*.tmp
 *.swp
-*.swo
 
-# OS files
-.DS_Store
-Thumbs.db
-
-# Environment files
+# Environment
 .env
 .env.local
 *.env.*
 
-# Python
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Python specific
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
-
-# Node.js
-node_modules/
-
-# Build directories
-dist/
-build/
-target/
+.Python
+*.so
 
 # Compressed files
 *.zip
