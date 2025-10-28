@@ -1,46 +1,56 @@
 ```
-# VBA/Excel related files
-*.vba
-*.bas
-*.frm
-*.cls
-*.vbp
-*.ds
-*.user
-*.sln
-*.csproj
-*.vbproj
-*.userosscache
-*.suo
-*.userprefs
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.class
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
-# Excel files that might be generated/temporary
-*.tmp
-*.temp
-*.cache
-
-# Logs and temp files
-*.log
-*.tmp
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Environment files
+# Dependencies
+node_modules/
+venv/
+.venv/
 .env
 .env.local
 *.env.*
 
-# Build artifacts
-*.obj
-*.o
-*.dll
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Build directories
+dist/
+build/
+target/
+.gradle/
+
+# Python specific
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
 *.so
-*.exe
-*.out
 
 # Compressed files
 *.zip
