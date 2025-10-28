@@ -4,10 +4,28 @@
 *.obj
 *.out
 
-# Temporary files
+# Dependencies
+vendor/
+*.mod
+*.sum
+
+# Logs and temp files
+*.log
 *.tmp
 *.swp
 
-# Logs
-*.log
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Go-specific
+*.exe
+*.dll
+*.so
+*.a
 ```
