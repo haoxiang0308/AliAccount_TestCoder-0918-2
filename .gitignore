@@ -1,4 +1,11 @@
 ```
-# Compiled and build artifacts
-*.f
+# Temporary files
+*.tmp
+temp_*
+
+# Database files
+*.sql
+
+# Logs
+*.log
 ```
