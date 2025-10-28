@@ -1,48 +1,196 @@
 ```
 # Compiled and build artifacts
-*.dll
-*.exe
+*.o
 *.obj
-*.pdb
-*.sln
-*.user
-*.userosscache
-*.suo
-*.cache
-*.nupkg
-*.zip
-*.tar*
-*.gz
-*.bz2
-*.xz
-*.7z
-*.rar
+*.out
 
 # Dependencies
-packages/
-node_modules/
 vendor/
 
 # Logs and temp files
 *.log
 *.tmp
-*.temp
-*.cache
+
+# Editors
+.vscode/
+.idea/
 
 # Environment
 .env
 .env.local
 .env.*
 
-# Editors
-.vs/
-.vscode/
+# Coverage
+coverage/
+htmlcov/
+*.coverage
+
+# Distribution
+dist/
+build/
+target/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+*.tmp
 *.swp
 *.swo
-
-# OS generated files
 .DS_Store
 Thumbs.db
-ehthumbs.db
-Icon?
+
+# Go
+*.a
+*.o
+*.so
+*.out
+coverage.out
+go.sum
+go.mod
+vendor/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+node_modules/
+dist/
+build/
+*.log
+*.tmp
+.env
+.env.local
+.env.*
+.vscode/
+.idea/
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+*.tar.gz
+target/
+.gradle/
+build/
+*.log
+*.tmp
+.env
+.env.local
+.env.*
+.vscode/
+.idea/
+
+# C/C++
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+*.log
+*.tmp
+.env
+.env.local
+.env.*
+.vscode/
+.idea/
+
+# Ruby
+*.gem
+*.rbc
+.bundle/
+.config/byebug_history
+.env
+.env.local
+.env.*
+.vscode/
+.idea/
+
+# Rust
+target/
+Cargo.lock
+*.so
+*.dylib
+*.dll
+*.tmp
+.env
+.env.local
+.env.*
+.vscode/
+.idea/
+
+# PHP
+*.phar
+vendor/
+composer.lock
+.env
+.env.local
+.env.*
+.vscode/
+.idea/
+
+# .NET
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+*.nupkg
+packages/
+.env
+.env.local
+.env.*
+.vscode/
+.idea/
+
+# Compression
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+
+# Images (not ignored as per rule)
+# *.png
+# *.jpg
+# *.jpeg
+# *.bmp
+# *.gif
+# *.webm
 ```
