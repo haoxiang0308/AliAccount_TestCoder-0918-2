@@ -1,19 +1,4 @@
-```bash
+```
 # Temporary shell scripts
-*.sh.swp
-*.sh~
-*.tmp
-
-# Environment and config
-.env
-.env.local
-*.env.*
-
-# Logs
-*.log
-
-# Backup and swap files
-*~
-*.bak
-*.backup
+*_*.sh
 ```
