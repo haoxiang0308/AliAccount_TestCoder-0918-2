@@ -1,20 +1,4 @@
 ```
-# Compiled and build artifacts
-*.cmi
-*.cmo
-*.cma
-*.cmx
-*.cmxa
-*.exe
-*.out
-# Dependencies
-_dbuild/
-.opam/
-# Logs and temp files
-*.log
 *.tmp
-*.swp
-# Editors
-.vscode/
-.idea/
+temp_*.txt
 ```
