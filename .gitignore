@@ -1,26 +1,39 @@
 ```
-*.csproj.user
-*.userosscache
-*.sln.docstates
-*.user
-.vs/
-.vscode/
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Dependencies
+vendor/
+*.mod
+*.sum
+
+# Logs and temp files
 *.log
 *.tmp
 *.swp
-bin/
-obj/
-Debug/
-Release/
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Go-specific
+*.exe
+*.dll
+*.so
+*.a
+*.dylib
 *.dll
 *.exe
-*.pdb
-*.builds
-*.pidb
-*.suo
-*.userprefs
-*.cache
-*.nupkg
-packages/
-TestResults/
+*.out
+*.test
+*.prof
+*.trace
+coverage.out
 ```
