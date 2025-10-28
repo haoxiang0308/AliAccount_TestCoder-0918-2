@@ -1,1 +1,32 @@
-Nothing needs to be added to .gitignore for this change list. The only file added is `calculate_sum.asm` which is a source code file and should not be ignored.
+```
+# Compiled and build artifacts
+*.rds
+*.RData
+*.o
+*.so
+*.dll
+*.exe
+*.out
+
+# Dependencies
+.packages/
+renv/
+library/
+R.cache/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.Rhistory
+*.Rapp.history
+
+# Environment
+.Rprofile
+.Renviron
+*.Renviron.*
+
+# Editors
+.Rproj.user/
+.Rbuildignore
+```
