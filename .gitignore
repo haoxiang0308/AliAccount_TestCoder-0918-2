@@ -1,18 +1,12 @@
 ```
 # Compiled and build artifacts
-*.beam
-*.o
-*.obj
-*.so
-*.a
-*.dll
-*.exe
-*.out
+*.groovy.class
+*.class
 
 # Dependencies
-deps/
-_build/
-ebin/
+.gradle/
+build/
+target/
 
 # Logs and temp files
 *.log
@@ -22,6 +16,8 @@ ebin/
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
 # Environment
 .env
