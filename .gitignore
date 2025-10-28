@@ -1,15 +1,5 @@
 ```
-# LaTeX build artifacts
-*.aux
-*.log
-*.toc
-*.lof
-*.lot
-*.out
-*.bbl
-*.blg
-*.fls
-*.fdb_latexmk
-*.synctex.gz
-*.pdf
+# GraphQL schema files are source code - don't ignore them
+# NbVEan8Feh.graphql
+# schema.graphql
 ```
