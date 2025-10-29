@@ -1,4 +1,57 @@
 ```
 # Compiled and build artifacts
-*.r
+*.class
+*.o
+*.obj
+*.out
+build/
+# Dependencies
+.gradle/
+node_modules/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+# Editors
+.vscode/
+.idea/
+# Environment
+.env
+.env.local
+*.env.*
+# Coverage
+coverage/
+htmlcov/
+.coverage
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+# MyPy
+.mypy_cache/
+# Pytest
+.pytest_cache/
+# Distribution / packaging
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+# IDEs
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
 ```
