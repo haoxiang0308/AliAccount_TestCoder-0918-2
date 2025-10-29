@@ -1,16 +1,13 @@
-```rust
+```
 # Compiled and build artifacts
-*.rs.bk
-*.rlib
-*.so
-*.dylib
-*.dll
-*.exe
+*.o
+*.obj
 *.out
 
 # Dependencies
-target/
 vendor/
+*.mod
+*.sum
 
 # Logs and temp files
 *.log
@@ -25,9 +22,14 @@ vendor/
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Rust-specific
-Cargo.lock
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Distribution
+dist/
+build/
+bin/
 ```
