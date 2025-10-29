@@ -1,4 +1,4 @@
 ```
-# Protobuf files
-*.proto
+# GitHub workflow artifacts (if any generated files exist)
+.github/workflows/
 ```
