@@ -1,4 +1,31 @@
 ```
-# GraphQL schema files are source code - not ignoring them
-# Only preserving any existing rules that might be relevant
+# Compiled and build artifacts
+*.mex*
+*.o
+*.obj
+*.dll
+*.so
+*.a
+*.lib
+*.dylib
+*.exe
+
+# Dependencies
+*.mat
+*.fig
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# MATLAB specific
+*.fig
+*.mat
 ```
