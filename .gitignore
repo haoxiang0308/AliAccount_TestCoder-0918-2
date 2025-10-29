@@ -1,4 +1,4 @@
 ```
-# GraphQL schema files are source code - not ignoring them
-# Only preserving any existing rules that might be relevant
+# Compiled and build artifacts
+*.fs
 ```
