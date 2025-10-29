@@ -1,10 +1,29 @@
 ```
-# R plots and generated images
-Rplots.pdf
-*.png
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
 
-# R specific
-.Rhistory
-.RData
-.Rproj.user/
+# Dependencies
+vendor/
+*.mod
+*.sum
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
