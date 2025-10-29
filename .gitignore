@@ -1,10 +1,1 @@
-```
-# R plots and generated images
-Rplots.pdf
-*.png
-
-# R specific
-.Rhistory
-.RData
-.Rproj.user/
-```
+Nothing to output - the change list contains only a source code file (.java) and no build artifacts, dependencies, or temp files that need to be ignored.
