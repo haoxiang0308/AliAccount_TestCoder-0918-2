@@ -1,7 +1,1 @@
-```
-# R-specific ignores
-*.RData
-*.Rhistory
-.Rproj.user/
-.Rapp.history
-```
+Nothing should be ignored based on the provided file changes. The added file '9EpPt9uWKo.rs' appears to be a Rust source code file, which should not be ignored.
