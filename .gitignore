@@ -1,9 +1,23 @@
 ```
-# Terraform
-*.tfstate
-*.tfstate.*
-*.tfvars
-.terraform/
-terraform.tfstate
-terraform.tfstate.backup
+# Temp files
+*.tmp
+temp_filename.txt
+
+# Generated/backup files
+*~
+*.bak
+*.backup
+
+# PHP specific
+*.php~
+.php_cs
+.php_cs.cache
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+.env.*
 ```
