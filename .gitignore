@@ -1,4 +1,5 @@
 ```
-# Protobuf files
-*.proto
+# Docker build artifacts
+Dockerfile.*.goapp.*
+Dockerfile.*.gobuild.*
 ```
