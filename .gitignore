@@ -1,1 +1,4 @@
-Nothing should be ignored based on the provided file changes. The added files (`config.toml` and `xn8ysqc12i.toml`) are configuration files that should be tracked in version control.
+```
+# Configuration files
+*.hcl
+```
