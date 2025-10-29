@@ -1,0 +1,9 @@
+URL: https://example.com
+Title: Example Domain
+--------------------------------------------------
+URL: https://httpbin.org/html
+Title: No title found
+--------------------------------------------------
+URL: https://github.com
+Title: GitHub · Change is constant. GitHub keeps you ahead. · GitHub
+--------------------------------------------------
