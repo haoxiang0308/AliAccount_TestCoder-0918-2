@@ -1,17 +1,1 @@
-```
-# Compiled and build artifacts
-*.pl~
-
-# Logs and temp files
-*.tmp
-*.log
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
-```
+Nothing to output - the added file 'network_request_abc123.kt' is a source code file (.kt extension) and should not be ignored. No build artifacts, dependencies, or temporary files are present in the changes.
