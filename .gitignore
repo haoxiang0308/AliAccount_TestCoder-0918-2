@@ -1,18 +1,6 @@
 ```
-# Configuration and deployment files
-*.yaml
-*.yml
-
-# Kubernetes/OpenShift artifacts
-*.yaml
-*.yml
-!*.yaml
-!*.yml
-
-# Keep the specific deployment file
-!nginx-deployment.yaml
+# Temporary API response files
+*.json
+!README.md
+!*.json
 ```
-
-Wait, I need to reconsider this. The nginx-deployment.yaml is a source/config file, not a build artifact, so it should not be ignored. Since only a config file was added and no build artifacts, dependencies, or temp files are present, the output should be empty.
-
-(empty — output nothing)
