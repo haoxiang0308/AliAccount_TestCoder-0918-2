@@ -1,5 +1,5 @@
 ```
-# GraphQL schema files (if auto-generated)
-*.graphql
-!schema.graphql
+# JSON files that appear to be API responses or temporary data
+api_response.json
+*.json
 ```
