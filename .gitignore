@@ -1,3 +1,38 @@
-(todo_list_c622eef0.jsx is a source file, no build artifacts, dependencies, or temp files in the changes)
+```
+# Compiled and build artifacts
+*.swiftmodule
+*.swiftdoc
+*.sib
+*.sib~
+*.d
+DerivedData/
+build/
+.debug/
+.release/
 
-(empty — output nothing)
+# Dependencies
+Packages/
+.build/
+.Packages/
+Package.resolved
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
