@@ -1,37 +1,4 @@
 ```
-# Dart/Flutter
-.dart_tool/
-.packages
-.pub/
-build/
-*.g.dart
-*.freezed.dart
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Logs
-*.log
-**/logs
-
-# Dependencies
-node_modules/
-vendor/
-
-# IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
+# Compiled and build artifacts
+*.cr
 ```
