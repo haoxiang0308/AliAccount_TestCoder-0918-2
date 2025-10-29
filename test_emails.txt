@@ -1,0 +1,5 @@
+Here are some email addresses in a text file:
+contact@business.net
+admin@website.co.uk
+user.name+tag@example-domain.com
+support@company.org
