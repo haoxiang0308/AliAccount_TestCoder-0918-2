@@ -1,1 +1,1 @@
-Nothing to ignore - the added file 'person.rb' is a source code file and should be tracked in version control.
+Nothing should be ignored since the added files are source code files (.groovy files) and there are no build artifacts, dependencies, or temporary files in the changes.
