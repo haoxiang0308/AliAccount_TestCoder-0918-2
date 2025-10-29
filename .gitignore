@@ -1,1 +1,10 @@
-Nothing should be ignored since only Python source files (.py) were added and no build artifacts, dependencies, or temporary files are present in the changes.
+```
+node_modules/
+package-lock.json
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.env
+.env.local
+.env.*
+```
