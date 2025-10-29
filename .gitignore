@@ -1,25 +1,35 @@
-```powershell
-# PowerShell modules and profiles
-Modules/
-Profiles/
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+build/
+dist/
 
-# PowerShell execution logs
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+
+# Logs and temp files
 *.log
-
-# Temporary files
 *.tmp
-*.temp
+*.swp
+*.swo
 
-# Environment files
+# Environment
 .env
 .env.local
 *.env.*
 
-# Editor/IDE files
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
 # System files
 .DS_Store
