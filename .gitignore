@@ -1,12 +1,33 @@
 ```
-# Terraform
-*.tfstate
-*.tfstate.*
-*.tfvars
-*.tfvars.json
-.terraform/
-.terraform.lock.hcl
+# Compiled files
+*.beam
+*.app
+*.appup
+*.rel
 
-# Variables
-variable_string.tf
+# Dependencies
+deps/
+_build/
+_rebar/
+_rebar3/
+
+# Logs and temp files
+*.log
+erl_crash.dump
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Coverage and testing
+.coverage
+cover/
+eunit/
 ```
