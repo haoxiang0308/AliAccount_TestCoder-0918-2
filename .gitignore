@@ -1,23 +1,4 @@
 ```
-# Thrift generated files
-*.thrift.g
-*.thrift.cpp
-*.thrift.h
-*.thrift.js
-*.thrift.py
-*.thrift.rb
-*.thrift.java
-*.thrift.go
-*.thrift.php
-*.thrift.c
-*.thrift.cs
-*.thrift.perl
-*.thrift.php
-*.thrift.swift
-*.thrift.d
-*.thrift.st
-*.thrift.erl
-*.thrift.rs
-*.thrift.ts
-*.thrift
+# Configuration files
+*.hcl
 ```
