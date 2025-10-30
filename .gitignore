@@ -1,15 +1,19 @@
 ```
-# LaTeX build artifacts
-*.aux
+# Puppet-related ignores
+*.pp.bak
+*.pp~
+*.rb.bak
+*.rb~
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
 *.log
-*.toc
-*.lof
-*.lot
-*.out
-*.bbl
-*.blg
-*.fls
-*.fdb_latexmk
-*.synctex.gz
-*.pdf
+
+# Environment files
+.env
+.env.local
+*.env.*
 ```
