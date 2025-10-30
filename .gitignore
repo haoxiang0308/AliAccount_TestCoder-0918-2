@@ -1,1 +1,9 @@
-Nothing should be ignored based on the provided file changes, as only a Python source file (`mysql_select_query_random.py`) was added without any build artifacts, dependencies, or temporary files.
+```
+# R-specific ignores
+*.RData
+*.Rhistory
+*.Rproj.user/
+.Rproj.user/
+.Rapp.history
+.Rbuildignore
+```
