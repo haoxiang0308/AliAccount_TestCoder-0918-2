@@ -1,4 +1,5 @@
 ```
-# HCL files
-*.hcl
+*.tmp
+*.log
+*.swp
 ```
