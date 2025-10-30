@@ -1,0 +1,56 @@
+# Makefile for C++ project
+
+# Compiler
+CXX = g++
+# Compiler flags
+CXXFLAGS = -Wall -Wextra -std=c++17
+# Target executable name
+TARGET = main
+# Source directory
+SRCDIR = src
+# Build directory
+BUILDDIR = build
+# Source files
+SOURCES = $(wildcard $(SRCDIR)/*.cpp)
+# Object files
+OBJECTS = $(SOURCES:$(SRCDIR)/%.cpp=$(BUILDDIR)/%.o)
+# Test target name
+TEST_TARGET = test_runner
+
+# Default target
+all: build
+
+# Build target - compiles the main executable
+build: $(TARGET)
+
+# Link the executable
+$(TARGET): $(OBJECTS)
+	$(CXX) $(OBJECTS) -o $(TARGET)
+	@echo "Build completed: $(TARGET)"
+
+# Compile source files into object files
+$(BUILDDIR)/%.o: $(SRCDIR)/%.cpp
+	@mkdir -p $(BUILDDIR)
+	$(CXX) $(CXXFLAGS) -c $< -o $@
+
+# Test target - runs tests
+test: build_test
+	@echo "Running tests..."
+	./$(TEST_TARGET)
+
+# Build test executable (example test target)
+build_test: $(OBJECTS)
+	@echo "Building tests..."
+	# This would compile test files if they existed
+	# For example: $(CXX) $(CXXFLAGS) test/*.cpp $(OBJECTS) -o $(TEST_TARGET)
+
+# Clean target - removes build artifacts
+clean:
+	@echo "Cleaning build files..."
+	@rm -rf $(BUILDDIR)
+	@rm -f $(TARGET)
+	@rm -f $(TEST_TARGET)
+	@echo "Clean completed"
+
+# Phony targets (targets that don't correspond to files)
+.PHONY: all build test clean build_test
