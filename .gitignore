@@ -1,9 +1,3 @@
-```
-# Environment files
-.env
-.env.local
-*.env.*
+(datosComponente_19cc96bc89d72ff8.vue is a source code file, so no changes needed to .gitignore)
 
-# Configuration files (if they follow common patterns)
-*.ini
-```
+(empty - output nothing)
