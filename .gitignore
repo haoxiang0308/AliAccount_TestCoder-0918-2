@@ -1,47 +1,42 @@
-```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-*.out
-
-# Dependencies
-.venv/
-venv/
-node_modules/
-
-# Logs and temp files
+*.rb~*
+*.rbc
+*.ruby
+.ruby-version
+.bundle/
+vendor/bundle/
+tmp/
+log/
 *.log
-*.tmp
-*.swp
-
-# Environment
+.DS_Store
+Thumbs.db
 .env
 .env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Coverage
+.env.*.local
 coverage/
 htmlcov/
-.coverage
-
-# Python specific
-*.pyo
-*.pyd
-*.so
-*.egg-info/
-dist/
-build/
-*.egg
-
-# MyPy and other tools
+*.tmp
+*.swp
+*.swo
+.vscode/
+.idea/
 .mypy_cache/
 .pytest_cache/
-.tox/
-.coverage*/
-```
+__pycache__/
+*.pyc
+*.class
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+node_modules/
+venv/
+.venv/
+dist/
+build/
+target/
+.gradle/
+julia-*/
+zig*/
