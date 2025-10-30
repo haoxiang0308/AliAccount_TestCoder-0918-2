@@ -1,9 +1,1 @@
-```
-# R-specific ignores
-.Rproj.user/
-.Rhistory
-.Rdata
-*.RData
-*.rds
-*.Rds
-```
+Nothing to output - the added file 'word_freq_counter.pl' is a Perl source code file and should not be ignored.
