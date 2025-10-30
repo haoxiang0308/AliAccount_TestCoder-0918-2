@@ -1,19 +1,31 @@
 ```
-# Environment and config files
+# Compiled and build artifacts
+*.swiftmodule
+*.swiftdoc
+*.swo
+*.swp
+
+# Dependencies
+Pods/
+Carthage/
+DerivedData/
+build/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# Editor/IDE files
+# Editors
 .vscode/
 .idea/
 *.swp
 *.swo
-*.tmp
 
-# Logs
-*.log
-
-# Docker compose files (if they contain sensitive data)
-docker-compose-*.yml
+# macOS
+.DS_Store
 ```
