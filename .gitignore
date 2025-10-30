@@ -1,9 +1,36 @@
 ```
-# Environment files
+# PHP related
+*.php~
+*.php.bak
+*.php.swp
+
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# Configuration files that might contain sensitive data
-*config*.xml
+# Editors
+.vscode/
+.idea/
+*.swo
+*.swp
+
+# Backup files
+*~
+*.bak
+*.backup
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
