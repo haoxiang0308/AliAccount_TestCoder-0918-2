@@ -1,4 +1,6 @@
 ```
-# Compiled and build artifacts
-*.fs
+# Thrift generated files
+*.thrift.g.py
+*.thrift.py
+gen-*/
 ```
