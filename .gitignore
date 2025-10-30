@@ -1,36 +1,35 @@
-```
-# Ruby specific ignores
-*.gem
-*.rbc
-coverage/
-InstalledFiles
-pkg/
-*.lock
-*.tmp
+```ocaml
+# OCaml build artifacts
+*.cmi
+*.cmo
+*.cmx
+*.cma
+*.cmxa
+*.cmxs
+*.o
+*.a
+*.so
+*.dll
+*.exe
 
-# Dependencies
-.bundle/
-vendor/bundle/
-vendor/cache/
-vendor/gems/
-vendor/ruby/
+# Dune build directory
+_build/
+_dune/
 
-# Environment
-.env
-.env.local
-.env.*
+# OPAM local switch
+.opam/
 
-# Logs
-*.log
-log/
+# Merlin configuration
+.merlin
 
-# Temporary files
-*.tmp
-*.temp
+# Editor files
 *.swp
+*.swo
 *~
+```
 
-# OS generated files
-.DS_Store
-Thumbs.db
+Wait, let me reconsider this. The added files are just OCaml source files (.ml), not build artifacts or dependencies. Following rule #6, if the changes contain only source files and no build artifacts, dependencies, or temp files, I should output nothing.
+
+```ocaml
+
 ```
