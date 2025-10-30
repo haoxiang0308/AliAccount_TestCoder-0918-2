@@ -1,48 +1,21 @@
 ```
-# Compiled and build artifacts
-*.dll
-*.exe
+# Shader files (if these are compiled artifacts)
+*.fs
+
+# If these are build artifacts, ignore all shader compilation outputs
+*.shader
+*.spv
 *.obj
-*.pdb
-*.sln
-*.user
-*.userosscache
-*.suo
-*.cache
-*.nupkg
-*.zip
-*.tar*
-*.gz
-*.bz2
-*.xz
-*.7z
-*.rar
 
-# Dependencies
-packages/
-node_modules/
-vendor/
+# Common build directories
+build/
+dist/
+target/
 
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
 *.temp
-*.cache
 
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vs/
-.vscode/
-*.swp
-*.swo
-
-# OS generated files
-.DS_Store
-Thumbs.db
-ehthumbs.db
-Icon?
+# Logs
+*.log
 ```
