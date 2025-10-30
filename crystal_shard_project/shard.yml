@@ -1,0 +1,11 @@
+name: random_crystal_app
+version: 0.1.0
+
+dependencies:
+  kemal:
+    github: kemalcr/kemal
+    version: ~> 1.4.0
+
+targets:
+  random_app:
+    main: src/aBvxY0rVkY.cr

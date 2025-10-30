@@ -1,6 +1,43 @@
 ```
-# Environment files
+# Crystal specific
+.libs/
+.crystal/
+.dig/
+.project/
+.vscode/
+.idea/
+*.tmp
+*.swp
+*.swo
+*.log
+*.o
+*.obj
+*.out
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+
+# Dependencies
+lib/
+shards/
+.crystal/
+.libs/
+
+# Build artifacts
+.sass-cache/
+coverage/
+htmlcov/
+*.gcda
+*.gcno
+
+# Environment
 .env
 .env.local
-*.env.*
+.env.*
+
+# System files
+.DS_Store
+Thumbs.db
 ```
