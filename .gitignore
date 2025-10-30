@@ -1,33 +1,32 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.hi
-*.dyn_o
-*.p_o
+# Examples
+*.Rhistory
+.RData
+.Rproj.user/
+.Rprofile
+.Renviron
 
 # Dependencies
-.cabal-sandbox/
-cabal-dev/
-dist/
-dist-newstyle/
-.stack-work/
+renv/
+packrat/
 
-# Logs and temp files
-*.log
+# Output and build artifacts
+*.o
+*.so
+*.dll
+*.dylib
+*.rds
+*.RData
+*.rda
+
+# Temporary files
 *.tmp
-*.swp
+*.temp
+*~
 
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
+# Logs
+*.log
 
 # Environment
 .env
 .env.local
 *.env.*
-```
