@@ -1,18 +1,4 @@
 ```
-# Temporary files
-*.tmp
-tmp.*
-
-# Random temporary files
-.random_filename
-.random_filename_new
-.md5_random_filename
-.new_random_filename
-.printf_random_filename
-.shuf_random_filename
-.tr_random_filename
-.uuid_random_filename
-
-# SQL temporary files
-*.sql
+# Compiled and build artifacts
+*.ex
 ```
