@@ -1,15 +1,5 @@
 ```
-# LaTeX build artifacts
-*.aux
-*.log
-*.toc
-*.lof
-*.lot
-*.out
-*.bbl
-*.blg
-*.fls
-*.fdb_latexmk
-*.synctex.gz
-*.pdf
+# Configuration and variable files
+config_*.hcl
+"variable_config_$(openssl*"
 ```
