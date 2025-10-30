@@ -1,33 +1,4 @@
 ```
-# Compiled files
-*.beam
-*.app
-*.appup
-*.rel
-
-# Dependencies
-deps/
-_build/
-_rebar/
-_rebar3/
-
-# Logs and temp files
-*.log
-erl_crash.dump
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Coverage and testing
-.coverage
-cover/
-eunit/
+*.tmp
+random_*.txt
 ```
