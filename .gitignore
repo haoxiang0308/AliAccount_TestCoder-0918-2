@@ -1,3 +1,15 @@
-(restart_service_playbook.yml is a source/config file, and there are no build artifacts, dependencies, or temp files in the changes)
+```
+# Temporary files and logs
+*.txt
+*.log
+*.tmp
 
-(empty — output nothing)
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.local
+*.env.*
+```
