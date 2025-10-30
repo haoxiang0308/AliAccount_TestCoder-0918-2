@@ -1,19 +1,26 @@
-```gitignore
-# TypeScript/JavaScript build artifacts
-*.js
-*.tsbuildinfo
-dist/
-build/
-out/
-lib/
+# Compiled and build artifacts
+*.swiftmodule
+*.swiftdoc
+*.sib
+*.sib~
+*.d
+*.o
+*.obj
 
 # Dependencies
-node_modules/
+Packages/
+.build/
+.swift-version
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
@@ -21,20 +28,16 @@ node_modules/
 *.swp
 *.swo
 
-# Logs and temp files
-*.log
-*.tmp
-
 # Coverage
 coverage/
 htmlcov/
-*.coverage
+.coverage
 
-# OS
+# System files
 .DS_Store
 Thumbs.db
 
-# Archives
+# Compression files
 *.zip
 *.gz
 *.tar
@@ -57,4 +60,3 @@ Thumbs.db
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-```
