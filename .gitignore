@@ -1,13 +1,16 @@
 ```
 # Compiled and build artifacts
-*.pl~
-
-# Temp files
-tmp.*
+*.o
+*.obj
+*.out
+*.exe
+*.dll
+*.so
+*.a
 
 # Logs and temp files
-*.tmp
 *.log
+*.tmp
 *.swp
 
 # Editors
@@ -17,5 +20,5 @@ tmp.*
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 ```
