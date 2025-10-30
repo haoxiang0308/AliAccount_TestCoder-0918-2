@@ -1,47 +1,40 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-*.out
-
-# Dependencies
-.venv/
-venv/
-node_modules/
-dist/
-build/
-*.egg-info/
-.pytest_cache/
-.mypy_cache/
-.tox/
-
-# Logs and temp files
-*.log
+# Temporary/backup files
 *.tmp
-*.swp
-*.swo
+*~
 
-# Environment
-.env
-.env.local
-*.env.*
+# Generated files
+listLength_*.hs
 
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
 
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Dependency directories
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+target/
+.gradle/
+
 # System files
 .DS_Store
 Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
 
 # Compressed files
 *.zip
