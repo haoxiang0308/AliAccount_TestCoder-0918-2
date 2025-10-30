@@ -1,9 +1,4 @@
 ```
-# R-specific ignores
-*.RData
-*.Rhistory
-*.Rproj.user/
-.Rproj.user/
-.Rapp.history
-.Rbuildignore
+# Compiled and build artifacts
+*.f
 ```
