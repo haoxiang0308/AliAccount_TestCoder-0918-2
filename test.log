@@ -1,0 +1,9 @@
+2023-10-01 10:00:01 INFO Application started
+2023-10-01 10:05:23 ERROR Database connection failed
+2023-10-01 10:06:45 INFO User login successful
+2023-10-01 10:07:12 CRITICAL Server timeout
+2023-10-01 10:08:30 WARNING Memory usage high
+2023-10-01 10:09:45 ERROR Failed to process request
+2023-10-01 10:10:01 INFO Backup completed
+2023-10-01 10:11:22 FATAL System crash
+2023-10-01 10:12:15 ERROR Exception in module
