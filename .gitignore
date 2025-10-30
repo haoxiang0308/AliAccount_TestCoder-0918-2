@@ -1,1 +1,7 @@
-Nothing should be ignored since only a source code file (.java) was added and no build artifacts, dependencies, or temporary files are present in the changes.
+```
+# Log files
+*.log
+
+# Temporary running services files
+running_services_*.txt
+```
