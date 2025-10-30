@@ -1,32 +1,5 @@
 ```
-# Compiled and build artifacts
-*.rds
-*.RData
-*.o
-*.so
-*.dll
-*.exe
-*.out
-
-# Dependencies
-.packages/
-renv/
-library/
-R.cache/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.Rhistory
-*.Rapp.history
-
-# Environment
-.Rprofile
-.Renviron
-*.Renviron.*
-
-# Editors
-.Rproj.user/
-.Rbuildignore
+# Configuration files
+*.yaml
+*.yml
 ```
