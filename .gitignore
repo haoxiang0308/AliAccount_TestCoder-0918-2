@@ -1,1 +1,23 @@
-Nothing should be ignored based on the provided file changes. The added file '9EpPt9uWKo.rs' appears to be a Rust source code file, which should not be ignored.
+```
+# Compiled and build artifacts
+*.beam
+*.o
+*.obj
+
+# Dependencies
+.eunit/
+.rebar/
+.rebar3/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Erlang-specific
+ebin/
+```
