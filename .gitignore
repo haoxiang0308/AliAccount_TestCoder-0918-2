@@ -1,4 +1,14 @@
 ```
-# Protobuf files
-*.proto
+# VBA specific
+*.vba~
+
+# Backup files
+*~
+
+# Temporary files
+*.tmp
+*.temp
+
+# Logs
+*.log
 ```
