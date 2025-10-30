@@ -1,4 +1,3 @@
-```
-# Compiled and build artifacts
-*.f
+```graphql
+# GraphQL schema files should not be ignored as they are source code
 ```
