@@ -1,1 +1,4 @@
-Nothing to output - the added file 'keras_model_dense_layer.py' is a source code file and should not be ignored.
+```
+# Protocol buffer files
+*.proto
+```
