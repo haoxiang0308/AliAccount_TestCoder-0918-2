@@ -1,0 +1,70 @@
+/* Flexbox Grid Layout */
+
+.flex-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  width: 100%;
+}
+
+.flex-item {
+  flex: 1 1 200px; /* Grow, shrink, with a base width of 200px */
+  padding: 20px;
+  background-color: #f0f0f0;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  min-height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .flex-container {
+    flex-direction: column;
+  }
+  
+  .flex-item {
+    flex: 1 1 auto;
+  }
+}
+
+/* Alternative grid layout with specific column counts */
+.flex-grid-2 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.flex-grid-2 .flex-item {
+  flex: 1 1 calc(50% - 8px);
+}
+
+.flex-grid-3 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.flex-grid-3 .flex-item {
+  flex: 1 1 calc(33.333% - 10px);
+}
+
+.flex-grid-4 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.flex-grid-4 .flex-item {
+  flex: 1 1 calc(25% - 12px);
+}
+
+/* Center items in the container */
+.flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
