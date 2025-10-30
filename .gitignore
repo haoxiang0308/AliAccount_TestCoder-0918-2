@@ -1,13 +1,17 @@
 ```
 # Compiled and build artifacts
-*.beam
+*.mex*
 *.o
 *.obj
-ebin/
+*.a
+*.so
+*.dll
+*.exe
+*.out
 
 # Dependencies
-deps/
-_build/
+*.m
+sine_wave_*.m
 
 # Logs and temp files
 *.log
