@@ -1,38 +1,8 @@
 ```
-# Julia specific
-*.ji
-*.jl.c
-*.jl.o
-*.jl.so
-*.jl.dylib
-*.jl.dll
-*.jl.lib
-*.jl.obj
-*.jl.pyc
-*.jl.class
-
-# Build artifacts
-build/
-dist/
-lib/
-deps/
-
-# Package manager
-.julia/
-.julia/packages/
-.julia/registries/
-
-# REPL history
-.repl_history
-
 # Temporary files
 *.tmp
-*.temp
-*~
-```
+temp_*.txt
 
-Wait, I need to reconsider this. The file `array_operations_abc123.jl` is just a source code file (Julia file), not a build artifact or temporary file. Following rule #6, if the change list contains only source files and no build artifacts, dependencies, or temp files, I should output an empty .gitignore.
-
-```
-
+# PowerShell files (if not part of source)
+*.ps1
 ```
