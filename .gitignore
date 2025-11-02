@@ -1,47 +1,62 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.class
-*.pyc
-__pycache__/
-*.swiftmodule
-*.swiftdo
-*.swo
-*.swp
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-.env
-.env.local
-*.env.*
-
-# Logs and temp files
-*.log
-*.tmp
-
-# Editors
+*.csproj.user
+*.userosscache
+*.sln.docstates
+*.user
+.vs/
 .vscode/
-.idea/
-
-# System files
+bin/
+obj/
+out/
+Debug/
+Release/
+*.dll
+*.exe
+*.pdb
+*.nupkg
+packages/
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
 .DS_Store
 Thumbs.db
-
-# Coverage
+.env
+.env.local
+.env.*
+log/
+logs/
+*.log
+tmp/
+temp/
+*.tmp
+*.swp
+*.swo
 coverage/
 htmlcov/
 .coverage
-
-# Build directories
+.pytest_cache/
+.mypy_cache/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 dist/
 build/
 target/
 .gradle/
-
-# Compressed files
+.cargo/
+Cargo.lock
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+*.o
+*.a
+*.obj
+*.class
+*.jar
+*.war
 *.zip
 *.gz
 *.tar
@@ -64,4 +79,3 @@ target/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-```
