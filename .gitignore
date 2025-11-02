@@ -1,3 +1,26 @@
-```ts
+```
+# Compiled and build artifacts
+*.swiftmodule
+*.swiftdoc
+*.swo
+*.swp
 
+# Dependencies
+Pods/
+Carthage/
+build/
+DerivedData/
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.tmp
+
+# System
+.DS_Store
 ```
