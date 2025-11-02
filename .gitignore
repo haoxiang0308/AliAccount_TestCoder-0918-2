@@ -1,26 +1,36 @@
 ```
-# Compiled and build artifacts
-*.swiftmodule
-*.swiftdoc
-*.sib
-*.sib~
-*.d
-# Dependencies
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-# Environment
+# Compiled Python files
+*.pyc
+__pycache__/
+
+# Virtual environments
+venv/
+.venv/
 .env
 .env.local
-.env.*
-# Editors
+*.env.*
+
+# Logs
+*.log
+
+# Editor/IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
-# Build directories
-.build/
-.debug/
-.release/
+*.tmp
+
+# Build/dist directories
+dist/
+build/
+target/
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Python cache
+.mypy_cache/
+.pytest_cache/
 ```
