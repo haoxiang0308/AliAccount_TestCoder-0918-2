@@ -1,1 +1,5 @@
-Nothing should be ignored based on the provided file changes. The added file 'fortran_a5aeea30.f90' is a source code file (.f90 extension) which should not be ignored according to rule #7. Since there are no build artifacts, dependencies, or temporary files in the changes, no additional ignore rules are needed.
+```
+# Configuration files
+*.yml
+*.yaml
+```
