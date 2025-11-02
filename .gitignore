@@ -1,5 +1,23 @@
-(book_12345.xml is a source/config file, not a build artifact or temp file, so no ignores needed)
+```
+# Dependencies
+node_modules/
 
-```text
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Build artifacts
+dist/
+build/
+*.js.map
 ```
