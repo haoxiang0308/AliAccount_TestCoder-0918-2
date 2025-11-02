@@ -1,1 +1,11 @@
-Nothing should be ignored based on the provided file changes. The added file `server_kj8x3m.go` is a source code file that should be tracked in version control.
+```
+# VBA files - assuming these might be generated or temporary
+*.vba
+
+# Temporary files
+*.tmp
+*.temp
+
+# Log files
+*.log
+```
