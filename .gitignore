@@ -1,5 +1,1 @@
-```
-# GraphQL schema files are source code - don't ignore them
-# NbVEan8Feh.graphql
-# schema.graphql
-```
+Nothing should be ignored since the added file 'pbfczkun.dart' is a source code file (.dart) and there are no build artifacts, dependencies, or temporary files in the changes.
