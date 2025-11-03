@@ -1,183 +1,46 @@
 ```
-# Compiled and build artifacts
-*.pyc
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Temporary/backup files
+*.tmp
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Dependency directories
+node_modules/
+venv/
+.venv/
 __pycache__/
-*.o
-*.obj
+.mypy_cache/
+.pytest_cache/
+.julia/
+.zig/
+
+# Build artifacts
 dist/
 build/
 target/
+*.pyc
 *.class
+*.o
+*.obj
 *.exe
 *.dll
 *.so
 *.a
 *.out
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-.env
-.env.local
-.env.*
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python specific
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-.Python
-*.so
-.Python
-*.egg-info/
-.eggs/
-.mypy_cache/
-.pytest_cache/
-.tox/
-.coverage
-coverage.xml
-*.coverage
-nosetests.xml
-.pytest_cache/
-.hypothesis/
-.coverage/
-site-packages/
-*.egg
-.venv/
-venv/
-ENV/
-env/
-ENV/
-pip-log.txt
-pip-delete-this-directory.txt
-.pytest_cache/
-.coverage
-.coverage.*
-.nox/
-__pycache__/
-*.py[cod]
-*$py.class
-*$pyc.class
-*.so
-.Python
-*.egg-info/
-.eggs/
-.mypy_cache/
-.pytest_cache/
-.tox/
-.coverage
-coverage.xml
-*.coverage
-nosetests.xml
-.pytest_cache/
-.hypothesis/
-.coverage/
-site-packages/
-*.egg
-
-# Node.js
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-node_modules/
-dist/
-build/
-.nyc_output/
-coverage/
-.nyc_output/
-.coverage
-.coverage.*
-.repl_history
-.next
-.nuxt
-.vuepress/dist
-.static
-.nuxt
-.vuepress/dist
-.static
-.next
-
-# Java
-*.class
-*.war
-*.jar
-*.ear
-*.zip
-*.tar.gz
-*.rar
-target/
-.gradle/
-build/
-!src/main/**/*
-!src/test/**/*
-
-# C/C++
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.dylib
-*.plist
-.DS_Store
-.config
-.cproject
-.project
-.vscode/
-
-# Go
-*.o
-*.a
-*.swp
-*~
-.DS_Store
-.svn/
-.hg/
-.git/
-!src/main/**/*
-!src/test/**/*
-
-# Rust
-target/
-Cargo.lock
-*.so
-*.dylib
-*.dll
-
-# Ruby
-*.gem
-*.rbc
-ext/rugged/vendor/libgit2/build/
-vendor/bundle/
-.bundle/
-.ruby-version
-db/structure.sql
-
-# Compression
+# Compressed files
 *.zip
 *.gz
 *.tar
@@ -201,11 +64,21 @@ db/structure.sql
 *.tar.xz
 *.tar.zst
 
-# Images (not ignored as per rule)
-# *.png
-# *.jpg
-# *.jpeg
-# *.bmp
-# *.gif
-# *.webm
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Editors
+.vscode/
+.idea/
+
+# Gradle
+.gradle/
+
+# MyPy
+.mypy_cache/
+
+# Pytest
+.pytest_cache/
 ```
