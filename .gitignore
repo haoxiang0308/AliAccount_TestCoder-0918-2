@@ -1,4 +1,1 @@
-```
-# Compiled and build artifacts
-*.m
-```
+Nothing to output - the added file 'solver_abb3a9059e62830c.jl' is a source code file (.jl is a Julia source file extension) and there are no build artifacts, dependencies, or temporary files in the changes that would warrant adding to .gitignore.
