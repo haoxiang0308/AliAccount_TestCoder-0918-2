@@ -1,39 +1,9 @@
 ```
-# Compiled and build artifacts
-*.tsbuildinfo
-*.js
-*.js.map
-dist/
-build/
-coverage/
-
-# Dependencies
-node_modules/
-.pnpm-store/
-.yarn/
-.yarn-cache/
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
+tmp.*
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Test and coverage
-coverage/
-.nyc_output/
-.jest/
+# PHP specific
+*.php~
+*.php.bak
 ```
