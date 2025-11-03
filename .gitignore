@@ -1,15 +1,36 @@
 ```
-# Environment and config files
+# Image files (if they are build artifacts or temporary)
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.webm
+
+# Python specific
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+venv/
 .env
 .env.local
 .env.*
 
-# Logs and temporary files
+# Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
-# Editors and IDE
+# Editors
 .vscode/
 .idea/
 
@@ -17,10 +38,15 @@
 .DS_Store
 Thumbs.db
 
-# Coverage and testing
-coverage/
-htmlcov/
+# Coverage reports
 .coverage
+htmlcov/
+coverage/
+
+# MyPy cache
+.mypy_cache/
+# Pytest cache
+.pytest_cache/
 
 # Compressed files
 *.zip
