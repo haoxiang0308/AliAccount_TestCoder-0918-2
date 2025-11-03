@@ -1,0 +1,24 @@
+name: crystal_example
+version: 0.1.0
+
+authors:
+  - Your Name <your.email@example.com>
+
+targets:
+  crystal_example:
+    main: f97562cZ6J.cr
+
+dependencies:
+  # Example dependencies that might be used
+  # some_shard:
+  #   github: user/repo
+  #   version: ~> 1.0
+
+development_dependencies:
+  # Example development dependencies
+  # spec2:
+  #   github: user/spec2
+
+crystal: ">= 1.0.0"
+
+license: MIT
