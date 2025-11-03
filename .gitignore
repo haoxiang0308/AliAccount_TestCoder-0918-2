@@ -1,6 +1,4 @@
 ```
-# GraphQL schema files are source code - don't ignore them
-# The added user_schema.graphql should be tracked in version control
-# No build artifacts, dependencies, or temp files detected in changes
-# Output empty .gitignore as only source/config files are present
+# Compiled and build artifacts
+*.cr
 ```
