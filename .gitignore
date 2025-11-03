@@ -2,26 +2,27 @@
 # Compiled and build artifacts
 *.o
 *.obj
-*.exe
-*.dll
-*.so
-*.a
 *.out
+rectangle
+k2dkgbQkNm.cpp
 
 # Dependencies
-vendor/
-*.mod
-*.sum
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
 # Editors
 .vscode/
@@ -29,13 +30,8 @@ vendor/
 *.swp
 *.swo
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Distribution
-dist/
+# Build directories
 build/
-bin/
+dist/
+target/
 ```
