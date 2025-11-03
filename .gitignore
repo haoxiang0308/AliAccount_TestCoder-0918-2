@@ -1,12 +1,14 @@
 ```
-# Temporary files
-*.tmp
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Docker
-.dockerenv
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.pdf
 ```
