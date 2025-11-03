@@ -1,4 +1,70 @@
 ```
-# No build artifacts, dependencies, or temporary files detected in changes
-# Only README file added, no ignores needed
+# Compiled and build artifacts
+*.o
+*.obj
+*.mex
+*.mexw64
+*.mexa64
+*.oct
+*.so
+*.dll
+*.exe
+*.out
+
+# Dependencies
+venv/
+.venv/
+env/
+.conda/
+__pycache__/
+*.egg-info/
+build/
+dist/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Testing
+.pytest_cache/
+.mypy_cache/
+.nyc_output/
+coverage-final.json
+
+# Distribution
+*.tar.gz
+*.zip
+*.rar
+*.7z
+
+# MATLAB/Octave
+*.fig
+*.mat
+*.mex*
+*.oct
+mex/
 ```
