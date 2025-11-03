@@ -1,9 +1,1 @@
-```
-# Temp files
-*.tmp
-*.html
-
-# Logs and temp files
-*.log
-*.swp
-```
+Nothing needs to be added to .gitignore for this change list. The only file added is LoginForm.vue, which is a source code file and should not be ignored.
