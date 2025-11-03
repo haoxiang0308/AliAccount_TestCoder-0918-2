@@ -1,4 +1,1 @@
-```
-# Compiled and build artifacts
-*.pp
-```
+Nothing needs to be added to the .gitignore file based on the provided changes. The only file added is a PHP source file (`mysql_connection_7d8f2a4b.php`), which should not be ignored.
