@@ -1,28 +1,47 @@
 ```
-# Zig build artifacts
-zig-cache/
-zig-out/
-*.o
-*.obj
-*.so
-*.dll
-*.exe
-
-# Dependencies
-.zigmod/
-deps/
-
-# Logs and temp files
+# LaTeX auxiliary files
+*.aux
 *.log
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.idx
+*.ind
+*.ilg
+*.pdf
+*.dvi
+*.ps
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+*.xdv
+*.run.xml
+*.bcf
+*.synctex
+*.synctex(busy)
+*.synctex.gz(busy)
+*.nav
+*.snm
+*.vrb
+*.out.ps
+*.out.pdf
+
+# Build directories
+build/
+_dist/
+_output/
+
+# Temporary files
 *.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
+*.temp
+*~
+\#*\#
+.\#*
 ```
+
+Wait, I need to reconsider this. The file `6be5edd5b6.tex` is just a single LaTeX file being added, and there are no build artifacts, dependency directories, or other temporary files in the changes. This appears to be a simple source file addition without any compilation artifacts or dependencies.
+
+(empty)
