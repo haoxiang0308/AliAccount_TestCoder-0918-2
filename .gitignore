@@ -1,13 +1,14 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-find_max
-max_result_*.txt
-
-# Logs and temp files
+*.pyc
+__pycache__/
 *.log
 *.tmp
 *.swp
+.env
+.env.local
+.env.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
 ```
