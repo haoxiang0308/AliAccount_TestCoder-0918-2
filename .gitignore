@@ -1,4 +1,40 @@
-```
-# Temporary/Generated config files
-k8s-service-config-*.yaml
+```crystal
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+*.so
+*.dll
+*.exe
+*.a
+*.lib
+
+# Dependencies
+lib/
+deps/
+.crystal/
+.sass-cache/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build and distribution
+build/
+dist/
+target/
+bin/
 ```
