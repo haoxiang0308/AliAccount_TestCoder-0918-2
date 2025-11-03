@@ -1,1 +1,46 @@
-Nothing should be ignored based on the provided file changes. The added file `greeting_mvxm5mox.dart` is a source code file (.dart extension) which should not be ignored.
+```
+# Compiled files
+*.hi
+*.o
+*.so
+*.dyn_o
+*.dyn_hi
+
+# Build artifacts
+dist/
+build/
+.sdist-tmp/
+.cabal-sandbox/
+cabal-dev/
+
+# Dependencies
+.stack-work/
+.cabal/
+cabal.project.local
+cabal.project.freeze
+
+# Logs and temp files
+*.log
+*.tmp
+*~
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# System files
+.DS_Store
+Thumbs.db
+```
