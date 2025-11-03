@@ -1,5 +1,1 @@
-(todoC5sUbr.jsx is a source file, so no .gitignore content needed)
-
-```gitignore
-
-```
+Nothing needs to be added to .gitignore for this change - a single Vue component file (.vue) is source code and should not be ignored.
