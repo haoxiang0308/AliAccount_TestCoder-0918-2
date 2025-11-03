@@ -1,17 +1,1 @@
-```
-# Compiled and build artifacts
-*.pl~
-
-# Logs and temp files
-*.tmp
-*.log
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
-```
+Nothing to output - the added file 'wAUpYIlj4f.cpp' is a source code file (.cpp) and no build artifacts, dependencies, or temporary files were detected in the changes.
