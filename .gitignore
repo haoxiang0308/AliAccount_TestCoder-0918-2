@@ -1,4 +1,62 @@
 ```
-# GitHub workflow artifacts (if any generated files exist)
-.github/workflows/
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Node.js
+node_modules/
+
+# Build directories
+dist/
+build/
+target/
+
+# Virtual environments
+venv/
+.venv/
+.env/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# MyPy
+.mypy_cache/
+
+# Pytest
+.pytest_cache/
+
+# Gradle
+.gradle/
+
+# Temporary files
+*.tmp
+*~
+```
+
+Wait, looking at the added files again: `form_handler_59187.php` and `"form_handler_<?php"` - these appear to be PHP source files, not build artifacts or temporary files. Following rule #6, since these are source files and there are no build artifacts, dependencies, or temp files in the changes, the output should be empty.
+
+```php
+
 ```
