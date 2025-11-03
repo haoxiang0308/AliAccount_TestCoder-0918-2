@@ -1,1 +1,4 @@
-(pxeb5nxqcc.py is a source file, so no .gitignore rules needed)
+```
+# HTML files generated during build/test
+*.html
+```
