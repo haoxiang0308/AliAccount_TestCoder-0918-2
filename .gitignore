@@ -1,28 +1,47 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
+*.vcd
+*.vvp
+*.bin
+*.hex
 *.obj
-dist/
-build/
+*.out
 
 # Dependencies
-.venv/
-venv/
-node_modules/
+*.lib
+*.a
+*.so
+*.dll
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-
-# Environment
-.env
-.env.local
-.env.*
+*.swo
 
 # Editors
 .vscode/
 .idea/
+
+# Simulation and synthesis tools
+*.fst
+*.ghw
+*.sdf
+*.sdc
+*.xdc
+*.tcl
+*.sv
+*.vlog
+*.vhdl
+*.vhd
+
+# Backup files
+*~
+\#*\#
+*.bak
+*.backup
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
