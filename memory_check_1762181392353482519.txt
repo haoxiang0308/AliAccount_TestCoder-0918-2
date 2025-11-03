@@ -1,0 +1,67 @@
+Memory Usage Information:
+=========================
+               total        used        free      shared  buff/cache   available
+Mem:           534Mi       285Mi        43Mi        36Ki       215Mi       248Mi
+Swap:             0B          0B          0B
+
+Detailed Memory Information:
+============================
+MemTotal:         546884 kB
+MemFree:           44652 kB
+MemAvailable:     254376 kB
+Buffers:            1156 kB
+Cached:           197160 kB
+SwapCached:            0 kB
+Active:           265372 kB
+Inactive:         184276 kB
+Active(anon):     251344 kB
+Inactive(anon):       16 kB
+Active(file):      14028 kB
+Inactive(file):   184260 kB
+Unevictable:           0 kB
+Mlocked:               0 kB
+SwapTotal:             0 kB
+SwapFree:              0 kB
+Dirty:                88 kB
+Writeback:             0 kB
+AnonPages:        251340 kB
+Mapped:            80680 kB
+Shmem:                36 kB
+Slab:              33768 kB
+SReclaimable:      23032 kB
+SUnreclaim:        10736 kB
+KernelStack:        1408 kB
+PageTables:         1400 kB
+NFS_Unstable:          0 kB
+Bounce:                0 kB
+WritebackTmp:          0 kB
+CommitLimit:      273440 kB
+Committed_AS:     461456 kB
+VmallocTotal:   34359738367 kB
+VmallocUsed:           0 kB
+VmallocChunk:          0 kB
+Percpu:              384 kB
+AnonHugePages:         0 kB
+ShmemHugePages:        0 kB
+ShmemPmdMapped:        0 kB
+HugePages_Total:       0
+HugePages_Free:        0
+HugePages_Rsvd:        0
+HugePages_Surp:        0
+Hugepagesize:       2048 kB
+Hugetlb:               0 kB
+DirectMap4k:        8192 kB
+DirectMap2M:      950272 kB
+DirectMap1G:           0 kB
+
+Memory usage by processes (top 10 memory consuming processes):
+=============================================================
+USER       PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root         3 12.4 58.1 749812 317740 pts/0   Sl+  14:49   0:05 python openhands/action_execution_server.py --no-enable-browser --working-dir /workspace 35123
+root       246  0.0  0.7   8532  4216 pts/2    R+   14:49   0:00 ps aux --sort=-%mem
+root        28  0.2  0.7   6124  4188 ?        Ss   14:49   0:00 /usr/bin/tmux new-session -P -F#{session_id} -sopenhands-qwencoder-6e470d6f-33b8-4dd0-b232-bcbcec694de2 -d -c /workspace -x 1000 -y 1000
+root        37  0.0  0.6   4612  3816 pts/2    Ss   14:49   0:00 /bin/bash
+root         1  0.0  0.6   6016  3656 ?        Ss+  14:49   0:00 sudo python openhands/action_execution_server.py --no-enable-browser --working-dir /workspace 35123
+root       241  0.0  0.5   4348  3172 pts/2    S+   14:49   0:00 /bin/bash /workspace/check_memory.sh
+root       247  0.0  0.1   2916   888 pts/2    S+   14:49   0:00 head -11
+root         2  0.0  0.0   6016   384 pts/0    Ss   14:49   0:00 sudo python openhands/action_execution_server.py --no-enable-browser --working-dir /workspace 35123
