@@ -1,1 +1,23 @@
-Nothing should be ignored based on the provided file changes. The added files (`filter_closure.groovy` and `gvDTRF8uq3.groovy`) are source code files that should be tracked in version control.
+```
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Process temporary files
+bxCEFo5kKh.txt
+```
