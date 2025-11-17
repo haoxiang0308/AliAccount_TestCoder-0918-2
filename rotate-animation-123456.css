@@ -1,0 +1,45 @@
+/* 旋转动画样式 */
+.rotate-element {
+  width: 100px;
+  height: 100px;
+  background-color: #3498db;
+  margin: 50px auto;
+  animation: rotate 2s linear infinite;
+}
+
+/* 定义旋转关键帧动画 */
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* 可选：添加其他样式以更好地展示旋转效果 */
+.rotate-element:hover {
+  background-color: #e74c3c;
+  transition: background-color 0.3s ease;
+}
+
+/* 更复杂的旋转动画示例 */
+.complex-rotate {
+  width: 80px;
+  height: 80px;
+  background: linear-gradient(45deg, #ff6b6b, #4ecdc4);
+  margin: 50px auto;
+  animation: complex-rotate 3s ease-in-out infinite;
+}
+
+@keyframes complex-rotate {
+  0% {
+    transform: rotate(0deg) scale(1);
+  }
+  50% {
+    transform: rotate(180deg) scale(1.2);
+  }
+  100% {
+    transform: rotate(360deg) scale(1);
+  }
+}
