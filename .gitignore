@@ -1,2 +1,1 @@
-# Jenkins-specific files
-jenkinsfile_*.groovy
+Nothing needs to be added to .gitignore since only a Lua source file was added and no build artifacts, dependencies, or temporary files were included in the changes.
