@@ -16,6 +16,10 @@ COPY . .
 # Make port 5000 available to the world outside this container
 EXPOSE 5000
 
+# Create a directory for the volume and set it as a volume
+RUN mkdir -p /app/data
+VOLUME ["/app/data"]
+
 # Define environment variable for Flask
 ENV FLASK_APP=app.py
 
