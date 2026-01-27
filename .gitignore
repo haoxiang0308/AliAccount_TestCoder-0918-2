@@ -1,1 +1,39 @@
-Nothing should be ignored based on the provided file changes. The added file 'django_view_12345.py' is a source code file that should be tracked in version control.
+```elixir
+# The elixir build directory
+/_build/
+# The Mix manifest file
+/mix.lock
+# Environment specific files
+/config/*.secret.exs
+# Dependencies cache
+/deps/
+# Covertool reports
+/cover/
+# Dialyzer files
+/dialyzer/
+.plt
+# Hex authentication key
+/hex-auth-key
+# Local hex packages
+/hexpm/
+# The elixir specific cache
+/.elixir_ls/
+# Phoenix static files
+/priv/static/
+# Phoenix digest files
+/priv/repo/*.exs
+# Test coverage
+/cover/
+# Environment variables
+.env*
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+# OS files
+.DS_Store
+Thumbs.db
+# Logs
+*.log
+```
