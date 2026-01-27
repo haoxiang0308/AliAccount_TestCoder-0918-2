@@ -1,0 +1,17 @@
+<div class="container">
+  <h1>{{ title }}</h1>
+  
+  <div *ngIf="loading" class="loading">
+    Загрузка данных...
+  </div>
+  
+  <div *ngIf="error" class="error">
+    Ошибка: {{ error }}
+  </div>
+  
+  <div *ngIf="dataResult" class="data">
+    <h2>Полученные данные:</h2>
+    <pre>{{ dataResult | json }}</pre>
+    <p><strong>Время получения:</strong> {{ dataResult.timestamp }}</p>
+  </div>
+</div>
