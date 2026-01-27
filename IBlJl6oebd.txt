@@ -1,0 +1,4 @@
+Este archivo se ha creado con un nombre aleatorio para demostrar el uso de volúmenes en Docker.
+El volumen /app/data en el Dockerfile permitirá persistir datos fuera del contenedor.
+
+Fecha de creación: 2026-01-28
