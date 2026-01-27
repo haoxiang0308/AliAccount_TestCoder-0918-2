@@ -1,1 +1,7 @@
-Nothing needs to be added to .gitignore since only a Python source file (`mongodb_insert.py`) was added, which is regular source code that should be tracked in version control.
+```thrift
+# Generated from Thrift file
+*.thrift.*
+
+# Build artifacts
+gen-*/
+```
