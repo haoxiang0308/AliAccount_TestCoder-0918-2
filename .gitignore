@@ -1,8 +1,24 @@
 ```
-# Zig compiler distribution
-zig-linux-x86_64-0.13.0/
+# Compiled and build artifacts
+*.css.map
+*.min.css
+*.min.js
+dist/
+build/
 
-# Compressed archives
-*.tar.xz
+# Dependencies
+node_modules/
 
+# Logs and temp files
+*.log
+*.tmp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+.env.*
 ```
