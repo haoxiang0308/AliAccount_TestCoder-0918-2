@@ -1,34 +1,52 @@
-```julia
-# Julia-specific ignores
-.julia/
-*.ji
-*.jl.bak
-*.jl~
+```
+# Build system files
+*.mk
+makefile_*.mk
 
-# Dependencies
-deps/build.log
+# Temporary files
+*.tmp
+*.temp
 
-# Build artifacts
-build/
-dist/
+# Logs
+*.log
 
-# Environment
+# Environment variables
 .env
 .env.local
 *.env.*
 
-# Editors
+# IDE and editor files
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# Logs
-*.log
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+.env/
 
-# Temp files
-*.tmp
-*~
+# Build artifacts
+build/
+dist/
+target/
+*.o
+*.obj
+*.so
+*.dll
+*.exe
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# OS generated files
 .DS_Store
 Thumbs.db
 ```
