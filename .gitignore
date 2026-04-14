@@ -1,39 +1,59 @@
-```elixir
-# The elixir build directory
-/_build/
-# The Mix manifest file
-/mix.lock
-# Environment specific files
-/config/*.secret.exs
-# Dependencies cache
-/deps/
-# Covertool reports
-/cover/
-# Dialyzer files
-/dialyzer/
-.plt
-# Hex authentication key
-/hex-auth-key
-# Local hex packages
-/hexpm/
-# The elixir specific cache
-/.elixir_ls/
-# Phoenix static files
-/priv/static/
-# Phoenix digest files
-/priv/repo/*.exs
-# Test coverage
-/cover/
-# Environment variables
-.env*
-# IDE files
+# Compiled and binary files
+*.class
+*.o
+*.obj
+*.out
+
+# Dependencies
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+node_modules/
+target/
+.gradle/
+
+# Editor/IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
-# OS files
+*.tmp
+
+# System files
 .DS_Store
 Thumbs.db
-# Logs
+.env
+.env.local
+*.env.*
+
+# Logs and coverage
 *.log
-```
+coverage/
+htmlcov/
+.coverage
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
