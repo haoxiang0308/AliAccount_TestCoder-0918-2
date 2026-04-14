@@ -1,8 +1,25 @@
-# Compiled and build artifacts
+```
+# Temp files
+*.tmp
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+
+# Build artifacts
 *.o
 *.obj
 *.out
-*.asm
 
 # Dependencies
 node_modules/
@@ -16,31 +33,9 @@ build/
 target/
 .gradle/
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
 # System files
 .DS_Store
 Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
 
 # Compressed files
 *.zip
@@ -65,3 +60,4 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+```
