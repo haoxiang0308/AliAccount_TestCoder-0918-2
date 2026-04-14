@@ -1,7 +1,5 @@
-```thrift
-# Generated from Thrift file
-*.thrift.*
-
-# Build artifacts
-gen-*/
+```
+# Puppet related
+*.pp.bak
+*.pp~
 ```
