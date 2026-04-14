@@ -1,7 +1,1 @@
-```thrift
-# Generated from Thrift file
-*.thrift.*
-
-# Build artifacts
-gen-*/
-```
+Nothing should be ignored based on the provided file changes. The only file added is a Rust source file (.rs), which is a source code file and should not be ignored.
