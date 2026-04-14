@@ -1,34 +1,38 @@
-```julia
-# Julia-specific ignores
-.julia/
-*.ji
-*.jl.bak
-*.jl~
-
-# Dependencies
-deps/build.log
-
-# Build artifacts
-build/
-dist/
+```
+# Ruby specific
+*.gem
+*.rbc
+coverage/
+InstalledFiles
+pkg/
+spec/reports/
+test/tmp/
+test/version_tmp/
+tmp/
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
+# Dependencies
+vendor/bundle/
+node_modules/
+.jruby/
+
+# System
+.DS_Store
+Thumbs.db
 
 # Logs
 *.log
 
-# Temp files
-*.tmp
+# Backup files
 *~
-.DS_Store
-Thumbs.db
+*.bak
+*.swp
+
+# IDE
+.vscode/
+.idea/
 ```
