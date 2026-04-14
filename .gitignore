@@ -1,2 +1,1 @@
-# Jenkins-specific files
-jenkinsfile_*.groovy
+Nothing should be ignored since only a single Groovy source file was added without any build artifacts, dependencies, or temporary files.
