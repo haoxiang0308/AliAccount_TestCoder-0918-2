@@ -1,1 +1,28 @@
-(empty)
+# PowerShell modules and profiles
+Modules/
+Profiles/
+
+# PowerShell execution log
+Microsoft.PowerShell_profile.ps1
+Microsoft.PowerShellISE_profile.ps1
+
+# PowerShell help cache
+Help*
+*.help.txt
+
+# PowerShell session state
+SessionState*
+
+# PowerShell transcript files
+*.transcript
+
+# Temporary PowerShell files
+*.tmp
+*.temp
+*.log
+
+# Environment variables backup
+PSReadLine/
+
+# VSCode PowerShell extension
+.vscode/PowerShellExclusivity*
