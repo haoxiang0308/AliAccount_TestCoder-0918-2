@@ -1,4 +1,9 @@
 ```
-# Terraform files
-*.tf
+# Protobuf generated files
+*.pb.go
+*.pb.java
+*.pb.py
+*.pb.cc
+*.pb.h
+gen/
 ```
